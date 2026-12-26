@@ -11,3 +11,7 @@
 | STAT-0007 | 2026-12-26T00:00:00Z | PROOF-MANIFEST-V0 | needs-update | docs/PROOF_MANIFEST.md | cli | proof cardinality/identity drafted; needs validation |
 | STAT-0008 | 2026-12-26T00:00:00Z | REPO-INVENTORY | functional | ledger/REPO_INVENTORY.md + repo_inventory.json | cli | authoritative metadata inventory generated (1181 rows) |
 | STAT-0009 | 2026-12-26T00:00:00Z | CONVERSATION-SOURCE-MANIFEST | functional | ledger/CONVERSATION_SOURCE_MANIFEST.md + .json | cli | conversation/notebook/source/decision/recovery index added |
+| STAT-0010 | 2026-12-26T00:00:00Z | P1-HIGH-VALUE-REVIEW | functional | ledger/P1_HIGH_VALUE_REVIEW.md + .json | cli | inspected 10 high-value repos via GitHub API/readme; classified (no deletions) |
+| STAT-0011 | 2026-12-26T00:00:00Z | REPO-maria | needs-update | P1_HIGH_VALUE_REVIEW.md | cli | keep as singular substrate; refactor-to-biome binding pending proof |
+| STAT-0012 | 2026-12-26T00:00:00Z | REPO-nemesis-engine | graveyard | P1_HIGH_VALUE_REVIEW.md + operator directive | cli | quarantined by disposition; mine only by proof |
+

@@ -1,0 +1,167 @@
+{
+  "schema": "nemesis.repo_review.v0",
+  "generated_utc": "2026-12-26T07:16:19Z",
+  "method": "executor API/readme inspection; no code executed in target repos",
+  "items": [
+    {
+      "id": "REPO-maria",
+      "repo": "maria",
+      "status": "active",
+      "disposition": "refactor-to-biome",
+      "confidence": "high",
+      "reason": "Singular Maria substrate (operator). Hilbert/parity numpy kernel; geometric recursion substrate. Keep as source-of-truth; bind as biome substrate module, not app.",
+      "evidence": {
+        "source": "GitHub API repo+readme (2026-12-26)",
+        "pushed": "2026-10-31",
+        "size_kb": 353385,
+        "lang": "Python",
+        "desc": "MARIA \u2014 Geometric Recursive Intelligence Substrate. The math layer of the ecology (Hilbert tensors, geometric patches, parity-constrained dynamics)."
+      },
+      "next": "inspect tree + select biome module boundary + record RCPT proof before move"
+    },
+    {
+      "id": "REPO-factory-workspace",
+      "repo": "factory-workspace",
+      "status": "needs-update",
+      "disposition": "refactor-to-biome",
+      "confidence": "med",
+      "reason": "NMS factory/council/aperture/planet workspace; candidate biome factory module. Needs content proof + .biome mapping.",
+      "evidence": {
+        "source": "GitHub API repo+readme (2026-12-26)",
+        "pushed": "2026-10-20",
+        "size_kb": 28513,
+        "lang": "Python",
+        "desc": "NMS Demonic Sanrio Factory workspace: terrain platform UI, council harness, aperture zoo, planet seeds, wave4 evidence"
+      },
+      "next": "inspect tree + select biome module boundary + record RCPT proof before move"
+    },
+    {
+      "id": "REPO-djinn-factory",
+      "repo": "djinn-factory",
+      "status": "needs-update",
+      "disposition": "refactor-to-biome",
+      "confidence": "med",
+      "reason": "Factory host/registry/terraform validator; candidate build/validation biome toolchain.",
+      "evidence": {
+        "source": "GitHub API repo+readme (2026-12-26)",
+        "pushed": "2026-10-07",
+        "size_kb": 263538,
+        "lang": "JavaScript",
+        "desc": "Djinn factory host: 74-entry registry shell, DOOM citadel, workspace iframe, terraform validator, conveyor chunking"
+      },
+      "next": "inspect tree + select biome module boundary + record RCPT proof before move"
+    },
+    {
+      "id": "REPO-nms-terraforming-platform",
+      "repo": "nms-terraforming-platform",
+      "status": "needs-update",
+      "disposition": "refactor-to-biome",
+      "confidence": "med",
+      "reason": "NMS XCI/HGPAK extraction + ecology factory; direct game-source biome pipeline candidate. Verify assets/provenance.",
+      "evidence": {
+        "source": "GitHub API repo+readme (2026-12-26)",
+        "pushed": "2026-10-12",
+        "size_kb": 67,
+        "lang": "Python",
+        "desc": "No Man Sky terraforming platform - XCI extraction, HGPAK decompression, ecology factory system"
+      },
+      "next": "inspect tree + select biome module boundary + record RCPT proof before move"
+    },
+    {
+      "id": "REPO-asset-conveyor",
+      "repo": "asset-conveyor",
+      "status": "needs-update",
+      "disposition": "refactor-to-biome",
+      "confidence": "med",
+      "reason": "Asset find/extract/solidify/validate/deliver; candidate biome asset conveyor.",
+      "evidence": {
+        "source": "GitHub API repo+readme (2026-12-26)",
+        "pushed": "2026-10-06",
+        "size_kb": 271,
+        "lang": "Python",
+        "desc": "One switch: find, extract, solidify, validate and deliver a printable asset. 5 channels, real gates."
+      },
+      "next": "inspect tree + select biome module boundary + record RCPT proof before move"
+    },
+    {
+      "id": "REPO-directive",
+      "repo": "directive",
+      "status": "needs-update",
+      "disposition": "keep",
+      "confidence": "med",
+      "reason": "Entrypoint/ledger/gates; useful control-plane reference. Refactor to biome governance docs/tools only.",
+      "evidence": {
+        "source": "GitHub API repo+readme (2026-12-26)",
+        "pushed": "2026-10-13",
+        "size_kb": 2015,
+        "lang": "Python",
+        "desc": "THE ENTRYPOINT. Boot directives, repo map, execution ledger, failure postmortems. Any AI agent starts here."
+      },
+      "next": "inspect tree + select biome module boundary + record RCPT proof before move"
+    },
+    {
+      "id": "REPO-duat-vault",
+      "repo": "duat-vault",
+      "status": "functional",
+      "disposition": "keep",
+      "confidence": "high",
+      "reason": "Manifest/proof vault; already used as durable home. Keep private; publish pointers only.",
+      "evidence": {
+        "source": "GitHub API repo+readme (2026-12-26)",
+        "pushed": "2026-12-26",
+        "size_kb": 126,
+        "lang": "HTML",
+        "desc": "Duat manifest vault: manifests, proofs, coverage receipts, content-addressed objects"
+      },
+      "next": "inspect tree + select biome module boundary + record RCPT proof before move"
+    },
+    {
+      "id": "REPO-nemesis-engine",
+      "repo": "nemesis-engine",
+      "status": "graveyard",
+      "disposition": "quarantine",
+      "confidence": "high",
+      "reason": "Operator directive: Nemesis repos largely failed/graveyard; not singular Maria. Quarantine; mine only by proof.",
+      "evidence": {
+        "source": "GitHub API repo+readme (2026-12-26)",
+        "pushed": "2026-11-22",
+        "size_kb": 1554613,
+        "lang": "JavaScript",
+        "desc": "Nemesis \u2014 the engine's vault: platform tree, skills tree and the doctrine mirror (AGENTS.md + .styx)"
+      },
+      "next": "inspect tree + select biome module boundary + record RCPT proof before move"
+    },
+    {
+      "id": "REPO-root-factory",
+      "repo": "root-factory",
+      "status": "needs-update",
+      "disposition": "merge-review",
+      "confidence": "med",
+      "reason": "Preserved /root factory scripts/supervisor; mine for tools then quarantine duplicates.",
+      "evidence": {
+        "source": "GitHub API repo+readme (2026-12-26)",
+        "pushed": "2026-09-30",
+        "size_kb": 351,
+        "lang": "Shell",
+        "desc": "The /root factory (scripts, supervisor, logs) preserved before device teardown"
+      },
+      "next": "inspect tree + select biome module boundary + record RCPT proof before move"
+    },
+    {
+      "id": "REPO-autoloop",
+      "repo": "autoloop",
+      "status": "needs-update",
+      "disposition": "merge-review",
+      "confidence": "med",
+      "reason": "Build/research/test loop; mine proven patterns, avoid duplicate loops.",
+      "evidence": {
+        "source": "GitHub API repo+readme (2026-12-26)",
+        "pushed": "2026-09-30",
+        "size_kb": 276,
+        "lang": "Python",
+        "desc": "The build clause, executable: research->build->error-log review->plan-test->analyze, plus FRONTEND/BACKEND/FULLSTACK/UI-STRUCTURE standards derived from the measured estate"
+      },
+      "next": "inspect tree + select biome module boundary + record RCPT proof before move"
+    }
+  ]
+}
