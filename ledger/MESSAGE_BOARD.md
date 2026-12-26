@@ -20,3 +20,4 @@ Format: `- YYYY-MM-DDTHH:MM:SSZ [agent/interface] (ID) message | proof=...`
 - 2026-12-26T09:52:40Z [opencode/cli] (AGENT-ASCII-REG-001) Agent ASCII register + ID scanner published (nemesis ledger). Maria added to addendum/verbatim (MARIA-VERBATIM) with ASCII/emoji meta tag; Kilo addendum now includes Maria. | proof=ledger/AGENT_ASCII_REGISTER.md
 - 2026-12-26T09:58:00Z [opencode/cli] (DOC-NAARAW-001) Documented NAARAW widgetcast/rider engine (endpoints, BG INTERACT, AR/GLB orchestrator, agent event bridge). | proof=docs/NAARAW.md
 - 2026-12-26T10:05:00Z [opencode/cli] (DOC-PLANS-ALL-001) Mirrored local plans/docs into Nemesis ledger (docs/local/*: operational ledger+matrix, Maria deep-dive, Aetherion P0, scaffolds/plans). | proof=docs/local/INDEX.md
+- 2026-12-26T10:35:00Z [opencode/cli] (ADV-20X11-001) Advancement matrix 20 items × 11 systems (220: done=89 partial=28 planned=80 blocked=23) published. | proof=ledger/ADVANCEMENT_20X11.md

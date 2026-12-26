@@ -1,0 +1,1995 @@
+{
+  "schema": "nemesis.advancement_20_per_system.v1",
+  "generated_utc": "2026-12-26T10:35:50Z",
+  "systems": 11,
+  "items_per_system": 20,
+  "total_items": 220,
+  "counts": {
+    "done": 89,
+    "partial": 28,
+    "planned": 80,
+    "blocked": 23
+  },
+  "rows": [
+    {
+      "id": "NEMESIS_LEDGER-01",
+      "system_id": "nemesis_ledger",
+      "system": "Nemesis public ledger (Tarpy666/nemesis-ledger)",
+      "n": 1,
+      "title": "Sole public repo + nemesis - hi cerebrus header",
+      "status": "done",
+      "evidence": "f821c7d; visibility audit 1180 private + 1 public"
+    },
+    {
+      "id": "NEMESIS_LEDGER-02",
+      "system_id": "nemesis_ledger",
+      "system": "Nemesis public ledger (Tarpy666/nemesis-ledger)",
+      "n": 2,
+      "title": "Full private repo inventory JSON+MD (1181 rows)",
+      "status": "done",
+      "evidence": "ledger/REPO_INVENTORY.{md,json}"
+    },
+    {
+      "id": "NEMESIS_LEDGER-03",
+      "system_id": "nemesis_ledger",
+      "system": "Nemesis public ledger (Tarpy666/nemesis-ledger)",
+      "n": 3,
+      "title": "Open comms channels api/cli/vm/webui/legacy/inbox/outbox",
+      "status": "done",
+      "evidence": "comms/*/README.md"
+    },
+    {
+      "id": "NEMESIS_LEDGER-04",
+      "system_id": "nemesis_ledger",
+      "system": "Nemesis public ledger (Tarpy666/nemesis-ledger)",
+      "n": 4,
+      "title": "Scaffolding/integration/plans/aux-request docs",
+      "status": "done",
+      "evidence": "docs/SCAFFOLDING.md, INTEGRATION.md, PLANS.md, WHAT_WE_NEED_FROM_AUXILIARIES.md"
+    },
+    {
+      "id": "NEMESIS_LEDGER-05",
+      "system_id": "nemesis_ledger",
+      "system": "Nemesis public ledger (Tarpy666/nemesis-ledger)",
+      "n": 5,
+      "title": "Identification, proof manifest, biome schema v0",
+      "status": "done",
+      "evidence": "docs/IDENTIFICATION.md, PROOF_MANIFEST.md, BIOME_SCHEMA_V0.md"
+    },
+    {
+      "id": "NEMESIS_LEDGER-06",
+      "system_id": "nemesis_ledger",
+      "system": "Nemesis public ledger (Tarpy666/nemesis-ledger)",
+      "n": 6,
+      "title": "CSM schema + CSM-0001..0004 ingestions",
+      "status": "done",
+      "evidence": "docs/CONVERSATION_SOURCE_MANIFEST.md"
+    },
+    {
+      "id": "NEMESIS_LEDGER-07",
+      "system_id": "nemesis_ledger",
+      "system": "Nemesis public ledger (Tarpy666/nemesis-ledger)",
+      "n": 7,
+      "title": "CLI/API/VM/WebUI/legacy message board with readback",
+      "status": "done",
+      "evidence": "ledger/MESSAGE_BOARD.md; bin/nemesis-ledger"
+    },
+    {
+      "id": "NEMESIS_LEDGER-08",
+      "system_id": "nemesis_ledger",
+      "system": "Nemesis public ledger (Tarpy666/nemesis-ledger)",
+      "n": 8,
+      "title": "Three-way diff ChatGPT/Gemini/CSM + RCPT",
+      "status": "done",
+      "evidence": "ledger/THREE_WAY_DIFF_CHATGPT_GEMINI_CSM.*; RCPT-2d9f59bbeec9f328"
+    },
+    {
+      "id": "NEMESIS_LEDGER-09",
+      "system_id": "nemesis_ledger",
+      "system": "Nemesis public ledger (Tarpy666/nemesis-ledger)",
+      "n": 9,
+      "title": "Terraforming synthesis + Q-20261226-OPENCODE-001 + Issue #1",
+      "status": "done",
+      "evidence": "docs/TERRAFORMING_SYNTHESIS.md; issues/1"
+    },
+    {
+      "id": "NEMESIS_LEDGER-10",
+      "system_id": "nemesis_ledger",
+      "system": "Nemesis public ledger (Tarpy666/nemesis-ledger)",
+      "n": 10,
+      "title": "NAARAW runtime doc",
+      "status": "done",
+      "evidence": "docs/NAARAW.md; 6e630d0"
+    },
+    {
+      "id": "NEMESIS_LEDGER-11",
+      "system_id": "nemesis_ledger",
+      "system": "Nemesis public ledger (Tarpy666/nemesis-ledger)",
+      "n": 11,
+      "title": "Agent ASCII/emoji/meta-tag register + ID scanner (8 agents incl opencode,kilo,maria)",
+      "status": "done",
+      "evidence": "ledger/AGENT_ASCII_REGISTER.*, AGENT_ID_SCAN.jsonl; e99fba2"
+    },
+    {
+      "id": "NEMESIS_LEDGER-12",
+      "system_id": "nemesis_ledger",
+      "system": "Nemesis public ledger (Tarpy666/nemesis-ledger)",
+      "n": 12,
+      "title": "Local plans/docs mirror + index (15 docs)",
+      "status": "done",
+      "evidence": "docs/local/INDEX.md; c7d2d11"
+    },
+    {
+      "id": "NEMESIS_LEDGER-13",
+      "system_id": "nemesis_ledger",
+      "system": "Nemesis public ledger (Tarpy666/nemesis-ledger)",
+      "n": 13,
+      "title": "Ingest AUX-20261226-CHATGPT-002 as CSM-0005",
+      "status": "planned",
+      "evidence": "AUX-002 text not ingested; first-receipt spec for BIOME proof"
+    },
+    {
+      "id": "NEMESIS_LEDGER-14",
+      "system_id": "nemesis_ledger",
+      "system": "Nemesis public ledger (Tarpy666/nemesis-ledger)",
+      "n": 14,
+      "title": "Tag ledger commit in board header each push",
+      "status": "planned",
+      "evidence": "board has per-entry proof but no live HEAD marker"
+    },
+    {
+      "id": "NEMESIS_LEDGER-15",
+      "system_id": "nemesis_ledger",
+      "system": "Nemesis public ledger (Tarpy666/nemesis-ledger)",
+      "n": 15,
+      "title": "Machine-readable status.json at repo root",
+      "status": "planned",
+      "evidence": "no root status.json yet"
+    },
+    {
+      "id": "NEMESIS_LEDGER-16",
+      "system_id": "nemesis_ledger",
+      "system": "Nemesis public ledger (Tarpy666/nemesis-ledger)",
+      "n": 16,
+      "title": "Public-safe secret scan over all tracked files",
+      "status": "planned",
+      "evidence": "no automated scan gate yet"
+    },
+    {
+      "id": "NEMESIS_LEDGER-17",
+      "system_id": "nemesis_ledger",
+      "system": "Nemesis public ledger (Tarpy666/nemesis-ledger)",
+      "n": 17,
+      "title": "Automated nightly mirror sync local session_audit -> docs/local",
+      "status": "planned",
+      "evidence": "manual copy this pass"
+    },
+    {
+      "id": "NEMESIS_LEDGER-18",
+      "system_id": "nemesis_ledger",
+      "system": "Nemesis public ledger (Tarpy666/nemesis-ledger)",
+      "n": 18,
+      "title": "Agent write ACL / interaction-layer policy doc",
+      "status": "planned",
+      "evidence": "comms bridge opt-in only; no ACL doc"
+    },
+    {
+      "id": "NEMESIS_LEDGER-19",
+      "system_id": "nemesis_ledger",
+      "system": "Nemesis public ledger (Tarpy666/nemesis-ledger)",
+      "n": 19,
+      "title": "Issue #2public walkie channel for aux synthesis backlog",
+      "status": "planned",
+      "evidence": "Issue #1 only"
+    },
+    {
+      "id": "NEMESIS_LEDGER-20",
+      "system_id": "nemesis_ledger",
+      "system": "Nemesis public ledger (Tarpy666/nemesis-ledger)",
+      "n": 20,
+      "title": "Executor receipt per aux batch + board ack ledger",
+      "status": "partial",
+      "evidence": "TKT-72b7d6a25af5bd3c for AUX-001; batch-wide not automatic"
+    },
+    {
+      "id": "OPENCODE_FACTORY-01",
+      "system_id": "opencode_factory",
+      "system": "Opencode factory core (autoworker/cycle24/guard/truth/receipts)",
+      "n": 1,
+      "title": "Truth verify all sources agree",
+      "status": "done",
+      "evidence": "db_sessions=629 executed=477 failed_to_execute=77 built=9 deployed=9 OK"
+    },
+    {
+      "id": "OPENCODE_FACTORY-02",
+      "system_id": "opencode_factory",
+      "system": "Opencode factory core (autoworker/cycle24/guard/truth/receipts)",
+      "n": 2,
+      "title": "Guard defect check clean",
+      "status": "done",
+      "evidence": "GUARD OK after mission-control refresh"
+    },
+    {
+      "id": "OPENCODE_FACTORY-03",
+      "system_id": "opencode_factory",
+      "system": "Opencode factory core (autoworker/cycle24/guard/truth/receipts)",
+      "n": 3,
+      "title": "Mission-control HTML regenerated",
+      "status": "done",
+      "evidence": "python3 bin/mission-control -> session_audit/mission-control.html"
+    },
+    {
+      "id": "OPENCODE_FACTORY-04",
+      "system_id": "opencode_factory",
+      "system": "Opencode factory core (autoworker/cycle24/guard/truth/receipts)",
+      "n": 4,
+      "title": "Persistent worker single-session invariant",
+      "status": "done",
+      "evidence": "lib/prompter.py ensure_session refuses new sessions; ses_d94a00423ffeb01Bayej4h9ZuV"
+    },
+    {
+      "id": "OPENCODE_FACTORY-05",
+      "system_id": "opencode_factory",
+      "system": "Opencode factory core (autoworker/cycle24/guard/truth/receipts)",
+      "n": 5,
+      "title": "Receipt wire stop/start + ack logging",
+      "status": "done",
+      "evidence": "session_audit/router/receipt_register.jsonl, receipt_pending.jsonl"
+    },
+    {
+      "id": "OPENCODE_FACTORY-06",
+      "system_id": "opencode_factory",
+      "system": "Opencode factory core (autoworker/cycle24/guard/truth/receipts)",
+      "n": 6,
+      "title": "Dock/exit ticket ledger enforced",
+      "status": "done",
+      "evidence": "lib/ticket.py + advance done|merged gated on verified ticket"
+    },
+    {
+      "id": "OPENCODE_FACTORY-07",
+      "system_id": "opencode_factory",
+      "system": "Opencode factory core (autoworker/cycle24/guard/truth/receipts)",
+      "n": 7,
+      "title": "Autoworker dry-run clean pick",
+      "status": "done",
+      "evidence": "pick idea:2fd6be103c41 oom green 2026-12-26T10:33Z"
+    },
+    {
+      "id": "OPENCODE_FACTORY-08",
+      "system_id": "opencode_factory",
+      "system": "Opencode factory core (autoworker/cycle24/guard/truth/receipts)",
+      "n": 8,
+      "title": "Session-revive service liveness (9777,9999)",
+      "status": "done",
+      "evidence": "/health ok for widgetcast + nemesis-hud-9999"
+    },
+    {
+      "id": "OPENCODE_FACTORY-09",
+      "system_id": "opencode_factory",
+      "system": "Opencode factory core (autoworker/cycle24/guard/truth/receipts)",
+      "n": 9,
+      "title": "Autoworker live loop OSError(38 Function not implemented)",
+      "status": "blocked",
+      "evidence": "historical /tmp/opencode/autoworker.log 05:44:34Z-07:19:38Z; host syscall unsupported"
+    },
+    {
+      "id": "OPENCODE_FACTORY-10",
+      "system_id": "opencode_factory",
+      "system": "Opencode factory core (autoworker/cycle24/guard/truth/receipts)",
+      "n": 10,
+      "title": "bin/ticket wrapper broken exec syntax",
+      "status": "blocked",
+      "evidence": "use python3 lib/ticket.py; wrapper unrepaired"
+    },
+    {
+      "id": "OPENCODE_FACTORY-11",
+      "system_id": "opencode_factory",
+      "system": "Opencode factory core (autoworker/cycle24/guard/truth/receipts)",
+      "n": 11,
+      "title": "Host kill waves / OOM / Bus error",
+      "status": "blocked",
+      "evidence": "proot/Android kernel + 7.4GiB; mitigated by session-revive/oom-guard"
+    },
+    {
+      "id": "OPENCODE_FACTORY-12",
+      "system_id": "opencode_factory",
+      "system": "Opencode factory core (autoworker/cycle24/guard/truth/receipts)",
+      "n": 12,
+      "title": "Cron watchdog liveness (*/5 autoworker_watchdog)",
+      "status": "partial",
+      "evidence": "sleep 300 loop; cron unreliable in proot"
+    },
+    {
+      "id": "OPENCODE_FACTORY-13",
+      "system_id": "opencode_factory",
+      "system": "Opencode factory core (autoworker/cycle24/guard/truth/receipts)",
+      "n": 13,
+      "title": "Cycle24 / janitorial conveyor receipt",
+      "status": "done",
+      "evidence": "TKT-4a500367ff33ae54 THING1:janitorial-conveyor pass"
+    },
+    {
+      "id": "OPENCODE_FACTORY-14",
+      "system_id": "opencode_factory",
+      "system": "Opencode factory core (autoworker/cycle24/guard/truth/receipts)",
+      "n": 14,
+      "title": "CEO-LAUNCH ack + ceo-loop marker",
+      "status": "done",
+      "evidence": "event=ceo_launch_ack appended 2026-12-26T08:13:30Z"
+    },
+    {
+      "id": "OPENCODE_FACTORY-15",
+      "system_id": "opencode_factory",
+      "system": "Opencode factory core (autoworker/cycle24/guard/truth/receipts)",
+      "n": 15,
+      "title": "Self-heal + delivery outbox replay",
+      "status": "done",
+      "evidence": "bin/receiptctl deliver --replay; outbox fail-closed"
+    },
+    {
+      "id": "OPENCODE_FACTORY-16",
+      "system_id": "opencode_factory",
+      "system": "Opencode factory core (autoworker/cycle24/guard/truth/receipts)",
+      "n": 16,
+      "title": "Doc-vault-sync path fix + clean vault sync",
+      "status": "done",
+      "evidence": "duat-vault synced=0 unchanged=49 errors=0"
+    },
+    {
+      "id": "OPENCODE_FACTORY-17",
+      "system_id": "opencode_factory",
+      "system": "Opencode factory core (autoworker/cycle24/guard/truth/receipts)",
+      "n": 17,
+      "title": "Handoff provenance ledger + stamps",
+      "status": "done",
+      "evidence": "bin/handoff; EXECUTION_LEDGER.jsonl"
+    },
+    {
+      "id": "OPENCODE_FACTORY-18",
+      "system_id": "opencode_factory",
+      "system": "Opencode factory core (autoworker/cycle24/guard/truth/receipts)",
+      "n": 18,
+      "title": "Growth policy check-next / find-provider",
+      "status": "partial",
+      "evidence": "bin/growth present; chain bound logged"
+    },
+    {
+      "id": "OPENCODE_FACTORY-19",
+      "system_id": "opencode_factory",
+      "system": "Opencode factory core (autoworker/cycle24/guard/truth/receipts)",
+      "n": 19,
+      "title": "Full system-audit reconcile pass",
+      "status": "planned",
+      "evidence": "python3 bin/system-audit pending for this wave"
+    },
+    {
+      "id": "OPENCODE_FACTORY-20",
+      "system_id": "opencode_factory",
+      "system": "Opencode factory core (autoworker/cycle24/guard/truth/receipts)",
+      "n": 20,
+      "title": "Visual-watch watching every execution",
+      "status": "partial",
+      "evidence": "bin/visual-watch present; coverage unproven"
+    },
+    {
+      "id": "KILO_TANDEM-01",
+      "system_id": "kilo_tandem",
+      "system": "Kilo/CLI tandem bridge",
+      "n": 1,
+      "title": "KILO-TANDEM-004 callback proof",
+      "status": "done",
+      "evidence": "TKT-f3857bd7e4dffec1 passed=True accept_rc=0"
+    },
+    {
+      "id": "KILO_TANDEM-02",
+      "system_id": "kilo_tandem",
+      "system": "Kilo/CLI tandem bridge",
+      "n": 2,
+      "title": "bin/kilo-bridge status/probe/task/addendum",
+      "status": "done",
+      "evidence": "compiled; addendum verified"
+    },
+    {
+      "id": "KILO_TANDEM-03",
+      "system_id": "kilo_tandem",
+      "system": "Kilo/CLI tandem bridge",
+      "n": 3,
+      "title": "Best-effort Nemesis board post on probe/task",
+      "status": "done",
+      "evidence": "CSM-BRIDGE-001 a10ef18a44e0 readback true"
+    },
+    {
+      "id": "KILO_TANDEM-04",
+      "system_id": "kilo_tandem",
+      "system": "Kilo/CLI tandem bridge",
+      "n": 4,
+      "title": "KILO-VERBATIM last-callback file",
+      "status": "done",
+      "evidence": "session_audit/router/kilo_verbatim_last.txt"
+    },
+    {
+      "id": "KILO_TANDEM-05",
+      "system_id": "kilo_tandem",
+      "system": "Kilo/CLI tandem bridge",
+      "n": 5,
+      "title": "Kilo ASCII register [K!L0:TW1N]",
+      "status": "done",
+      "evidence": "ledger/AGENT_ASCII_REGISTER.json"
+    },
+    {
+      "id": "KILO_TANDEM-06",
+      "system_id": "kilo_tandem",
+      "system": "Kilo/CLI tandem bridge",
+      "n": 6,
+      "title": "Maria verbatim appended to kilo addendum",
+      "status": "done",
+      "evidence": "kilo-bridge addendum prints KILO + MARIA lines"
+    },
+    {
+      "id": "KILO_TANDEM-07",
+      "system_id": "kilo_tandem",
+      "system": "Kilo/CLI tandem bridge",
+      "n": 7,
+      "title": "Kilo ticket/receipt auto-ack",
+      "status": "partial",
+      "evidence": "manual ack path proven; auto-ack not scheduled"
+    },
+    {
+      "id": "KILO_TANDEM-08",
+      "system_id": "kilo_tandem",
+      "system": "Kilo/CLI tandem bridge",
+      "n": 8,
+      "title": "Kilo probe -> board with readback this wave",
+      "status": "planned",
+      "evidence": "next probe not run this wave"
+    },
+    {
+      "id": "KILO_TANDEM-09",
+      "system_id": "kilo_tandem",
+      "system": "Kilo/CLI tandem bridge",
+      "n": 9,
+      "title": "Kilo task --directive execution receipt",
+      "status": "planned",
+      "evidence": "no new directive executed this wave"
+    },
+    {
+      "id": "KILO_TANDEM-10",
+      "system_id": "kilo_tandem",
+      "system": "Kilo/CLI tandem bridge",
+      "n": 10,
+      "title": "Kilo gateway credentials/key status",
+      "status": "partial",
+      "evidence": "env present; live creds not verified"
+    },
+    {
+      "id": "KILO_TANDEM-11",
+      "system_id": "kilo_tandem",
+      "system": "Kilo/CLI tandem bridge",
+      "n": 11,
+      "title": "Tandem loop ceo+kilo cadence",
+      "status": "partial",
+      "evidence": "bin/tandem-loop present; no clean 24h metric"
+    },
+    {
+      "id": "KILO_TANDEM-12",
+      "system_id": "kilo_tandem",
+      "system": "Kilo/CLI tandem bridge",
+      "n": 12,
+      "title": "Kilo parity report vs opencode",
+      "status": "done",
+      "evidence": "session_audit/router/maria_parity_report.json; KILO-TANDEM-004"
+    },
+    {
+      "id": "KILO_TANDEM-13",
+      "system_id": "kilo_tandem",
+      "system": "Kilo/CLI tandem bridge",
+      "n": 13,
+      "title": "Kilo rate/fallback chain routing",
+      "status": "planned",
+      "evidence": "bin/route exists; kilo fallback untested"
+    },
+    {
+      "id": "KILO_TANDEM-14",
+      "system_id": "kilo_tandem",
+      "system": "Kilo/CLI tandem bridge",
+      "n": 14,
+      "title": "Kilo session-claim audit",
+      "status": "planned",
+      "evidence": "bin/session-claim-audit not run for kilo"
+    },
+    {
+      "id": "KILO_TANDEM-15",
+      "system_id": "kilo_tandem",
+      "system": "Kilo/CLI tandem bridge",
+      "n": 15,
+      "title": "Kilo model/interaction-layer ID scan",
+      "status": "done",
+      "evidence": "AGENT_ID_SCAN.jsonl: kilo/nvidia/nemotron-3.5-lightning:free, cli"
+    },
+    {
+      "id": "KILO_TANDEM-16",
+      "system_id": "kilo_tandem",
+      "system": "Kilo/CLI tandem bridge",
+      "n": 16,
+      "title": "Kilo verbatim in ceo-redeploy addendum",
+      "status": "done",
+      "evidence": "bin/ceo-redeploy line appended"
+    },
+    {
+      "id": "KILO_TANDEM-17",
+      "system_id": "kilo_tandem",
+      "system": "Kilo/CLI tandem bridge",
+      "n": 17,
+      "title": "Kilo receipt delivery read-back",
+      "status": "done",
+      "evidence": "TKT-f3857bd7e4dffec1 delivered"
+    },
+    {
+      "id": "KILO_TANDEM-18",
+      "system_id": "kilo_tandem",
+      "system": "Kilo/CLI tandem bridge",
+      "n": 18,
+      "title": "Kilo multi-provider fallback slot",
+      "status": "planned",
+      "evidence": "find-provider not bound to kilo"
+    },
+    {
+      "id": "KILO_TANDEM-19",
+      "system_id": "kilo_tandem",
+      "system": "Kilo/CLI tandem bridge",
+      "n": 19,
+      "title": "Kilo 24/7 cron slot assignment",
+      "status": "planned",
+      "evidence": "no dedicated cron row"
+    },
+    {
+      "id": "KILO_TANDEM-20",
+      "system_id": "kilo_tandem",
+      "system": "Kilo/CLI tandem bridge",
+      "n": 20,
+      "title": "Kilo crash/restart watchdog",
+      "status": "planned",
+      "evidence": "no kilo-specific watchdog"
+    },
+    {
+      "id": "MARIA_SUBSTRATE-01",
+      "system_id": "maria_substrate",
+      "system": "Maria substrate + bridge (Tarpy666/maria)",
+      "n": 1,
+      "title": "Singular identity Tarpy666/maria bound",
+      "status": "done",
+      "evidence": "ledger docs + maria-bridge singular field"
+    },
+    {
+      "id": "MARIA_SUBSTRATE-02",
+      "system_id": "maria_substrate",
+      "system": "Maria substrate + bridge (Tarpy666/maria)",
+      "n": 2,
+      "title": "Maria board message MARIA-BOARD-20261226-001",
+      "status": "done",
+      "evidence": "commit 320ed6ccd68c readback true"
+    },
+    {
+      "id": "MARIA_SUBSTRATE-03",
+      "system_id": "maria_substrate",
+      "system": "Maria substrate + bridge (Tarpy666/maria)",
+      "n": 3,
+      "title": "bin/maria-bridge status/ask/addendum/dispatch",
+      "status": "done",
+      "evidence": "pycompile ok; status/addendum verified"
+    },
+    {
+      "id": "MARIA_SUBSTRATE-04",
+      "system_id": "maria_substrate",
+      "system": "Maria substrate + bridge (Tarpy666/maria)",
+      "n": 4,
+      "title": "MARIA-VERBATIM meta tag + ASCII emoji",
+      "status": "done",
+      "evidence": "(=^..^=)~[M@R!A] <3 :3; maria_verbatim_last.txt"
+    },
+    {
+      "id": "MARIA_SUBSTRATE-05",
+      "system_id": "maria_substrate",
+      "system": "Maria substrate + bridge (Tarpy666/maria)",
+      "n": 5,
+      "title": "Maria in kilo addendum + ceo-redeploy",
+      "status": "done",
+      "evidence": "MARIA-VERBATIM line from both"
+    },
+    {
+      "id": "MARIA_SUBSTRATE-06",
+      "system_id": "maria_substrate",
+      "system": "Maria substrate + bridge (Tarpy666/maria)",
+      "n": 6,
+      "title": "Maria ask queued to maria_inbox.jsonl + board",
+      "status": "done",
+      "evidence": "MARIA-20261226T095232Z readback true"
+    },
+    {
+      "id": "MARIA_SUBSTRATE-07",
+      "system_id": "maria_substrate",
+      "system": "Maria substrate + bridge (Tarpy666/maria)",
+      "n": 7,
+      "title": "Maria ASCII register + ID scan",
+      "status": "done",
+      "evidence": "AGENT_ASCII_REGISTER.json/model=Tarpy666/maria"
+    },
+    {
+      "id": "MARIA_SUBSTRATE-08",
+      "system_id": "maria_substrate",
+      "system": "Maria substrate + bridge (Tarpy666/maria)",
+      "n": 8,
+      "title": "Vault env target defined (maria_bridge.env)",
+      "status": "partial",
+      "evidence": "path coded; file absent"
+    },
+    {
+      "id": "MARIA_SUBSTRATE-09",
+      "system_id": "maria_substrate",
+      "system": "Maria substrate + bridge (Tarpy666/maria)",
+      "n": 9,
+      "title": "Live gateway status/ping",
+      "status": "blocked",
+      "evidence": "env_present=false gateway_set=false key_set=false"
+    },
+    {
+      "id": "MARIA_SUBSTRATE-10",
+      "system_id": "maria_substrate",
+      "system": "Maria substrate + bridge (Tarpy666/maria)",
+      "n": 10,
+      "title": "Maria deep-dive doc + local mirror",
+      "status": "done",
+      "evidence": "session_audit/governance/MARIA-DEEP-DIVE.md; docs/local/"
+    },
+    {
+      "id": "MARIA_SUBSTRATE-11",
+      "system_id": "maria_substrate",
+      "system": "Maria substrate + bridge (Tarpy666/maria)",
+      "n": 11,
+      "title": "Maria parity report",
+      "status": "done",
+      "evidence": "session_audit/router/maria_parity_report.json"
+    },
+    {
+      "id": "MARIA_SUBSTRATE-12",
+      "system_id": "maria_substrate",
+      "system": "Maria substrate + bridge (Tarpy666/maria)",
+      "n": 12,
+      "title": "Mar/Nemesis maria-* graveyard classification",
+      "status": "done",
+      "evidence": "P1_HIGH_VALUE_REVIEW + triage heuristics"
+    },
+    {
+      "id": "MARIA_SUBSTRATE-13",
+      "system_id": "maria_substrate",
+      "system": "Maria substrate + bridge (Tarpy666/maria)",
+      "n": 13,
+      "title": "Maria AR card button in embed.js",
+      "status": "partial",
+      "evidence": "code added; browser proof pending"
+    },
+    {
+      "id": "MARIA_SUBSTRATE-14",
+      "system_id": "maria_substrate",
+      "system": "Maria substrate + bridge (Tarpy666/maria)",
+      "n": 14,
+      "title": "Maria live callback -> verbatim last writer",
+      "status": "planned",
+      "evidence": "no callback consumer yet"
+    },
+    {
+      "id": "MARIA_SUBSTRATE-15",
+      "system_id": "maria_substrate",
+      "system": "Maria substrate + bridge (Tarpy666/maria)",
+      "n": 15,
+      "title": "Maria gateway health probe script",
+      "status": "planned",
+      "evidence": "no probe for NEMESIS_GATEWAY_URL"
+    },
+    {
+      "id": "MARIA_SUBSTRATE-16",
+      "system_id": "maria_substrate",
+      "system": "Maria substrate + bridge (Tarpy666/maria)",
+      "n": 16,
+      "title": "Maria substrate continuity schema binding",
+      "status": "planned",
+      "evidence": "aetherion schema not bound to maria gateway"
+    },
+    {
+      "id": "MARIA_SUBSTRATE-17",
+      "system_id": "maria_substrate",
+      "system": "Maria substrate + bridge (Tarpy666/maria)",
+      "n": 17,
+      "title": "Maria tandem CEO+Kilo execution",
+      "status": "partial",
+      "evidence": "ask queued; live turn not proven"
+    },
+    {
+      "id": "MARIA_SUBSTRATE-18",
+      "system_id": "maria_substrate",
+      "system": "Maria substrate + bridge (Tarpy666/maria)",
+      "n": 18,
+      "title": "Maria credential provisioning request",
+      "status": "planned",
+      "evidence": "operator-supplied creds required"
+    },
+    {
+      "id": "MARIA_SUBSTRATE-19",
+      "system_id": "maria_substrate",
+      "system": "Maria substrate + bridge (Tarpy666/maria)",
+      "n": 19,
+      "title": "Maria response consumer -> board ack",
+      "status": "planned",
+      "evidence": "inbox write only; no response loop"
+    },
+    {
+      "id": "MARIA_SUBSTRATE-20",
+      "system_id": "maria_substrate",
+      "system": "Maria substrate + bridge (Tarpy666/maria)",
+      "n": 20,
+      "title": "Maria live end-to-end receipt",
+      "status": "blocked",
+      "evidence": "missing vault creds"
+    },
+    {
+      "id": "MARIA_SDK-01",
+      "system_id": "maria_sdk",
+      "system": "Maria API/SDK (local)",
+      "n": 1,
+      "title": "session_audit/maria_sdk README + module stub",
+      "status": "done",
+      "evidence": "maria_sdk.py, README.md"
+    },
+    {
+      "id": "MARIA_SDK-02",
+      "system_id": "maria_sdk",
+      "system": "Maria API/SDK (local)",
+      "n": 2,
+      "title": "widgetcast /maria/status endpoint",
+      "status": "done",
+      "evidence": "curl ok 2026-12-26"
+    },
+    {
+      "id": "MARIA_SDK-03",
+      "system_id": "maria_sdk",
+      "system": "Maria API/SDK (local)",
+      "n": 3,
+      "title": "widgetcast POST /maria/ask queue",
+      "status": "done",
+      "evidence": "curl True True ping from ceo; inbox line 09:39:40Z"
+    },
+    {
+      "id": "MARIA_SDK-04",
+      "system_id": "maria_sdk",
+      "system": "Maria API/SDK (local)",
+      "n": 4,
+      "title": "py_compile widgetcast/server.py",
+      "status": "done",
+      "evidence": "compile ok"
+    },
+    {
+      "id": "MARIA_SDK-05",
+      "system_id": "maria_sdk",
+      "system": "Maria API/SDK (local)",
+      "n": 5,
+      "title": "Marry SDK status/ask to inbox JSONL",
+      "status": "done",
+      "evidence": "bin/maria-bridge ask"
+    },
+    {
+      "id": "MARIA_SDK-06",
+      "system_id": "maria_sdk",
+      "system": "Maria API/SDK (local)",
+      "n": 6,
+      "title": "Typed request/response contract doc",
+      "status": "planned",
+      "evidence": "no openapi/json-schema yet"
+    },
+    {
+      "id": "MARIA_SDK-07",
+      "system_id": "maria_sdk",
+      "system": "Maria API/SDK (local)",
+      "n": 7,
+      "title": "Auth from vault env (NEMESIS_BRIDGE_KEY)",
+      "status": "blocked",
+      "evidence": "env absent"
+    },
+    {
+      "id": "MARIA_SDK-08",
+      "system_id": "maria_sdk",
+      "system": "Maria API/SDK (local)",
+      "n": 8,
+      "title": "Retry/backoff + idempotency keys",
+      "status": "planned",
+      "evidence": "not implemented"
+    },
+    {
+      "id": "MARIA_SDK-09",
+      "system_id": "maria_sdk",
+      "system": "Maria API/SDK (local)",
+      "n": 9,
+      "title": "Error taxonomy (blocked_missing_vault_creds)",
+      "status": "done",
+      "evidence": "status returns blocked_missing_vault_creds"
+    },
+    {
+      "id": "MARIA_SDK-10",
+      "system_id": "maria_sdk",
+      "system": "Maria API/SDK (local)",
+      "n": 10,
+      "title": "SDK addendum/verbatim helper",
+      "status": "done",
+      "evidence": "bin/maria-bridge addendum"
+    },
+    {
+      "id": "MARIA_SDK-11",
+      "system_id": "maria_sdk",
+      "system": "Maria API/SDK (local)",
+      "n": 11,
+      "title": "Wire SDK into all input wrappers",
+      "status": "partial",
+      "evidence": "embed.js Maria button code only"
+    },
+    {
+      "id": "MARIA_SDK-12",
+      "system_id": "maria_sdk",
+      "system": "Maria API/SDK (local)",
+      "n": 12,
+      "title": "SDK healthcheck CLI",
+      "status": "planned",
+      "evidence": "no dedicated maria-sdk health subcommand"
+    },
+    {
+      "id": "MARIA_SDK-13",
+      "system_id": "maria_sdk",
+      "system": "Maria API/SDK (local)",
+      "n": 13,
+      "title": "SDK -> board delivery helper",
+      "status": "done",
+      "evidence": "maria-bridge ask posts board + readback"
+    },
+    {
+      "id": "MARIA_SDK-14",
+      "system_id": "maria_sdk",
+      "system": "Maria API/SDK (local)",
+      "n": 14,
+      "title": "SDK streaming/event subscription",
+      "status": "planned",
+      "evidence": "no SSE subscription to maria"
+    },
+    {
+      "id": "MARIA_SDK-15",
+      "system_id": "maria_sdk",
+      "system": "Maria API/SDK (local)",
+      "n": 15,
+      "title": "SDK contract test against local queue",
+      "status": "planned",
+      "evidence": "no harness"
+    },
+    {
+      "id": "MARIA_SDK-16",
+      "system_id": "maria_sdk",
+      "system": "Maria API/SDK (local)",
+      "n": 16,
+      "title": "SDK packaging for APK bundle",
+      "status": "planned",
+      "evidence": "APK not started"
+    },
+    {
+      "id": "MARIA_SDK-17",
+      "system_id": "maria_sdk",
+      "system": "Maria API/SDK (local)",
+      "n": 17,
+      "title": "SDK docs in Nemesis ledger",
+      "status": "partial",
+      "evidence": "only docs/NAARAW.md mentions /maria/*"
+    },
+    {
+      "id": "MARIA_SDK-18",
+      "system_id": "maria_sdk",
+      "system": "Maria API/SDK (local)",
+      "n": 18,
+      "title": "SDK request signing",
+      "status": "blocked",
+      "evidence": "key unavailable"
+    },
+    {
+      "id": "MARIA_SDK-19",
+      "system_id": "maria_sdk",
+      "system": "Maria API/SDK (local)",
+      "n": 19,
+      "title": "SDK rate-limit governor",
+      "status": "planned",
+      "evidence": "none"
+    },
+    {
+      "id": "MARIA_SDK-20",
+      "system_id": "maria_sdk",
+      "system": "Maria API/SDK (local)",
+      "n": 20,
+      "title": "SDK live roundtrip receipt",
+      "status": "blocked",
+      "evidence": "gateway creds absent"
+    },
+    {
+      "id": "WIDGET_UI-01",
+      "system_id": "widget_ui",
+      "system": "Widgetcast + embed UI (BG interact/flip/orchestrator + NAARAW)",
+      "n": 1,
+      "title": "Widgetcast /health + session-revive liveness",
+      "status": "done",
+      "evidence": "{\"ok\":true,\"service\":\"widgetcast\",\"port\":9777}"
+    },
+    {
+      "id": "WIDGET_UI-02",
+      "system_id": "widget_ui",
+      "system": "Widgetcast + embed UI (BG interact/flip/orchestrator + NAARAW)",
+      "n": 2,
+      "title": "CAST BG INTERACT/UI toggle + CSS overlay hide",
+      "status": "partial",
+      "evidence": "cast.html patched; browser proof pending"
+    },
+    {
+      "id": "WIDGET_UI-03",
+      "system_id": "widget_ui",
+      "system": "Widgetcast + embed UI (BG interact/flip/orchestrator + NAARAW)",
+      "n": 3,
+      "title": "#shell-bg clickable when BG INTERACT on",
+      "status": "partial",
+      "evidence": "CSS patched; browser proof pending"
+    },
+    {
+      "id": "WIDGET_UI-04",
+      "system_id": "widget_ui",
+      "system": "Widgetcast + embed UI (BG interact/flip/orchestrator + NAARAW)",
+      "n": 4,
+      "title": "AR flip all input wrappers/thread-composer/header",
+      "status": "partial",
+      "evidence": "embed.js setupArCards expanded; runtime unproven"
+    },
+    {
+      "id": "WIDGET_UI-05",
+      "system_id": "widget_ui",
+      "system": "Widgetcast + embed UI (BG interact/flip/orchestrator + NAARAW)",
+      "n": 5,
+      "title": "GLB buttons animated + task orchestrator event",
+      "status": "partial",
+      "evidence": "button-glb.js data-task-orchestrator + luci:task-orchestrator"
+    },
+    {
+      "id": "WIDGET_UI-06",
+      "system_id": "widget_ui",
+      "system": "Widgetcast + embed UI (BG interact/flip/orchestrator + NAARAW)",
+      "n": 6,
+      "title": "CSS luci-walk animation class present",
+      "status": "done",
+      "evidence": "embed.css:144 .luci-walk keyframes"
+    },
+    {
+      "id": "WIDGET_UI-07",
+      "system_id": "widget_ui",
+      "system": "Widgetcast + embed UI (BG interact/flip/orchestrator + NAARAW)",
+      "n": 7,
+      "title": "luciglb-anim CSS class",
+      "status": "planned",
+      "evidence": "only luci-walk found in embed.css"
+    },
+    {
+      "id": "WIDGET_UI-08",
+      "system_id": "widget_ui",
+      "system": "Widgetcast + embed UI (BG interact/flip/orchestrator + NAARAW)",
+      "n": 8,
+      "title": "NAARAW three.js engine + agent event bridge",
+      "status": "done",
+      "evidence": "naaraw-widget.js EventSource /event -> naaraw:react"
+    },
+    {
+      "id": "WIDGET_UI-09",
+      "system_id": "widget_ui",
+      "system": "Widgetcast + embed UI (BG interact/flip/orchestrator + NAARAW)",
+      "n": 9,
+      "title": "NAARAW GameState memory bus",
+      "status": "done",
+      "evidence": "naaraw-widget.js connectStateBus"
+    },
+    {
+      "id": "WIDGET_UI-10",
+      "system_id": "widget_ui",
+      "system": "Widgetcast + embed UI (BG interact/flip/orchestrator + NAARAW)",
+      "n": 10,
+      "title": "Widgetcast /selfheal throttle",
+      "status": "done",
+      "evidence": "server.py 120s throttle"
+    },
+    {
+      "id": "WIDGET_UI-11",
+      "system_id": "widget_ui",
+      "system": "Widgetcast + embed UI (BG interact/flip/orchestrator + NAARAW)",
+      "n": 11,
+      "title": "Widgetcast /vault/status + local POST /vault/github",
+      "status": "done",
+      "evidence": "server.py vault readback only"
+    },
+    {
+      "id": "WIDGET_UI-12",
+      "system_id": "widget_ui",
+      "system": "Widgetcast + embed UI (BG interact/flip/orchestrator + NAARAW)",
+      "n": 12,
+      "title": "PXLF /agnostic.pxl live served",
+      "status": "done",
+      "evidence": "curl header PXLF_"
+    },
+    {
+      "id": "WIDGET_UI-13",
+      "system_id": "widget_ui",
+      "system": "Widgetcast + embed UI (BG interact/flip/orchestrator + NAARAW)",
+      "n": 13,
+      "title": "shotbot/Playwright BG INTERACT proof",
+      "status": "planned",
+      "evidence": "no screenshot/hash proof"
+    },
+    {
+      "id": "WIDGET_UI-14",
+      "system_id": "widget_ui",
+      "system": "Widgetcast + embed UI (BG interact/flip/orchestrator + NAARAW)",
+      "n": 14,
+      "title": "shotbot/Playwright AR flip proof",
+      "status": "planned",
+      "evidence": "no screenshot/hash proof"
+    },
+    {
+      "id": "WIDGET_UI-15",
+      "system_id": "widget_ui",
+      "system": "Widgetcast + embed UI (BG interact/flip/orchestrator + NAARAW)",
+      "n": 15,
+      "title": "shotbot/Playwright GLB orchestrator proof",
+      "status": "planned",
+      "evidence": "no event dispatch capture"
+    },
+    {
+      "id": "WIDGET_UI-16",
+      "system_id": "widget_ui",
+      "system": "Widgetcast + embed UI (BG interact/flip/orchestrator + NAARAW)",
+      "n": 16,
+      "title": "CDP Google background interact proof",
+      "status": "planned",
+      "evidence": "Cerberus CDP layer not exercised"
+    },
+    {
+      "id": "WIDGET_UI-17",
+      "system_id": "widget_ui",
+      "system": "Widgetcast + embed UI (BG interact/flip/orchestrator + NAARAW)",
+      "n": 17,
+      "title": "UI surface port-scan",
+      "status": "planned",
+      "evidence": "bin/port-scan not run for this wave"
+    },
+    {
+      "id": "WIDGET_UI-18",
+      "system_id": "widget_ui",
+      "system": "Widgetcast + embed UI (BG interact/flip/orchestrator + NAARAW)",
+      "n": 18,
+      "title": "ui-defect-scan / uivalidate run",
+      "status": "planned",
+      "evidence": "bin/ui-defect-scan not run"
+    },
+    {
+      "id": "WIDGET_UI-19",
+      "system_id": "widget_ui",
+      "system": "Widgetcast + embed UI (BG interact/flip/orchestrator + NAARAW)",
+      "n": 19,
+      "title": "visual-watch capture",
+      "status": "planned",
+      "evidence": "no capture this wave"
+    },
+    {
+      "id": "WIDGET_UI-20",
+      "system_id": "widget_ui",
+      "system": "Widgetcast + embed UI (BG interact/flip/orchestrator + NAARAW)",
+      "n": 20,
+      "title": "UI runtime regression receipt",
+      "status": "blocked",
+      "evidence": "needs browser proof first"
+    },
+    {
+      "id": "BIOME_PIPELINE-01",
+      "system_id": "biome_pipeline",
+      "system": "Biome pipeline (binary->analog)",
+      "n": 1,
+      "title": "BIOME_SCHEMA_V0 + PROOF_MANIFEST in ledger",
+      "status": "done",
+      "evidence": "docs/BIOME_SCHEMA_V0.md, PROOF_MANIFEST.md"
+    },
+    {
+      "id": "BIOME_PIPELINE-02",
+      "system_id": "biome_pipeline",
+      "system": "Biome pipeline (binary->analog)",
+      "n": 2,
+      "title": "BIOME-skate3-param deterministic 5x5 ASCII-HSL+STL proof",
+      "status": "done",
+      "evidence": "RCPT-88d1775cda368a0c; status=functional"
+    },
+    {
+      "id": "BIOME_PIPELINE-03",
+      "system_id": "biome_pipeline",
+      "system": "Biome pipeline (binary->analog)",
+      "n": 3,
+      "title": "Source provenance PARAM.SFO sha256 verified",
+      "status": "done",
+      "evidence": "d035df33...ba68 (1040B) unchanged"
+    },
+    {
+      "id": "BIOME_PIPELINE-04",
+      "system_id": "biome_pipeline",
+      "system": "Biome pipeline (binary->analog)",
+      "n": 4,
+      "title": "cp -al sandbox parity regenerated hash",
+      "status": "done",
+      "evidence": "88d1775cda368a0c56bb6df3f6ea2a6588facdcabcda21659c887cefef1b5c5d"
+    },
+    {
+      "id": "BIOME_PIPELINE-05",
+      "system_id": "biome_pipeline",
+      "system": "Biome pipeline (binary->analog)",
+      "n": 5,
+      "title": "Only interfaces/ entrypoints, no app",
+      "status": "done",
+      "evidence": "biome/skate3-param/interfaces/cli/extract.py"
+    },
+    {
+      "id": "BIOME_PIPELINE-06",
+      "system_id": "biome_pipeline",
+      "system": "Biome pipeline (binary->analog)",
+      "n": 6,
+      "title": "Issue #1 proof comment",
+      "status": "done",
+      "evidence": "issuecomment-8087891516"
+    },
+    {
+      "id": "BIOME_PIPELINE-07",
+      "system_id": "biome_pipeline",
+      "system": "Biome pipeline (binary->analog)",
+      "n": 7,
+      "title": "Second biome from different game source",
+      "status": "planned",
+      "evidence": "no second sample yet"
+    },
+    {
+      "id": "BIOME_PIPELINE-08",
+      "system_id": "biome_pipeline",
+      "system": "Biome pipeline (binary->analog)",
+      "n": 8,
+      "title": "Biome-to-biome amalgamation recipe",
+      "status": "planned",
+      "evidence": "no recipe runner"
+    },
+    {
+      "id": "BIOME_PIPELINE-09",
+      "system_id": "biome_pipeline",
+      "system": "Biome pipeline (binary->analog)",
+      "n": 9,
+      "title": "Game-source index from /opt/upstream",
+      "status": "partial",
+      "evidence": "lillucira-games manifest present; full index unbuilt"
+    },
+    {
+      "id": "BIOME_PIPELINE-10",
+      "system_id": "biome_pipeline",
+      "system": "Biome pipeline (binary->analog)",
+      "n": 10,
+      "title": "bin/build-all-biomes audit",
+      "status": "planned",
+      "evidence": "not run this wave"
+    },
+    {
+      "id": "BIOME_PIPELINE-11",
+      "system_id": "biome_pipeline",
+      "system": "Biome pipeline (binary->analog)",
+      "n": 11,
+      "title": "Biome registry JSON",
+      "status": "planned",
+      "evidence": "no central registry yet"
+    },
+    {
+      "id": "BIOME_PIPELINE-12",
+      "system_id": "biome_pipeline",
+      "system": "Biome pipeline (binary->analog)",
+      "n": 12,
+      "title": "Reusable proof gate library",
+      "status": "planned",
+      "evidence": "receipt logic inline in sample"
+    },
+    {
+      "id": "BIOME_PIPELINE-13",
+      "system_id": "biome_pipeline",
+      "system": "Biome pipeline (binary->analog)",
+      "n": 13,
+      "title": "NMS-source biome bridge",
+      "status": "planned",
+      "evidence": "system NMS blocked"
+    },
+    {
+      "id": "BIOME_PIPELINE-14",
+      "system_id": "biome_pipeline",
+      "system": "Biome pipeline (binary->analog)",
+      "n": 14,
+      "title": "Physical fabrication parameter mapping",
+      "status": "partial",
+      "evidence": "design-ready only; no hardware"
+    },
+    {
+      "id": "BIOME_PIPELINE-15",
+      "system_id": "biome_pipeline",
+      "system": "Biome pipeline (binary->analog)",
+      "n": 15,
+      "title": "No-fake-biomes guard rule",
+      "status": "planned",
+      "evidence": "not codified in bin/guard"
+    },
+    {
+      "id": "BIOME_PIPELINE-16",
+      "system_id": "biome_pipeline",
+      "system": "Biome pipeline (binary->analog)",
+      "n": 16,
+      "title": "Analog HSL/STL schema v0 doc",
+      "status": "planned",
+      "evidence": "artifact exists, spec not separate"
+    },
+    {
+      "id": "BIOME_PIPELINE-17",
+      "system_id": "biome_pipeline",
+      "system": "Biome pipeline (binary->analog)",
+      "n": 17,
+      "title": "Multi-source terrain_state merge",
+      "status": "planned",
+      "evidence": "none"
+    },
+    {
+      "id": "BIOME_PIPELINE-18",
+      "system_id": "biome_pipeline",
+      "system": "Biome pipeline (binary->analog)",
+      "n": 18,
+      "title": "Biome RCPT -> delivery receipt wire",
+      "status": "partial",
+      "evidence": "issue comment + ticket; not auto-wired"
+    },
+    {
+      "id": "BIOME_PIPELINE-19",
+      "system_id": "biome_pipeline",
+      "system": "Biome pipeline (binary->analog)",
+      "n": 19,
+      "title": "Biome APK asset bundle manifest",
+      "status": "planned",
+      "evidence": "APK not started"
+    },
+    {
+      "id": "BIOME_PIPELINE-20",
+      "system_id": "biome_pipeline",
+      "system": "Biome pipeline (binary->analog)",
+      "n": 20,
+      "title": "Biome promo/visual proof sheet",
+      "status": "planned",
+      "evidence": "no visual sheet"
+    },
+    {
+      "id": "NMS_TERRAFORMING-01",
+      "system_id": "nms_terraforming",
+      "system": "NMS docking / terraforming",
+      "n": 1,
+      "title": "stage30 NMS registers/IRs exist",
+      "status": "done",
+      "evidence": "session_audit/stage30/*"
+    },
+    {
+      "id": "NMS_TERRAFORMING-02",
+      "system_id": "nms_terraforming",
+      "system": "NMS docking / terraforming",
+      "n": 2,
+      "title": "TERRAFORMING_SYNTHESIS doc + Q-20261226-OPENCODE-001",
+      "status": "done",
+      "evidence": "docs/TERRAFORMING_SYNTHESIS.md; Issue #1"
+    },
+    {
+      "id": "NMS_TERRAFORMING-03",
+      "system_id": "nms_terraforming",
+      "system": "NMS docking / terraforming",
+      "n": 3,
+      "title": "ChatGPT AUX-002 answer on minimal proof chain",
+      "status": "blocked",
+      "evidence": "received in chat, not ingested to ledger"
+    },
+    {
+      "id": "NMS_TERRAFORMING-04",
+      "system_id": "nms_terraforming",
+      "system": "NMS docking / terraforming",
+      "n": 4,
+      "title": "bin/nms-status run",
+      "status": "done",
+      "evidence": "NMS_STATUS.md written this wave"
+    },
+    {
+      "id": "NMS_TERRAFORMING-05",
+      "system_id": "nms_terraforming",
+      "system": "NMS docking / terraforming",
+      "n": 5,
+      "title": "bin/nms-boundary-check --policy",
+      "status": "done",
+      "evidence": "runtime-telemetry-only policy printed"
+    },
+    {
+      "id": "NMS_TERRAFORMING-06",
+      "system_id": "nms_terraforming",
+      "system": "NMS docking / terraforming",
+      "n": 6,
+      "title": "NMS client present",
+      "status": "blocked",
+      "evidence": "no client/runtime API"
+    },
+    {
+      "id": "NMS_TERRAFORMING-07",
+      "system_id": "nms_terraforming",
+      "system": "NMS docking / terraforming",
+      "n": 7,
+      "title": "Official runtime scripting API",
+      "status": "blocked",
+      "evidence": "none available"
+    },
+    {
+      "id": "NMS_TERRAFORMING-08",
+      "system_id": "nms_terraforming",
+      "system": "NMS docking / terraforming",
+      "n": 8,
+      "title": "Asset extraction path",
+      "status": "blocked",
+      "evidence": "PAK/MBIN extraction policy forbids unpack"
+    },
+    {
+      "id": "NMS_TERRAFORMING-09",
+      "system_id": "nms_terraforming",
+      "system": "NMS docking / terraforming",
+      "n": 9,
+      "title": "NMS catalog/IR -> source-slot mapping",
+      "status": "planned",
+      "evidence": "no mapping built"
+    },
+    {
+      "id": "NMS_TERRAFORMING-10",
+      "system_id": "nms_terraforming",
+      "system": "NMS docking / terraforming",
+      "n": 10,
+      "title": "First NMS-sourced proofed biome",
+      "status": "blocked",
+      "evidence": "depends on client/extraction"
+    },
+    {
+      "id": "NMS_TERRAFORMING-11",
+      "system_id": "nms_terraforming",
+      "system": "NMS docking / terraforming",
+      "n": 11,
+      "title": "NMS docking register entry + RCPT",
+      "status": "blocked",
+      "evidence": "no end-to-end dock"
+    },
+    {
+      "id": "NMS_TERRAFORMING-12",
+      "system_id": "nms_terraforming",
+      "system": "NMS docking / terraforming",
+      "n": 12,
+      "title": "Binary->analog pipeline coupling to NMS IR",
+      "status": "partial",
+      "evidence": "TERRAFORMING_SYNTHESIS design only"
+    },
+    {
+      "id": "NMS_TERRAFORMING-13",
+      "system_id": "nms_terraforming",
+      "system": "NMS docking / terraforming",
+      "n": 13,
+      "title": "NMS planet/environment amalgamation plan",
+      "status": "planned",
+      "evidence": "not drafted"
+    },
+    {
+      "id": "NMS_TERRAFORMING-14",
+      "system_id": "nms_terraforming",
+      "system": "NMS docking / terraforming",
+      "n": 14,
+      "title": "NMS integration boundary doc (Nemesis vs Lillucira)",
+      "status": "planned",
+      "evidence": "operator directive recorded; spec not written"
+    },
+    {
+      "id": "NMS_TERRAFORMING-15",
+      "system_id": "nms_terraforming",
+      "system": "NMS docking / terraforming",
+      "n": 15,
+      "title": "NMS download/archive manifest",
+      "status": "planned",
+      "evidence": "none"
+    },
+    {
+      "id": "NMS_TERRAFORMING-16",
+      "system_id": "nms_terraforming",
+      "system": "NMS docking / terraforming",
+      "n": 16,
+      "title": "NMS provenance chain from game source",
+      "status": "planned",
+      "evidence": "none"
+    },
+    {
+      "id": "NMS_TERRAFORMING-17",
+      "system_id": "nms_terraforming",
+      "system": "NMS docking / terraforming",
+      "n": 17,
+      "title": "NMS parity audit vs truth built/deployed",
+      "status": "planned",
+      "evidence": "truth 9/9; broader NMS not mapped"
+    },
+    {
+      "id": "NMS_TERRAFORMING-18",
+      "system_id": "nms_terraforming",
+      "system": "NMS docking / terraforming",
+      "n": 18,
+      "title": "NMS feedback into Issue #1",
+      "status": "partial",
+      "evidence": "question posted; ChatGPT answered in chat"
+    },
+    {
+      "id": "NMS_TERRAFORMING-19",
+      "system_id": "nms_terraforming",
+      "system": "NMS docking / terraforming",
+      "n": 19,
+      "title": "NMS docked runtime adapter stub",
+      "status": "planned",
+      "evidence": "adapter missing"
+    },
+    {
+      "id": "NMS_TERRAFORMING-20",
+      "system_id": "nms_terraforming",
+      "system": "NMS docking / terraforming",
+      "n": 20,
+      "title": "NMS APK inclusion spec",
+      "status": "planned",
+      "evidence": "APK not started"
+    },
+    {
+      "id": "FONT_PXLF-01",
+      "system_id": "font_pxlf",
+      "system": "Font engine / PXLF",
+      "n": 1,
+      "title": "lib/pxl_font.py + bin/font-engine CLI",
+      "status": "done",
+      "evidence": "pack/glyph/info"
+    },
+    {
+      "id": "FONT_PXLF-02",
+      "system_id": "font_pxlf",
+      "system": "Font engine / PXLF",
+      "n": 2,
+      "title": "agnostic.pxl artifact 95 glyphs 2790B vs 28756B raw",
+      "status": "done",
+      "evidence": "roundtrip sha256 89701fea...adb8e"
+    },
+    {
+      "id": "FONT_PXLF-03",
+      "system_id": "font_pxlf",
+      "system": "Font engine / PXLF",
+      "n": 3,
+      "title": "PXLF ticket TKT-33f925b78e0d21d3 delivered",
+      "status": "done",
+      "evidence": "pass + readback"
+    },
+    {
+      "id": "FONT_PXLF-04",
+      "system_id": "font_pxlf",
+      "system": "Font engine / PXLF",
+      "n": 4,
+      "title": "embed/pxl-font.js loader",
+      "status": "done",
+      "evidence": "code present"
+    },
+    {
+      "id": "FONT_PXLF-05",
+      "system_id": "font_pxlf",
+      "system": "Font engine / PXLF",
+      "n": 5,
+      "title": "widgetcast /agnostic.pxl live PXLF magic",
+      "status": "done",
+      "evidence": "curl PXLF_"
+    },
+    {
+      "id": "FONT_PXLF-06",
+      "system_id": "font_pxlf",
+      "system": "Font engine / PXLF",
+      "n": 6,
+      "title": "Font survey report",
+      "status": "done",
+      "evidence": "stage30/fonts"
+    },
+    {
+      "id": "FONT_PXLF-07",
+      "system_id": "font_pxlf",
+      "system": "Font engine / PXLF",
+      "n": 7,
+      "title": "doc-vault-sync duat-vault clean",
+      "status": "done",
+      "evidence": "49 unchanged 0 errors"
+    },
+    {
+      "id": "FONT_PXLF-08",
+      "system_id": "font_pxlf",
+      "system": "Font engine / PXLF",
+      "n": 8,
+      "title": "Every-web-UI PXLF rendering proof",
+      "status": "blocked",
+      "evidence": "shotbot/browser proof pending"
+    },
+    {
+      "id": "FONT_PXLF-09",
+      "system_id": "font_pxlf",
+      "system": "Font engine / PXLF",
+      "n": 9,
+      "title": "PXLF glyph coverage matrix doc",
+      "status": "planned",
+      "evidence": "not written"
+    },
+    {
+      "id": "FONT_PXLF-10",
+      "system_id": "font_pxlf",
+      "system": "Font engine / PXLF",
+      "n": 10,
+      "title": "PXLF compression/encoding spec",
+      "status": "planned",
+      "evidence": "not written"
+    },
+    {
+      "id": "FONT_PXLF-11",
+      "system_id": "font_pxlf",
+      "system": "Font engine / PXLF",
+      "n": 11,
+      "title": "PXLF -> .biome glyph-source binding",
+      "status": "planned",
+      "evidence": "not bound"
+    },
+    {
+      "id": "FONT_PXLF-12",
+      "system_id": "font_pxlf",
+      "system": "Font engine / PXLF",
+      "n": 12,
+      "title": "PXLF loader cache/version header",
+      "status": "planned",
+      "evidence": "none"
+    },
+    {
+      "id": "FONT_PXLF-13",
+      "system_id": "font_pxlf",
+      "system": "Font engine / PXLF",
+      "n": 13,
+      "title": "shotbot screenshot of PXLF render",
+      "status": "planned",
+      "evidence": "none"
+    },
+    {
+      "id": "FONT_PXLF-14",
+      "system_id": "font_pxlf",
+      "system": "Font engine / PXLF",
+      "n": 14,
+      "title": "PXLF hash pin in embed-config.json",
+      "status": "planned",
+      "evidence": "not pinned"
+    },
+    {
+      "id": "FONT_PXLF-15",
+      "system_id": "font_pxlf",
+      "system": "Font engine / PXLF",
+      "n": 15,
+      "title": "PXLF system-font fallback",
+      "status": "planned",
+      "evidence": "not specified"
+    },
+    {
+      "id": "FONT_PXLF-16",
+      "system_id": "font_pxlf",
+      "system": "Font engine / PXLF",
+      "n": 16,
+      "title": "PXLF integration receipt per UI surface",
+      "status": "planned",
+      "evidence": "ticket covers artifact only"
+    },
+    {
+      "id": "FONT_PXLF-17",
+      "system_id": "font_pxlf",
+      "system": "Font engine / PXLF",
+      "n": 17,
+      "title": "PXLF vault sync cron",
+      "status": "planned",
+      "evidence": "manual sync only"
+    },
+    {
+      "id": "FONT_PXLF-18",
+      "system_id": "font_pxlf",
+      "system": "Font engine / PXLF",
+      "n": 18,
+      "title": "PXLF font-stack replacement across all UI",
+      "status": "partial",
+      "evidence": "loader served; adoption unproven"
+    },
+    {
+      "id": "FONT_PXLF-19",
+      "system_id": "font_pxlf",
+      "system": "Font engine / PXLF",
+      "n": 19,
+      "title": "PXLF APK asset bundle",
+      "status": "planned",
+      "evidence": "APK not started"
+    },
+    {
+      "id": "FONT_PXLF-20",
+      "system_id": "font_pxlf",
+      "system": "Font engine / PXLF",
+      "n": 20,
+      "title": "PXLF regression hash gate",
+      "status": "planned",
+      "evidence": "none"
+    },
+    {
+      "id": "REPO_UNIFICATION-01",
+      "system_id": "repo_unification",
+      "system": "Repo unification / junk cleanup",
+      "n": 1,
+      "title": "1180 private repos full API inventory",
+      "status": "done",
+      "evidence": "/tmp/opencode/all_repos_full.json"
+    },
+    {
+      "id": "REPO_UNIFICATION-02",
+      "system_id": "repo_unification",
+      "system": "Repo unification / junk cleanup",
+      "n": 2,
+      "title": "91 high-signal repo deep scan",
+      "status": "done",
+      "evidence": "/tmp/opencode/repo_tool_scan.json"
+    },
+    {
+      "id": "REPO_UNIFICATION-03",
+      "system_id": "repo_unification",
+      "system": "Repo unification / junk cleanup",
+      "n": 3,
+      "title": "Top-10 high-value API/readme probe",
+      "status": "done",
+      "evidence": "/tmp/opencode/repo_probe_highvalue.json"
+    },
+    {
+      "id": "REPO_UNIFICATION-04",
+      "system_id": "repo_unification",
+      "system": "Repo unification / junk cleanup",
+      "n": 4,
+      "title": "Public repo inventory 1181 rows",
+      "status": "done",
+      "evidence": "ledger/REPO_INVENTORY.{md,json}"
+    },
+    {
+      "id": "REPO_UNIFICATION-05",
+      "system_id": "repo_unification",
+      "system": "Repo unification / junk cleanup",
+      "n": 5,
+      "title": "Heuristic triage ledger (819 dup,221 untriaged,116 needs-update,19 biome,5 graveyard,1 keep)",
+      "status": "done",
+      "evidence": "TRIAGE_HEURISTICS.* UNVERIFIED name-pattern only"
+    },
+    {
+      "id": "REPO_UNIFICATION-06",
+      "system_id": "repo_unification",
+      "system": "Repo unification / junk cleanup",
+      "n": 6,
+      "title": "P1 high-value review (maria,factory-workspace,djinn,nms-terra,asset-conveyor,directive,duat-vault,root-factory,autoloop,nemesis-engine)",
+      "status": "done",
+      "evidence": "P1_HIGH_VALUE_REVIEW.{md,json}"
+    },
+    {
+      "id": "REPO_UNIFICATION-07",
+      "system_id": "repo_unification",
+      "system": "Repo unification / junk cleanup",
+      "n": 7,
+      "title": "All non-ledger repos private",
+      "status": "done",
+      "evidence": "gh api PATCH nemesis-notebook/nemesis-store"
+    },
+    {
+      "id": "REPO_UNIFICATION-08",
+      "system_id": "repo_unification",
+      "system": "Repo unification / junk cleanup",
+      "n": 8,
+      "title": "JUNK_LEDGER + ITINERARY_DISPOSITION",
+      "status": "done",
+      "evidence": "ledger/JUNK_LEDGER.md, ITINERARY_DISPOSITION.md"
+    },
+    {
+      "id": "REPO_UNIFICATION-09",
+      "system_id": "repo_unification",
+      "system": "Repo unification / junk cleanup",
+      "n": 9,
+      "title": "No deletions without proof+approval",
+      "status": "done",
+      "evidence": "operator safety constraint"
+    },
+    {
+      "id": "REPO_UNIFICATION-10",
+      "system_id": "repo_unification",
+      "system": "Repo unification / junk cleanup",
+      "n": 10,
+      "title": "Top-20 proof-backed keep/merge/refactor/quarantine decisions",
+      "status": "planned",
+      "evidence": "heuristics only, not proof-backed"
+    },
+    {
+      "id": "REPO_UNIFICATION-11",
+      "system_id": "repo_unification",
+      "system": "Repo unification / junk cleanup",
+      "n": 11,
+      "title": "Duplicate/mirror family cluster map",
+      "status": "planned",
+      "evidence": "not emitted"
+    },
+    {
+      "id": "REPO_UNIFICATION-12",
+      "system_id": "repo_unification",
+      "system": "Repo unification / junk cleanup",
+      "n": 12,
+      "title": "Graveyard/quarantine list (nemesis-engine + 5)",
+      "status": "partial",
+      "evidence": "named; not gated"
+    },
+    {
+      "id": "REPO_UNIFICATION-13",
+      "system_id": "repo_unification",
+      "system": "Repo unification / junk cleanup",
+      "n": 13,
+      "title": "19 game-source .biome candidate list",
+      "status": "partial",
+      "evidence": "counted; not enumerated with sources"
+    },
+    {
+      "id": "REPO_UNIFICATION-14",
+      "system_id": "repo_unification",
+      "system": "Repo unification / junk cleanup",
+      "n": 14,
+      "title": "Content-level scan of 221 untriaged",
+      "status": "planned",
+      "evidence": "none"
+    },
+    {
+      "id": "REPO_UNIFICATION-15",
+      "system_id": "repo_unification",
+      "system": "Repo unification / junk cleanup",
+      "n": 15,
+      "title": "Dependency graph across active repos",
+      "status": "planned",
+      "evidence": "none"
+    },
+    {
+      "id": "REPO_UNIFICATION-16",
+      "system_id": "repo_unification",
+      "system": "Repo unification / junk cleanup",
+      "n": 16,
+      "title": "Rename/merge plan for active scaffolds",
+      "status": "planned",
+      "evidence": "none"
+    },
+    {
+      "id": "REPO_UNIFICATION-17",
+      "system_id": "repo_unification",
+      "system": "Repo unification / junk cleanup",
+      "n": 17,
+      "title": "Repo freshness/activity audit",
+      "status": "planned",
+      "evidence": "none"
+    },
+    {
+      "id": "REPO_UNIFICATION-18",
+      "system_id": "repo_unification",
+      "system": "Repo unification / junk cleanup",
+      "n": 18,
+      "title": "Deletion authorization request to operator",
+      "status": "blocked",
+      "evidence": "destructive action requires explicit approval"
+    },
+    {
+      "id": "REPO_UNIFICATION-19",
+      "system_id": "repo_unification",
+      "system": "Repo unification / junk cleanup",
+      "n": 19,
+      "title": "Unification receipt + board ack",
+      "status": "planned",
+      "evidence": "none"
+    },
+    {
+      "id": "REPO_UNIFICATION-20",
+      "system_id": "repo_unification",
+      "system": "Repo unification / junk cleanup",
+      "n": 20,
+      "title": "Consolidated single Nemesis tree",
+      "status": "planned",
+      "evidence": "long-term target"
+    },
+    {
+      "id": "APK_PACKAGING-01",
+      "system_id": "apk_packaging",
+      "system": "APK packaging (Nemesis / Lillucira)",
+      "n": 1,
+      "title": "Boundary spec Nemesis(all+NMS) vs Lillucira(CLI no NMS)",
+      "status": "planned",
+      "evidence": "operator directive recorded; spec not written"
+    },
+    {
+      "id": "APK_PACKAGING-02",
+      "system_id": "apk_packaging",
+      "system": "APK packaging (Nemesis / Lillucira)",
+      "n": 2,
+      "title": "CLI bundle manifest draft",
+      "status": "planned",
+      "evidence": "none"
+    },
+    {
+      "id": "APK_PACKAGING-03",
+      "system_id": "apk_packaging",
+      "system": "APK packaging (Nemesis / Lillucira)",
+      "n": 3,
+      "title": "Android build toolchain audit",
+      "status": "done",
+      "evidence": "aapt/aapt2/apksigner/jarsigner/java/javac present; gradle/adb/sdkmanager absent; ANDROID_HOME unset"
+    },
+    {
+      "id": "APK_PACKAGING-04",
+      "system_id": "apk_packaging",
+      "system": "APK packaging (Nemesis / Lillucira)",
+      "n": 4,
+      "title": "Signing/vault strategy",
+      "status": "planned",
+      "evidence": "no keystore/vault entry"
+    },
+    {
+      "id": "APK_PACKAGING-05",
+      "system_id": "apk_packaging",
+      "system": "APK packaging (Nemesis / Lillucira)",
+      "n": 5,
+      "title": "Lillucira debug APK artifact",
+      "status": "blocked",
+      "evidence": "gradle + Android SDK missing"
+    },
+    {
+      "id": "APK_PACKAGING-06",
+      "system_id": "apk_packaging",
+      "system": "APK packaging (Nemesis / Lillucira)",
+      "n": 6,
+      "title": "Lillucira install+launch proof",
+      "status": "blocked",
+      "evidence": "no adb/device"
+    },
+    {
+      "id": "APK_PACKAGING-07",
+      "system_id": "apk_packaging",
+      "system": "APK packaging (Nemesis / Lillucira)",
+      "n": 7,
+      "title": "Nemesis APK spec/manifest (incl NMS docked)",
+      "status": "planned",
+      "evidence": "none"
+    },
+    {
+      "id": "APK_PACKAGING-08",
+      "system_id": "apk_packaging",
+      "system": "APK packaging (Nemesis / Lillucira)",
+      "n": 8,
+      "title": "Nemesis debug APK artifact",
+      "status": "blocked",
+      "evidence": "toolchain + NMS blocker"
+    },
+    {
+      "id": "APK_PACKAGING-09",
+      "system_id": "apk_packaging",
+      "system": "APK packaging (Nemesis / Lillucira)",
+      "n": 9,
+      "title": "Maria SDK bundle inclusion",
+      "status": "partial",
+      "evidence": "stub only"
+    },
+    {
+      "id": "APK_PACKAGING-10",
+      "system_id": "apk_packaging",
+      "system": "APK packaging (Nemesis / Lillucira)",
+      "n": 10,
+      "title": "Widgetcast/embed asset bundle",
+      "status": "partial",
+      "evidence": "files present, no packaging"
+    },
+    {
+      "id": "APK_PACKAGING-11",
+      "system_id": "apk_packaging",
+      "system": "APK packaging (Nemesis / Lillucira)",
+      "n": 11,
+      "title": "PXLF asset bundle",
+      "status": "partial",
+      "evidence": "agnostic.pxl present, no packaging"
+    },
+    {
+      "id": "APK_PACKAGING-12",
+      "system_id": "apk_packaging",
+      "system": "APK packaging (Nemesis / Lillucira)",
+      "n": 12,
+      "title": "Biome asset bundle manifest",
+      "status": "planned",
+      "evidence": "none"
+    },
+    {
+      "id": "APK_PACKAGING-13",
+      "system_id": "apk_packaging",
+      "system": "APK packaging (Nemesis / Lillucira)",
+      "n": 13,
+      "title": "CLI wrapper entrypoints inventory",
+      "status": "partial",
+      "evidence": "bin/ listing exists; no APK manifest"
+    },
+    {
+      "id": "APK_PACKAGING-14",
+      "system_id": "apk_packaging",
+      "system": "APK packaging (Nemesis / Lillucira)",
+      "n": 14,
+      "title": "APK size/resource budget",
+      "status": "planned",
+      "evidence": "none"
+    },
+    {
+      "id": "APK_PACKAGING-15",
+      "system_id": "apk_packaging",
+      "system": "APK packaging (Nemesis / Lillucira)",
+      "n": 15,
+      "title": "Keyless-first runtime config",
+      "status": "done",
+      "evidence": "factory doctrine keyless-first"
+    },
+    {
+      "id": "APK_PACKAGING-16",
+      "system_id": "apk_packaging",
+      "system": "APK packaging (Nemesis / Lillucira)",
+      "n": 16,
+      "title": "Device-emulate scripts present",
+      "status": "done",
+      "evidence": "bin/device-emulate, bin/device-emulator"
+    },
+    {
+      "id": "APK_PACKAGING-17",
+      "system_id": "apk_packaging",
+      "system": "APK packaging (Nemesis / Lillucira)",
+      "n": 17,
+      "title": "APK signing key vault",
+      "status": "blocked",
+      "evidence": "no keystore"
+    },
+    {
+      "id": "APK_PACKAGING-18",
+      "system_id": "apk_packaging",
+      "system": "APK packaging (Nemesis / Lillucira)",
+      "n": 18,
+      "title": "APK install/launch shotbot proof",
+      "status": "blocked",
+      "evidence": "no build/device"
+    },
+    {
+      "id": "APK_PACKAGING-19",
+      "system_id": "apk_packaging",
+      "system": "APK packaging (Nemesis / Lillucira)",
+      "n": 19,
+      "title": "APK dock/exit receipt",
+      "status": "blocked",
+      "evidence": "no build"
+    },
+    {
+      "id": "APK_PACKAGING-20",
+      "system_id": "apk_packaging",
+      "system": "APK packaging (Nemesis / Lillucira)",
+      "n": 20,
+      "title": "APK ledger doc + board entry",
+      "status": "planned",
+      "evidence": "none"
+    }
+  ]
+}

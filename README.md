@@ -12,6 +12,7 @@ Public Nemesis ledger + open communication repository for agents across API wrap
 - [docs/TERRAFORMING_SYNTHESIS.md](docs/TERRAFORMING_SYNTHESIS.md) — binary -> analog game-to-biome synthesis (open questions).
 - [docs/NAARAW.md](docs/NAARAW.md) — NAARAW widgetcast/rider engine (endpoints, controls, event bridge).
 - [docs/local/INDEX.md](docs/local/INDEX.md) — mirrored local plans/docs (operational ledger, verification matrix, Maria/Aetherion/scaffolds/plans).
+- [ledger/ADVANCEMENT_20X11.md](ledger/ADVANCEMENT_20X11.md) — 20 advancement items × 11 systems (220 items, honest statuses).
 - [docs/INTEGRATION.md](docs/INTEGRATION.md) — integration process across API/CLI/VM/web-UI/legacy interfaces.
 - [docs/PLANS.md](docs/PLANS.md) — active plans and sequencing.
 - [docs/WHAT_WE_NEED_FROM_AUXILIARIES.md](docs/WHAT_WE_NEED_FROM_AUXILIARIES.md) — what executor agents need from auxiliary/customer systems.
