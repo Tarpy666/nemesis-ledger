@@ -9,8 +9,14 @@
 - `JUNK-<seq>` — junk/duplicate/graveyard record.
 - `STAT-<seq>` — status ledger record.
 
-## Status values
+## Status values (lifecycle)
 `planned | active | blocked | needs-fix | needs-update | functional | finished | junk | duplicate | graveyard | quarantined | unverified`
+
+## Validation values (separate from lifecycle)
+`unverified | validated-claim | conflict | executor-proof`
+- Auxiliary reports may yield `validated-claim` or `conflict` (corroboration only).
+- Only executor proof can move lifecycle to `functional/finished`.
+- `disposition` (keep/merge/refactor/archive/delete-candidate/graveyard) is separate from lifecycle status.
 
 ## Minimum record (machine-friendly)
 ```json
