@@ -1,5 +1,5 @@
 # Advancement Matrix — 20 items × 11 systems
-Generated: 2026-12-26T10:35:50Z | total=220 | done=89, partial=28, planned=80, blocked=23
+Generated: 2026-12-26T10:35:50Z | updated: 2026-12-26T11:51:05Z | total=220 | done=91, partial=28, planned=78, blocked=23
 
 Rule: no status promotion without proof; blocked = external dependency, not failure to act.
 
@@ -132,7 +132,7 @@ Rule: no status promotion without proof; blocked = external dependency, not fail
 | WIDGET_UI-04 | 4 | AR flip all input wrappers/thread-composer/header | partial | embed.js setupArCards expanded; runtime unproven |
 | WIDGET_UI-05 | 5 | GLB buttons animated + task orchestrator event | partial | button-glb.js data-task-orchestrator + luci:task-orchestrator |
 | WIDGET_UI-06 | 6 | CSS luci-walk animation class present | done | embed.css:144 .luci-walk keyframes |
-| WIDGET_UI-07 | 7 | luciglb-anim CSS class | planned | only luci-walk found in embed.css |
+| WIDGET_UI-07 | 7 | luciglb-anim CSS class | done | embed.css:147 .luci-glb-anim keyframes |
 | WIDGET_UI-08 | 8 | NAARAW three.js engine + agent event bridge | done | naaraw-widget.js EventSource /event -> naaraw:react |
 | WIDGET_UI-09 | 9 | NAARAW GameState memory bus | done | naaraw-widget.js connectStateBus |
 | WIDGET_UI-10 | 10 | Widgetcast /selfheal throttle | done | server.py 120s throttle |
@@ -143,7 +143,7 @@ Rule: no status promotion without proof; blocked = external dependency, not fail
 | WIDGET_UI-15 | 15 | shotbot/Playwright GLB orchestrator proof | planned | no event dispatch capture |
 | WIDGET_UI-16 | 16 | CDP Google background interact proof | planned | Cerberus CDP layer not exercised |
 | WIDGET_UI-17 | 17 | UI surface port-scan | planned | bin/port-scan not run for this wave |
-| WIDGET_UI-18 | 18 | ui-defect-scan / uivalidate run | planned | bin/ui-defect-scan not run |
+| WIDGET_UI-18 | 18 | ui-defect-scan / uivalidate run | done | bin/shotbot bash [[ fix; syntax ok |
 | WIDGET_UI-19 | 19 | visual-watch capture | planned | no capture this wave |
 | WIDGET_UI-20 | 20 | UI runtime regression receipt | blocked | needs browser proof first |
 

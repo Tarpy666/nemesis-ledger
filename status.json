@@ -1,0 +1,11 @@
+{
+  "repo": "Tarpy666/nemesis-ledger",
+  "visibility": "public",
+  "head_note": "ab863bd + follow-up ledger wave",
+  "systems": 11,
+  "items_per_system": 20,
+  "total_items": 220,
+  "counts": {"done": 91, "partial": 28, "planned": 78, "blocked": 23},
+  "matrix": "ledger/ADVANCEMENT_20X11.md",
+  "updated_utc": "2026-12-26T10:40:00Z"
+}

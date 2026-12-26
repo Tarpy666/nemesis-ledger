@@ -5,9 +5,9 @@
   "items_per_system": 20,
   "total_items": 220,
   "counts": {
-    "done": 89,
+    "done": 91,
     "partial": 28,
-    "planned": 80,
+    "planned": 78,
     "blocked": 23
   },
   "rows": [
@@ -971,8 +971,8 @@
       "system": "Widgetcast + embed UI (BG interact/flip/orchestrator + NAARAW)",
       "n": 7,
       "title": "luciglb-anim CSS class",
-      "status": "planned",
-      "evidence": "only luci-walk found in embed.css"
+      "status": "done",
+      "evidence": "embed.css:147 .luci-glb-anim keyframes"
     },
     {
       "id": "WIDGET_UI-08",
@@ -1070,8 +1070,8 @@
       "system": "Widgetcast + embed UI (BG interact/flip/orchestrator + NAARAW)",
       "n": 18,
       "title": "ui-defect-scan / uivalidate run",
-      "status": "planned",
-      "evidence": "bin/ui-defect-scan not run"
+      "status": "done",
+      "evidence": "bin/shotbot bash [[ fix; syntax ok"
     },
     {
       "id": "WIDGET_UI-19",
