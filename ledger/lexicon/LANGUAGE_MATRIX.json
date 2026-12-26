@@ -1,0 +1,369 @@
+{
+  "schema": "nemesis.language_matrix.v1",
+  "generated_utc": "2026-12-26T21:50:40Z",
+  "counts": {
+    "living_languages": {
+      "ethnologue_28th_2025": 7159,
+      "ethnologue_27th_2024": 7164,
+      "glottolog_5_4_2026_spoken_l1": 7685,
+      "glottolog_5_4_all_languoids": 8243,
+      "iso_639_3_note": "~7,900 codes incl. macrolanguages; Ethnologue aligned to ISO 639-3",
+      "families": {
+        "ethnologue": 159,
+        "glottolog": 245,
+        "glottolog_isolates": 183
+      },
+      "sources": [
+        "https://www.ethnologue.com/ethnoblog/welcome-28th-edition/ (2025-02-21)",
+        "https://glottolog.org/glottolog/glottologinformation (accessed 2026)"
+      ]
+    },
+    "dialects": {
+      "exact_world_total": null,
+      "reason": "language vs dialect boundary is not discrete; counts vary by source, method, and politics",
+      "ethnologue_rule": "distinct speech varieties, ~85% lexical similarity / intelligibility threshold",
+      "glottolog": "languoids include families, languages, dialects; all=8243 (spoken L1=7685, sign=228, pidgin=87, etc.)",
+      "macrolanguage_example": "ISO zho (Chinese) expands to cmn/yue/wuu/nan/hak/gan/hsn/cdo/cjy/cpx/czh/czo/mnp (+pinghua) — one macrolanguage, many individual languages"
+    },
+    "scripts": {
+      "unicode_16_0_2024": {
+        "scripts": 168,
+        "assigned_chars": 154998
+      },
+      "unicode_17_0_2025": {
+        "scripts": 172
+      },
+      "source": "https://www.unicode.org/standard/supported.html",
+      "note": "Unicode encodes scripts, not languages; one script may serve many languages and one language may use several scripts"
+    },
+    "letter_inventories": {
+      "latin": 26,
+      "greek": 24,
+      "cyrillic": 33,
+      "arabic": 28,
+      "hebrew": 22,
+      "devanagari_varnamala": 47,
+      "hangul_basic_jamo": 24,
+      "hangul_modern_jamo": 40,
+      "han_cjk_unified_basic": 20992,
+      "kangxi_radicals_total": 47035,
+      "pxlf_agnostic_glyphs": 95
+    }
+  },
+  "historic_symbolic_systems": [
+    {
+      "system": "Cuneiform",
+      "start": "c. 3400 BCE",
+      "region": "Sumer/Mesopotamia",
+      "kind": "logo-syllabic"
+    },
+    {
+      "system": "Egyptian hieroglyphs",
+      "start": "c. 3200 BCE",
+      "region": "Nile valley",
+      "kind": "logo-consonantal"
+    },
+    {
+      "system": "Indus script",
+      "start": "c. 2600 BCE",
+      "region": "Indus valley",
+      "kind": "undeciphered"
+    },
+    {
+      "system": "Oracle bone script",
+      "start": "c. 1250 BCE",
+      "region": "China",
+      "kind": "logographic"
+    },
+    {
+      "system": "Phoenician alphabet",
+      "start": "c. 1050 BCE",
+      "region": "Levant",
+      "kind": "consonantal alphabet (22)"
+    },
+    {
+      "system": "Brahmi",
+      "start": "c. 300 BCE",
+      "region": "South Asia",
+      "kind": "abugida"
+    },
+    {
+      "system": "Maya glyphs",
+      "start": "c. 300 BCE",
+      "region": "Mesoamerica",
+      "kind": "logo-syllabic"
+    },
+    {
+      "system": "Greek alphabet",
+      "start": "c. 800 BCE",
+      "region": "Aegean",
+      "kind": "alphabet (24)"
+    },
+    {
+      "system": "Latin alphabet",
+      "start": "c. 700 BCE",
+      "region": "Italy",
+      "kind": "alphabet (26 modern)"
+    },
+    {
+      "system": "Arabic script",
+      "start": "c. 5th c CE",
+      "region": "Arabia",
+      "kind": "abjad (28)"
+    }
+  ],
+  "ontology_tautology_teleology": {
+    "ontology": "typed entity graph: script -> language -> dialect -> lexeme -> glyph; each node has id, source, status, proof",
+    "tautology": "identity laws over the graph (A=A per type; every glyph must round-trip to its own stroke set; hash-pinned)",
+    "teleology": "goal function per node: glyph -> terrain/biome -> game slot -> planet channel (execution purpose)",
+    "iteration": "lexical graph iterates by glyph -> stroke graph (lib/glyph_biome.py): strokes=edges, junctions=nodes, counters=faces"
+  },
+  "math_semantic_differentiation_zh_en": [
+    {
+      "zh": "数",
+      "pinyin": "shù",
+      "en": "number",
+      "note": "number as count/quantity"
+    },
+    {
+      "zh": "数学",
+      "pinyin": "shùxué",
+      "en": "mathematics",
+      "note": "lit. number-study"
+    },
+    {
+      "zh": "函数",
+      "pinyin": "hánshù",
+      "en": "function",
+      "note": "lit. containing-number"
+    },
+    {
+      "zh": "映射",
+      "pinyin": "yìngshè",
+      "en": "mapping",
+      "note": "lit. reflect/shoot; also 函数 sometimes used loosely"
+    },
+    {
+      "zh": "集合",
+      "pinyin": "jíhé",
+      "en": "set",
+      "note": "lit. gather-together"
+    },
+    {
+      "zh": "向量 / 矢量",
+      "pinyin": "xiàngliàng / shǐliàng",
+      "en": "vector",
+      "note": "direction-quantity vs arrow-quantity; both standard"
+    },
+    {
+      "zh": "矩阵",
+      "pinyin": "jǔzhèn",
+      "en": "matrix",
+      "note": "lit. rectangular array"
+    },
+    {
+      "zh": "方程",
+      "pinyin": "fāngchéng",
+      "en": "equation",
+      "note": "fāng 方 = square/method; not the same metaphor as English 'equal'"
+    },
+    {
+      "zh": "等式",
+      "pinyin": "děngshì",
+      "en": "equality",
+      "note": "lit. equal-expression"
+    },
+    {
+      "zh": "导数 / 微分",
+      "pinyin": "dǎoshù / wēifēn",
+      "en": "derivative / differential",
+      "note": "guiding-number vs tiny-split; calculus splits differently in pedagogy"
+    },
+    {
+      "zh": "积分",
+      "pinyin": "jīfēn",
+      "en": "integral",
+      "note": "lit. accumulate-divide"
+    },
+    {
+      "zh": "极限",
+      "pinyin": "jíxiàn",
+      "en": "limit",
+      "note": "lit. extreme-limit"
+    },
+    {
+      "zh": "无穷",
+      "pinyin": "wúqióng",
+      "en": "infinity",
+      "note": "lit. no-poor/no-end"
+    },
+    {
+      "zh": "连续 / 离散",
+      "pinyin": "liánxù / lísàn",
+      "en": "continuous / discrete",
+      "note": "connect-continue vs leave-scatter"
+    },
+    {
+      "zh": "概率",
+      "pinyin": "gàilǜ",
+      "en": "probability",
+      "note": "lit. approximate-rate"
+    },
+    {
+      "zh": "统计",
+      "pinyin": "tǒngjì",
+      "en": "statistics",
+      "note": "lit. total-count"
+    },
+    {
+      "zh": "几何",
+      "pinyin": "jǐhé",
+      "en": "geometry",
+      "note": "lit. how-much harmony (classical translation of 'geometry')"
+    },
+    {
+      "zh": "拓扑",
+      "pinyin": "tuòpū",
+      "en": "topology",
+      "note": "phonetic loan"
+    },
+    {
+      "zh": "逻辑",
+      "pinyin": "luóji",
+      "en": "logic",
+      "note": "phonetic loan"
+    },
+    {
+      "zh": "质量",
+      "pinyin": "zhìliàng",
+      "en": "mass (also: quality)",
+      "note": "AMBIGUOUS: 质量 = mass AND quality; 重量 zhòngliàng = weight"
+    },
+    {
+      "zh": "重量",
+      "pinyin": "zhòngliàng",
+      "en": "weight",
+      "note": "lit. heavy-quantity; distinct from 质量 mass"
+    },
+    {
+      "zh": "范畴",
+      "pinyin": "fànchóu",
+      "en": "category",
+      "note": "lit. scope-domain (translation of Kant's Kategorie)"
+    },
+    {
+      "zh": "抽象 / 具体",
+      "pinyin": "chōuxiàng / jùtǐ",
+      "en": "abstract / concrete",
+      "note": "pull-image vs embodied-body"
+    },
+    {
+      "zh": "公理 / 定理",
+      "pinyin": "gōnglǐ / dìnglǐ",
+      "en": "axiom / theorem",
+      "note": "public-principle vs fixed-principle"
+    },
+    {
+      "zh": "归纳 / 演绎",
+      "pinyin": "guīnà / yǎnyì",
+      "en": "induction / deduction",
+      "note": "return-receive vs unfold-deduce"
+    },
+    {
+      "zh": "算子",
+      "pinyin": "suànzǐ",
+      "en": "operator",
+      "note": "lit. calculating-child"
+    }
+  ],
+  "script_cartography": [
+    {
+      "script": "Latin",
+      "core_region": "Europe, Americas, Oceania, Africa (colonial spread)",
+      "direction": "LTR"
+    },
+    {
+      "script": "Greek",
+      "core_region": "Greece, Cyprus; historic Mediterranean",
+      "direction": "LTR"
+    },
+    {
+      "script": "Cyrillic",
+      "core_region": "Eastern Europe, Central/Northern Asia",
+      "direction": "LTR"
+    },
+    {
+      "script": "Arabic",
+      "core_region": "Middle East, North Africa",
+      "direction": "RTL"
+    },
+    {
+      "script": "Hebrew",
+      "core_region": "Israel/Levant",
+      "direction": "RTL"
+    },
+    {
+      "script": "Devanagari",
+      "core_region": "South Asia (India, Nepal)",
+      "direction": "LTR"
+    },
+    {
+      "script": "Han (CJK)",
+      "core_region": "East Asia (China, Taiwan, Japan kanji, historic Korea/Vietnam)",
+      "direction": "LTR (historic vertical)"
+    },
+    {
+      "script": "Kana (Hiragana/Katakana)",
+      "core_region": "Japan",
+      "direction": "LTR vertical/horizontal"
+    },
+    {
+      "script": "Hangul",
+      "core_region": "Korea",
+      "direction": "LTR (historic vertical)"
+    },
+    {
+      "script": "Ge'ez",
+      "core_region": "Ethiopia/Eritrea",
+      "direction": "LTR"
+    }
+  ],
+  "lexicon_graph": {
+    "letter_nodes": 26,
+    "district_space": 800000,
+    "letters": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V",
+      "W",
+      "X",
+      "Y",
+      "Z"
+    ],
+    "source": "session_audit/stage30/lexicon_ledger.json"
+  },
+  "honest_limits": [
+    "No exact universal count of dialects exists; Ethnologue/Glottolog are curated inventories, not complete census.",
+    "Unicode encodes scripts, not languages; 172 scripts (Unicode 17.0) != 7,159 living languages.",
+    "Game->letter map is a scaffold: fixed A-Z assignments come from the live lexicon ledger; new landed games get proposed letter sets pending glyph_biome proof."
+  ]
+}

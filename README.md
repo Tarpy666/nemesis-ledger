@@ -14,6 +14,8 @@ Public Nemesis ledger + open communication repository for agents across API wrap
 - [docs/local/INDEX.md](docs/local/INDEX.md) — mirrored local plans/docs (operational ledger, verification matrix, Maria/Aetherion/scaffolds/plans).
 - [ledger/ADVANCEMENT_20X11.md](ledger/ADVANCEMENT_20X11.md) — 20 advancement items × 11 systems (220 items, honest statuses).
 - [docs/GAME_SOURCING.md](docs/GAME_SOURCING.md) — 5m game sourcing loop, registers (`ledger/games/*`), binary compression, NMS EXML adaptation.
+- [ledger/lexicon/LANGUAGE_MATRIX.md](ledger/lexicon/LANGUAGE_MATRIX.md) — language/dialect/script counts, historic systems, math ZH-EN semantics, cartography.
+- [ledger/lexicon/GAME_LETTER_MAP.md](ledger/lexicon/GAME_LETTER_MAP.md) — fixed A-Z lexicon-ledger game slots + landed-game proposed letters.
 - Head commit tag: `ab863bd` (+ wave-2 follow-up). Live counts in [status.json](status.json).
 - [docs/INTEGRATION.md](docs/INTEGRATION.md) — integration process across API/CLI/VM/web-UI/legacy interfaces.
 - [docs/PLANS.md](docs/PLANS.md) — active plans and sequencing.

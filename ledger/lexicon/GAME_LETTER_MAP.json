@@ -1,0 +1,260 @@
+{
+  "schema": "nemesis.game_letter_map.v1",
+  "generated_utc": "2026-12-26T21:50:40Z",
+  "fixed_lexicon_assignments": {
+    "compress-pcode-001": [
+      {
+        "letter": "A",
+        "nms_biome_word": "ALIEN",
+        "district_start": 1,
+        "district_end": 30770,
+        "planet_slot": "nms.event_bus.biome.alien"
+      },
+      {
+        "letter": "E",
+        "nms_biome_word": "BARREN",
+        "district_start": 123081,
+        "district_end": 153850,
+        "planet_slot": "nms.event_bus.biome.barren"
+      },
+      {
+        "letter": "I",
+        "nms_biome_word": "COMMON",
+        "district_start": 246161,
+        "district_end": 276930,
+        "planet_slot": "nms.event_bus.biome.common"
+      },
+      {
+        "letter": "M",
+        "nms_biome_word": "GLOWING",
+        "district_start": 369241,
+        "district_end": 400010,
+        "planet_slot": "nms.event_bus.biome.glowing"
+      },
+      {
+        "letter": "Q",
+        "nms_biome_word": "UNDERWATER",
+        "district_start": 492321,
+        "district_end": 523090,
+        "planet_slot": "nms.event_bus.biome.underwater"
+      },
+      {
+        "letter": "U",
+        "nms_biome_word": "DESERT",
+        "district_start": 615401,
+        "district_end": 646170,
+        "planet_slot": "nms.event_bus.biome.desert"
+      },
+      {
+        "letter": "Y",
+        "nms_biome_word": "PLANET",
+        "district_start": 738481,
+        "district_end": 769250,
+        "planet_slot": "nms.event_bus.biome.planet"
+      }
+    ],
+    "compress-pcode-002_json": [
+      {
+        "letter": "B",
+        "nms_biome_word": "WOODLAND",
+        "district_start": 30771,
+        "district_end": 61540,
+        "planet_slot": "nms.event_bus.biome.woodland"
+      },
+      {
+        "letter": "F",
+        "nms_biome_word": "SWAMP",
+        "district_start": 153851,
+        "district_end": 184620,
+        "planet_slot": "nms.event_bus.biome.swamp"
+      },
+      {
+        "letter": "J",
+        "nms_biome_word": "CORAL",
+        "district_start": 276931,
+        "district_end": 307700,
+        "planet_slot": "nms.event_bus.biome.coral"
+      },
+      {
+        "letter": "N",
+        "nms_biome_word": "RADIOACTIVE",
+        "district_start": 400011,
+        "district_end": 430780,
+        "planet_slot": "nms.event_bus.biome.radioactive"
+      },
+      {
+        "letter": "R",
+        "nms_biome_word": "BIOMES",
+        "district_start": 523091,
+        "district_end": 553860,
+        "planet_slot": "nms.event_bus.biome.biomes"
+      },
+      {
+        "letter": "V",
+        "nms_biome_word": "OCEAN",
+        "district_start": 646171,
+        "district_end": 676940,
+        "planet_slot": "nms.event_bus.biome.ocean"
+      },
+      {
+        "letter": "Z",
+        "nms_biome_word": "PLANETWATER",
+        "district_start": 769251,
+        "district_end": 800000,
+        "planet_slot": "nms.event_bus.biome.planetwater"
+      }
+    ],
+    "hyd-conveyor-002": [
+      {
+        "letter": "C",
+        "nms_biome_word": "NEVADA",
+        "district_start": 61541,
+        "district_end": 92310,
+        "planet_slot": "nms.event_bus.biome.nevada"
+      },
+      {
+        "letter": "G",
+        "nms_biome_word": "ALPINE",
+        "district_start": 184621,
+        "district_end": 215390,
+        "planet_slot": "nms.event_bus.biome.alpine"
+      },
+      {
+        "letter": "K",
+        "nms_biome_word": "CRYSTAL",
+        "district_start": 307701,
+        "district_end": 338470,
+        "planet_slot": "nms.event_bus.biome.crystal"
+      },
+      {
+        "letter": "O",
+        "nms_biome_word": "RAINFOREST",
+        "district_start": 430781,
+        "district_end": 461550,
+        "planet_slot": "nms.event_bus.biome.rainforest"
+      },
+      {
+        "letter": "S",
+        "nms_biome_word": "NPCS",
+        "district_start": 553861,
+        "district_end": 584630,
+        "planet_slot": "nms.event_bus.biome.npcs"
+      },
+      {
+        "letter": "W",
+        "nms_biome_word": "SNOW",
+        "district_start": 676941,
+        "district_end": 707710,
+        "planet_slot": "nms.event_bus.biome.snow"
+      }
+    ],
+    "s8-cli-as-game-001_json": [
+      {
+        "letter": "D",
+        "nms_biome_word": "SCORCHED",
+        "district_start": 92311,
+        "district_end": 123080,
+        "planet_slot": "nms.event_bus.biome.scorched"
+      },
+      {
+        "letter": "H",
+        "nms_biome_word": "CAVE",
+        "district_start": 215391,
+        "district_end": 246160,
+        "planet_slot": "nms.event_bus.biome.cave"
+      },
+      {
+        "letter": "L",
+        "nms_biome_word": "FROZEN",
+        "district_start": 338471,
+        "district_end": 369240,
+        "planet_slot": "nms.event_bus.biome.frozen"
+      },
+      {
+        "letter": "P",
+        "nms_biome_word": "TOXIC",
+        "district_start": 461551,
+        "district_end": 492320,
+        "planet_slot": "nms.event_bus.biome.toxic"
+      },
+      {
+        "letter": "T",
+        "nms_biome_word": "CREATURES",
+        "district_start": 584631,
+        "district_end": 615400,
+        "planet_slot": "nms.event_bus.biome.creatures"
+      },
+      {
+        "letter": "X",
+        "nms_biome_word": "TERRAIN",
+        "district_start": 707711,
+        "district_end": 738480,
+        "planet_slot": "nms.event_bus.biome.terrain"
+      }
+    ]
+  },
+  "landed_games": [
+    {
+      "id": "mari0-osx_202101",
+      "title": "Mari0",
+      "biomes": [
+        "portal-2d"
+      ],
+      "path": "/opt/opencode-rebrand/embed/games/mari0-osx_202101",
+      "proposed_letters": [
+        "A",
+        "I",
+        "M",
+        "R"
+      ]
+    },
+    {
+      "id": "minetest-0.4.17.1",
+      "title": "Minetest 0.4.17.1",
+      "biomes": [
+        "voxel-sandbox"
+      ],
+      "path": "/opt/opencode-rebrand/embed/games/minetest-0.4.17.1",
+      "proposed_letters": [
+        "E",
+        "I",
+        "M",
+        "N",
+        "S",
+        "T"
+      ]
+    },
+    {
+      "id": "openarena_202511",
+      "title": "OpenArena 0.8.8",
+      "biomes": [
+        "arena-fps"
+      ],
+      "path": "/opt/opencode-rebrand/embed/games/openarena-0.8.8",
+      "proposed_letters": [
+        "A",
+        "E",
+        "N",
+        "O",
+        "P",
+        "R"
+      ]
+    },
+    {
+      "id": "BLUS00760",
+      "title": "Skate 3",
+      "biomes": [
+        "skate-urban"
+      ],
+      "path": "/opt/opencode-rebrand/games/Skate 3 [BLUS00760]",
+      "proposed_letters": [
+        "A",
+        "E",
+        "K",
+        "S",
+        "T"
+      ]
+    }
+  ],
+  "rule": "letters A-Z come from session_audit/stage30/lexicon_ledger.json (district space 800000, block 30770); landed-game proposed_letters derive from title graphemes until glyph_biome proof assigns them"
+}
