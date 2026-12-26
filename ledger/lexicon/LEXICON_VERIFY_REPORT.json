@@ -1,0 +1,316 @@
+{
+  "schema": "nemesis.lexicon_verify_report.v1",
+  "ticket": "LEXICON-VERIFY-001",
+  "wo_id": "WO-LEXICON-VERIFY-001",
+  "generated_utc": "2026-12-26T21:55:30Z",
+  "mode": "read-only-audit",
+  "checks": {
+    "provenance": {
+      "count_checks": [
+        {
+          "name": "glottolog_spoken_l1",
+          "expected": 7685,
+          "recorded": 7685,
+          "live": 7685,
+          "url": "https://glottolog.org/glottolog/glottologinformation",
+          "recorded_matches_expected": true,
+          "live_matches": true,
+          "status": "confirmed"
+        },
+        {
+          "name": "ethnologue_28th",
+          "expected": 7159,
+          "recorded": 7159,
+          "live": 7159,
+          "url": "https://en.wikipedia.org/wiki/Ethnologue (citing Ethnologue 28th ed.)",
+          "recorded_matches_expected": true,
+          "live_matches": true,
+          "status": "confirmed"
+        },
+        {
+          "name": "unicode_17_scripts",
+          "expected": 172,
+          "recorded": 172,
+          "live": 172,
+          "url": "https://www.unicode.org/standard/supported.html",
+          "recorded_matches_expected": true,
+          "live_matches": true,
+          "status": "confirmed"
+        }
+      ],
+      "live_values": {
+        "glottolog_spoken_l1": 7685,
+        "ethnologue_28th": 7159,
+        "unicode_17_scripts": 172
+      },
+      "provenance": {
+        "has_ethnologue_source_url": true,
+        "has_glottolog_source_url": true,
+        "has_unicode_source_url": true,
+        "editions_present": true,
+        "scope_fields_present": false
+      }
+    },
+    "typed_ontology": {
+      "explicit_node_type_registry_present": false,
+      "distinctions_named_in_text": {
+        "language": true,
+        "languoid": false,
+        "dialect": true,
+        "macrolanguage": false,
+        "script": true,
+        "glyph": true,
+        "lexeme": true,
+        "writing system": false
+      },
+      "all_distinctions_named": false,
+      "tautology_separated_relations_present": false
+    },
+    "allocation": {
+      "letter_count": 26,
+      "expected_letters_ok": true,
+      "duplicate_letters": 0,
+      "range_total": 800000,
+      "total_ok": true,
+      "contiguous_1_to_800000": true,
+      "balanced_remainder_ok": false,
+      "balanced_rule": "800000 = 26*30769 + 6; 6 letters get 30770, 20 get 30769",
+      "observed_spans": {
+        "min": 30750,
+        "max": 30770,
+        "count_30770": 25,
+        "count_30769": 0,
+        "other": {
+          "Z": 30750
+        }
+      },
+      "observed": {
+        "A": 30770,
+        "B": 30770,
+        "C": 30770,
+        "D": 30770,
+        "E": 30770,
+        "F": 30770,
+        "G": 30770,
+        "H": 30770,
+        "I": 30770,
+        "J": 30770,
+        "K": 30770,
+        "L": 30770,
+        "M": 30770,
+        "N": 30770,
+        "O": 30770,
+        "P": 30770,
+        "Q": 30770,
+        "R": 30770,
+        "S": 30770,
+        "T": 30770,
+        "U": 30770,
+        "V": 30770,
+        "W": 30770,
+        "X": 30770,
+        "Y": 30770,
+        "Z": 30750
+      }
+    },
+    "historic_systems": {
+      "count": 10,
+      "missing_explicit_decipherment_status": [
+        "Cuneiform",
+        "Egyptian hieroglyphs",
+        "Indus script",
+        "Oracle bone script",
+        "Phoenician alphabet",
+        "Brahmi",
+        "Maya glyphs",
+        "Greek alphabet",
+        "Latin alphabet",
+        "Arabic script"
+      ],
+      "indus_undeciphered_marked": true,
+      "typology_separated": true
+    },
+    "cartography": {
+      "scripts": 10,
+      "single_core_region_string_count": 10,
+      "many_to_many_regions_count": 0,
+      "has_historical_current_minority_split": false
+    },
+    "semantic_math": {
+      "count": 26,
+      "missing_required_fields": [],
+      "polysemous_flagged": [
+        "映射",
+        "向量 / 矢量",
+        "导数 / 微分",
+        "连续 / 离散",
+        "质量",
+        "抽象 / 具体",
+        "公理 / 定理",
+        "归纳 / 演绎"
+      ],
+      "confidence_field_count": 0
+    },
+    "glyph_roundtrip": {
+      "glyph_biome": {
+        "glyphs_tested": 4,
+        "passed": 4,
+        "all_roundtrip_ok": true,
+        "detail": {
+          "A": {
+            "serialization_roundtrip": true,
+            "graph_hash_equal": true,
+            "graph_reconstruction_equal": true,
+            "vertices": 5,
+            "edges": 5,
+            "junctions": 2,
+            "counters": 1
+          },
+          "B": {
+            "serialization_roundtrip": true,
+            "graph_hash_equal": true,
+            "graph_reconstruction_equal": true,
+            "vertices": 9,
+            "edges": 10,
+            "junctions": 2,
+            "counters": 2
+          },
+          "O": {
+            "serialization_roundtrip": true,
+            "graph_hash_equal": true,
+            "graph_reconstruction_equal": true,
+            "vertices": 16,
+            "edges": 16,
+            "junctions": 0,
+            "counters": 1
+          },
+          "R": {
+            "serialization_roundtrip": true,
+            "graph_hash_equal": true,
+            "graph_reconstruction_equal": true,
+            "vertices": 8,
+            "edges": 8,
+            "junctions": 2,
+            "counters": 1
+          }
+        }
+      },
+      "pxlf": {
+        "file": "/root/.opencode/session_audit/stage30/fonts/agnostic.pxl",
+        "file_sha256": "89701fea04fadc1978167a9b70accfc7e20a0d0ece08d1a4420167c6c0dadb8e",
+        "glyphs": 95,
+        "decode_encode_decode_equal": true,
+        "glyph_dict_sha256": "20cf566e4754df050bf87d820d3248234c2c30b66f6c995dd636b56d3754d42f",
+        "repacked_bytes": 2790,
+        "original_bytes": 2790
+      }
+    },
+    "game_integration": {
+      "lexicon_games": [
+        "compress-pcode-001",
+        "compress-pcode-002_json",
+        "hyd-conveyor-002",
+        "s8-cli-as-game-001_json"
+      ],
+      "game_ir_files": [
+        "compress-pcode-001",
+        "compress-pcode-002_json",
+        "hyd-conveyor-002",
+        "s8-cli-as-game-001_json"
+      ],
+      "dangling_game_ir_refs": [],
+      "landed_games": 4,
+      "landed_issues": [],
+      "duplicate_letter_ids": 0,
+      "duplicate_planet_slots": 0,
+      "proposed_marked_non_authoritative": true,
+      "confirmed_slots": 26,
+      "proposed_games": 4
+    }
+  },
+  "classifications": {
+    "confirmed": [
+      "26 lexicon_ledger A-Z slot ranges (contiguous, sum=800000)",
+      "Glottolog live L1 count 7685",
+      "Unicode live 172 scripts"
+    ],
+    "proposed": [
+      "landed game grapheme letters (OpenArena, Skate3, Minetest, Mari0)",
+      "amalgamation plans"
+    ],
+    "disputed": [
+      "Ethnologue 7159 vs Glottolog 7685 (different units: living inventory vs spoken L1 entries)",
+      "language/dialect boundary (method-dependent)"
+    ],
+    "undeciphered": [
+      "Indus script"
+    ]
+  },
+  "discrepancies": [
+    {
+      "id": "ALLOC-REMAINDER",
+      "severity": "high",
+      "area": "allocation",
+      "detail": "800000/26 gives remainder 6; current spans {'min': 30750, 'max': 30770, 'count_30770': 25, 'count_30769': 0, 'other': {'Z': 30750}} (unbalanced, last node absorbed remainder)",
+      "proposed_fix": "800000 = 26*30769 + 6; 6 letters get 30770, 20 get 30769; apply remainder to first 6 letters A-F; reissue ledger (requires separate approved edit)"
+    },
+    {
+      "id": "ONTO-NO-TYPED-REGISTRY",
+      "severity": "medium",
+      "area": "ontology",
+      "detail": "node types described in prose only; no explicit machine-readable node_types registry / allowed transitions",
+      "proposed_fix": "add node_types[] + allowed edge transition matrix to matrix schema"
+    },
+    {
+      "id": "TAUT-RELATIONS",
+      "severity": "medium",
+      "area": "tautology",
+      "detail": "serialization_roundtrip, canonical_identity, semantic_equivalence not declared as separate relations",
+      "proposed_fix": "declare three distinct relation predicates; keep hash == canonical_identity only"
+    },
+    {
+      "id": "HIST-STATUS",
+      "severity": "medium",
+      "area": "historic-systems",
+      "detail": "historic systems lack explicit status field (deciphered/undeciphered/partially): Cuneiform, Egyptian hieroglyphs, Indus script, Oracle bone script, Phoenician alphabet, Brahmi, Maya glyphs, Greek alphabet, Latin alphabet, Arabic script",
+      "proposed_fix": "add status + typology class; mark Indus undeciphered"
+    },
+    {
+      "id": "CART-MANY-TO-MANY",
+      "severity": "medium",
+      "area": "cartography",
+      "detail": "script cartography is single core_region string per script; no many-to-many historical/current/minority usage",
+      "proposed_fix": "change regions to list of {region, usage:historical|current|minority, period}"
+    },
+    {
+      "id": "MATH-CONFIDENCE",
+      "severity": "low",
+      "area": "semantic",
+      "detail": "Mandarin-English math terms have notes/polysemy flags but no translation confidence or context field",
+      "proposed_fix": "add context + confidence + polysemy[] per term"
+    }
+  ],
+  "git_commit": "43d3f36",
+  "source_hashes": {
+    "pre": {
+      "lexicon_ledger": "52c8db1fa902b674a4760998f0ae64ced4cdcb8b69b5405d154bca701b8c4c29",
+      "language_matrix": "ac89eb3758ec25ea98e1a224d11319da3c7eae68c06c7d19ab253c5803d05e9e",
+      "game_letter_map": "0cb4e70f1687f0566e4cbffc0df86f4a63034647ce65528d09856e99809e8eb1",
+      "game_register": "fa25edde5f7a944025c666674bf8b9b363b76ef1d5b76692c55a0842c4516739",
+      "biome_register": "305197632dcd73ea9b6cf4f50f695f108daa7874ba43e228ff97141aae50ceeb",
+      "amalgamation_register": "4ac0c5c1cb21ab5f52b2a5871a249619dac60527ab348b140aa7e4b906ebf036"
+    },
+    "post": {
+      "lexicon_ledger": "52c8db1fa902b674a4760998f0ae64ced4cdcb8b69b5405d154bca701b8c4c29",
+      "language_matrix": "ac89eb3758ec25ea98e1a224d11319da3c7eae68c06c7d19ab253c5803d05e9e",
+      "game_letter_map": "0cb4e70f1687f0566e4cbffc0df86f4a63034647ce65528d09856e99809e8eb1",
+      "game_register": "fa25edde5f7a944025c666674bf8b9b363b76ef1d5b76692c55a0842c4516739",
+      "biome_register": "305197632dcd73ea9b6cf4f50f695f108daa7874ba43e228ff97141aae50ceeb",
+      "amalgamation_register": "4ac0c5c1cb21ab5f52b2a5871a249619dac60527ab348b140aa7e4b906ebf036"
+    },
+    "unchanged": true
+  },
+  "discrepancy_count": 6,
+  "report_sha256": "06ce85d446bda46b49f31d31d266d667ee1c11e8f8413b803bd006b0a6a1c2a5",
+  "dock_ticket": "TKT-4d64cfc4e74cf9d9"
+}
