@@ -1,0 +1,61 @@
+{
+  "schema": "nemesis.amalgamation_register.v1",
+  "generated_utc": "2026-12-26T21:45:43Z",
+  "amalgams": [
+    {
+      "id": "amalgam-arena-fps",
+      "components": [
+        "arena-fps",
+        "barren",
+        "arctic"
+      ],
+      "planet": "nemesis:arena-fps",
+      "nms_biome": "barren",
+      "status": "adapted"
+    },
+    {
+      "id": "amalgam-skate-urban",
+      "components": [
+        "skate-urban",
+        "desert",
+        "skate3-param"
+      ],
+      "planet": "nemesis:skate-urban",
+      "nms_biome": "desert",
+      "status": "adapted"
+    },
+    {
+      "id": "amalgam-voxel-sandbox",
+      "components": [
+        "voxel-sandbox",
+        "lush",
+        "verdant"
+      ],
+      "planet": "nemesis:voxel-sandbox",
+      "nms_biome": "lush",
+      "status": "planned"
+    },
+    {
+      "id": "amalgam-portal-2d",
+      "components": [
+        "portal-2d",
+        "toxic"
+      ],
+      "planet": "nemesis:portal-2d",
+      "nms_biome": "toxic",
+      "status": "planned"
+    },
+    {
+      "id": "amalgam-social-layer",
+      "components": [
+        "office",
+        "school",
+        "social-wardrobe",
+        "home"
+      ],
+      "planet": "nemesis:social",
+      "nms_biome": "lush",
+      "status": "planned"
+    }
+  ]
+}

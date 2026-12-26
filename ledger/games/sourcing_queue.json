@@ -1,0 +1,86 @@
+{
+  "schema": "nemesis.game_sourcing_queue.v1",
+  "policy": "session_audit/tandem/SOURCE_POLICY.md (archive.org + gog-unlocked.com only)",
+  "dest": "/opt/opencode-rebrand/fetch/downloads",
+  "cadence": "one item per 5m tick; disk headroom guard before download",
+  "items": [
+    {
+      "id": "openarena_202511",
+      "title": "OpenArena 0.8.8",
+      "license": "CC0-1.0",
+      "biome": "arena-fps",
+      "priority": 1,
+      "include": [
+        "openarena-0.8.8/*"
+      ],
+      "max": 80000000,
+      "landed_path": "/opt/opencode-rebrand/embed/games/openarena-0.8.8",
+      "status": "landed"
+    },
+    {
+      "id": "BLES00760",
+      "title": "Skate 3 (PS3 BLES00760)",
+      "license": "archive.org item (provenance recorded)",
+      "biome": "skate-urban",
+      "priority": 2,
+      "include": [
+        "skate-3.zip"
+      ],
+      "max": 7000000000,
+      "landed_path": "/opt/opencode-rebrand/games/Skate 3 [BLUS00760]",
+      "status": "landed"
+    },
+    {
+      "id": "minetest-0.4.17.1",
+      "title": "Minetest 0.4.17.1",
+      "license": "LGPL-2.1+ (Minetest)",
+      "biome": "voxel-sandbox",
+      "priority": 3,
+      "include": [
+        "minetest-0.4.17.1-source_code.zip",
+        "minetest-0.4.17.1-win64.zip",
+        "Minetest-0.4.17.1-2.apk"
+      ],
+      "max": 60000000,
+      "status": "landed"
+    },
+    {
+      "id": "mari0-osx_202101",
+      "title": "Mari0",
+      "license": "zlib/libre game (LÖVE)",
+      "biome": "portal-2d",
+      "priority": 4,
+      "include": [
+        "mari0-linux.zip",
+        "mari0-master.zip"
+      ],
+      "max": 30000000,
+      "status": "landed"
+    },
+    {
+      "id": "AssaultCube_v0_93_exe",
+      "title": "AssaultCube v0.93",
+      "license": "zlib (AssaultCube)",
+      "biome": "arena-fps",
+      "priority": 5,
+      "include": [
+        "AssaultCube_v0.93.exe"
+      ],
+      "max": 30000000,
+      "status": "queued"
+    },
+    {
+      "id": "xonotic-0.8.5",
+      "title": "Xonotic 0.8.5",
+      "license": "GPLv2+ (Xonotic)",
+      "biome": "arena-fps",
+      "priority": 9,
+      "include": [
+        "xonotic-0.8.5.zip"
+      ],
+      "max": 1300000000,
+      "min_free_mb": 3000,
+      "status": "deferred_disk"
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "schema": "nemesis.biome_register.v1",
+  "generated_utc": "2026-12-26T21:45:43Z",
+  "total_biomes": 16,
+  "biomes": [
+    {
+      "id": "arctic",
+      "kind": "built-in-games",
+      "source": "stage30/builds",
+      "nms_biome": "arctic",
+      "substrate": "petg",
+      "planet": "planet-arctic",
+      "status": "built",
+      "amalgamate": false,
+      "planet_target": "planet-arctic"
+    },
+    {
+      "id": "arena-fps",
+      "kind": "game-source",
+      "source": "openarena_202511",
+      "game": "OpenArena 0.8.8",
+      "nms_biome": "barren",
+      "status": "landed",
+      "amalgamate": true,
+      "planet_target": "nemesis:arena-fps",
+      "games": [
+        "AssaultCube_v0_93_exe",
+        "xonotic-0.8.5"
+      ],
+      "nms_exml": "stage30/mods/games/arena-fps/NMS_ARENA-FPS.exml",
+      "nms_compatible": true
+    },
+    {
+      "id": "barren",
+      "kind": "built-in-games",
+      "source": "stage30/builds",
+      "nms_biome": "barren",
+      "substrate": "pla_bio",
+      "planet": "planet-barren",
+      "status": "built",
+      "amalgamate": false,
+      "planet_target": "planet-barren"
+    },
+    {
+      "id": "desert",
+      "kind": "built-in-games",
+      "source": "stage30/builds",
+      "nms_biome": "desert",
+      "substrate": "biopoly_mycelium",
+      "planet": "planet-desert",
+      "status": "built",
+      "amalgamate": false,
+      "planet_target": "planet-desert"
+    },
+    {
+      "id": "home",
+      "kind": "aperture-social",
+      "source": "aperture-nemesis-biomes",
+      "nms_biome": "lush",
+      "status": "declared",
+      "amalgamate": true,
+      "planet_target": "nemesis:home",
+      "nms_exml": "stage30/mods/games/home/NMS_HOME.exml",
+      "nms_compatible": true
+    },
+    {
+      "id": "lush",
+      "kind": "built-in-games",
+      "source": "stage30/builds",
+      "nms_biome": "lush",
+      "substrate": "pla_bio",
+      "planet": "planet-lush",
+      "status": "built",
+      "amalgamate": false,
+      "planet_target": "planet-lush"
+    },
+    {
+      "id": "ocean",
+      "kind": "built-in-games",
+      "source": "stage30/builds",
+      "nms_biome": "ocean",
+      "substrate": "resin_uv",
+      "planet": "planet-ocean",
+      "status": "built",
+      "amalgamate": false,
+      "planet_target": "planet-ocean"
+    },
+    {
+      "id": "office",
+      "kind": "aperture-social",
+      "source": "aperture-nemesis-biomes",
+      "nms_biome": "lush",
+      "status": "declared",
+      "amalgamate": true,
+      "planet_target": "nemesis:office",
+      "nms_exml": "stage30/mods/games/office/NMS_OFFICE.exml",
+      "nms_compatible": true
+    },
+    {
+      "id": "portal-2d",
+      "kind": "game-source",
+      "source": "mari0-osx_202101",
+      "game": "Mari0",
+      "nms_biome": "toxic",
+      "status": "landed",
+      "amalgamate": true,
+      "planet_target": "nemesis:portal-2d",
+      "nms_exml": "stage30/mods/games/portal-2d/NMS_PORTAL-2D.exml",
+      "nms_compatible": true
+    },
+    {
+      "id": "school",
+      "kind": "aperture-social",
+      "source": "aperture-nemesis-biomes",
+      "nms_biome": "lush",
+      "status": "declared",
+      "amalgamate": true,
+      "planet_target": "nemesis:school",
+      "nms_exml": "stage30/mods/games/school/NMS_SCHOOL.exml",
+      "nms_compatible": true
+    },
+    {
+      "id": "skate-urban",
+      "kind": "game-source",
+      "source": "BLUS00760",
+      "game": "Skate 3",
+      "nms_biome": "desert",
+      "status": "landed",
+      "amalgamate": true,
+      "planet_target": "nemesis:skate-urban",
+      "games": [
+        "BLES00760",
+        "BLUS30464"
+      ],
+      "nms_exml": "stage30/mods/games/skate-urban/NMS_SKATE-URBAN.exml",
+      "nms_compatible": true
+    },
+    {
+      "id": "social-wardrobe",
+      "kind": "aperture-social",
+      "source": "aperture-nemesis-biomes",
+      "nms_biome": "lush",
+      "status": "declared",
+      "amalgamate": true,
+      "planet_target": "nemesis:social-wardrobe",
+      "nms_exml": "stage30/mods/games/social-wardrobe/NMS_SOCIAL-WARDROBE.exml",
+      "nms_compatible": true
+    },
+    {
+      "id": "toxic",
+      "kind": "built-in-games",
+      "source": "stage30/builds",
+      "nms_biome": "toxic",
+      "substrate": "aluminium",
+      "planet": "planet-toxic",
+      "status": "built",
+      "amalgamate": false,
+      "planet_target": "planet-toxic"
+    },
+    {
+      "id": "verdant",
+      "kind": "built-in-games",
+      "source": "stage30/builds",
+      "nms_biome": "verdant",
+      "substrate": "pla_bio",
+      "planet": "planet-verdant",
+      "status": "built",
+      "amalgamate": false,
+      "planet_target": "planet-verdant"
+    },
+    {
+      "id": "volcanic",
+      "kind": "built-in-games",
+      "source": "stage30/builds",
+      "nms_biome": "volcanic",
+      "substrate": "steel",
+      "planet": "planet-volcanic",
+      "status": "built",
+      "amalgamate": false,
+      "planet_target": "planet-volcanic"
+    },
+    {
+      "id": "voxel-sandbox",
+      "kind": "game-source",
+      "source": "minetest-0.4.17.1",
+      "game": "Minetest 0.4.17.1",
+      "nms_biome": "lush",
+      "status": "landed",
+      "amalgamate": true,
+      "planet_target": "nemesis:voxel-sandbox",
+      "nms_exml": "stage30/mods/games/voxel-sandbox/NMS_VOXEL-SANDBOX.exml",
+      "nms_compatible": true
+    }
+  ]
+}
