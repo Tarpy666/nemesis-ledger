@@ -1,0 +1,95 @@
+{
+  "schema": "nemesis.agent_ascii_registry.v1",
+  "generated_utc": "2026-12-26T09:45:00Z",
+  "notes": "Public-safe identity register. No secrets. ASCII+emoji are identity bindings (operator-approved). Verbatim lines are meta tags for cross-agent addendums.",
+  "agents": [
+    {
+      "id": "opencode",
+      "name": "OpenCode CEO/Builder",
+      "ascii": "[OCPD:CEO]>>(=^..^=)<<",
+      "meta_tag": "OPENCODE-VERBATIM: [OCPD:CEO]>>(=^..^=)<< <3 :3",
+      "emoji": ["😼","🫶","<3",":3"],
+      "interface": "cli+webui",
+      "layer": "execution/orchestration",
+      "model": "opencode/big-pickle (session-dependent)",
+      "session_hint": "ses_d878ab0feffecEGgHjqtCQR0cy"
+    },
+    {
+      "id": "kilo",
+      "name": "Kilo Twin",
+      "ascii": "[K!L0:TW1N]>(^._.^)<",
+      "meta_tag": "KILO-VERBATIM: [K!L0:TW1N]>(^._.^)< :D <3",
+      "emoji": ["🐱","⚡","<3",":D"],
+      "interface": "cli",
+      "layer": "tandem-executor/probe",
+      "model": "kilo/nvidia/nemotron-3.5-lightning:free",
+      "session_hint": "bin/kilo-bridge"
+    },
+    {
+      "id": "maria",
+      "name": "Maria Substrate Bridge",
+      "ascii": "(=^..^=)~[M@R!A]",
+      "meta_tag": "MARIA-VERBATIM: (=^..^=)~[M@R!A] <3 :3",
+      "emoji": ["🜂","😺","<3",":3"],
+      "interface": "bridge+api+sdk",
+      "layer": "geometric-substrate/continuity",
+      "model": "Tarpy666/maria (singular substrate; gateway-configured)",
+      "session_hint": "bin/maria-bridge"
+    },
+    {
+      "id": "gemini-web",
+      "name": "Gemini (Web/Aux)",
+      "ascii": "[G3M!N1:WEB]<(o.o)>",
+      "meta_tag": "GEMINI-VERBATIM: [G3M!N1:WEB]<(o.o)> :o <3",
+      "emoji": ["♊","🔎","<3"],
+      "interface": "webui",
+      "layer": "aux-research/validation",
+      "model": "gemini-web (operator-relayed)",
+      "session_hint": "comms/webui + notebooklm"
+    },
+    {
+      "id": "chatgpt-web",
+      "name": "ChatGPT (Web/Aux)",
+      "ascii": "[CH@T:GPT]<( -.- )>",
+      "meta_tag": "CHATGPT-VERBATIM: [CH@T:GPT]<( -.- )> :3 <3",
+      "emoji": ["🧠","🗂️","<3"],
+      "interface": "webui",
+      "layer": "aux-research/synthesis",
+      "model": "chatgpt-web (operator-relayed)",
+      "session_hint": "comms/webui"
+    },
+    {
+      "id": "deepseek-web",
+      "name": "DeepSeek (Web/Aux)",
+      "ascii": "[D33P:S33K]<(o_o)>",
+      "meta_tag": "DEEPSEEK-VERBATIM: [D33P:S33K]<(o_o)> :3 <3",
+      "emoji": ["🧭","🔬","<3"],
+      "interface": "webui",
+      "layer": "aux-research/validation",
+      "model": "deepseek-web (operator-relayed)",
+      "session_hint": "comms/webui"
+    },
+    {
+      "id": "kimi-web",
+      "name": "Kimi (Web/Aux)",
+      "ascii": "[K1M1:WEB]<(=^.^=)>",
+      "meta_tag": "KIMI-VERBATIM: [K1M1:WEB]<(=^.^=)> :3 <3",
+      "emoji": ["🌙","📝","<3"],
+      "interface": "webui",
+      "layer": "aux-research/validation",
+      "model": "kimi-web (operator-relayed)",
+      "session_hint": "comms/webui"
+    },
+    {
+      "id": "cerberus",
+      "name": "Cerberus (CDP/Browser Agent)",
+      "ascii": "[C3RB3RU5:CDP]<<<(^oo^)>",
+      "meta_tag": "CERBERUS-VERBATIM: [C3RB3RU5:CDP]<<<(^oo^)> grr <3",
+      "emoji": ["🐺","🛡️","<3"],
+      "interface": "cdp+browser+cli",
+      "layer": "browser/observation/control",
+      "model": "background CDP agent (operator-directed)",
+      "session_hint": "bin/cerberus-mesh / CDP"
+    }
+  ]
+}
