@@ -1,0 +1,202 @@
+#!/usr/bin/env python3
+"""fab-kit — package/verify fabrication kits for library download.
+
+  fab-kit verify <design_dir>            verify MANIFEST, STL hashes, mesh validity, docs
+  fab-kit pack <design_dir> [--out zip]  verify + build self-checking zip (KIT_INDEX + CHECKSUMS)
+  fab-kit inspect <zip>                  verify a kit zip offline from its own hashes
+
+Pure stdlib. Read-only on source; writes only the zip when packing.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import hashlib
+import json
+import os
+import sys
+import zipfile
+
+BASE = "/root/.opencode"
+sys.path.insert(0, os.path.join(BASE, "lib"))
+import fab_stl as F  # noqa: E402
+
+KIT_SCHEMA = "nemesis.fab_kit_index.v1"
+
+
+def ts():
+    return dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def sha_file(p):
+    h = hashlib.sha256()
+    with open(p, "rb") as f:
+        for c in iter(lambda: f.read(1 << 20), b""):
+            h.update(c)
+    return h.hexdigest()
+
+
+def sha_bytes(b):
+    return hashlib.sha256(b).hexdigest()
+
+
+def verify_dir(d):
+    mpath = os.path.join(d, "MANIFEST.json")
+    if not os.path.exists(mpath):
+        return {"ok": False, "error": "missing MANIFEST.json", "dir": d}
+    m = json.load(open(mpath))
+    issues = []
+    parts = []
+    for p in m.get("parts", []):
+        fp = os.path.join(d, p.get("file", ""))
+        row = {"name": p.get("name"), "qty": p.get("qty"), "file": p.get("file"), "exists": os.path.exists(fp)}
+        if not row["exists"]:
+            issues.append("missing part file %s" % p.get("file"))
+            row["ok"] = False
+            parts.append(row)
+            continue
+        sha = sha_file(fp)
+        row["sha256"] = sha
+        row["sha256_matches_manifest"] = (sha == p.get("sha256"))
+        if sha != p.get("sha256"):
+            issues.append("sha256 mismatch %s" % p.get("file"))
+        v = F.validate_stl(fp)
+        row["mesh_ok"] = v["ok"]
+        row["watertight_manifold"] = v["watertight_manifold"]
+        row["dimensions_mm"] = v["dimensions_mm"]
+        if not v["ok"]:
+            issues.append("mesh invalid %s" % p.get("file"))
+        if not p.get("qty") or p.get("qty") < 1:
+            issues.append("bad qty %s" % p.get("name"))
+        row["ok"] = bool(row["exists"] and row["sha256_matches_manifest"] and v["ok"] and p.get("qty", 0) >= 1)
+        parts.append(row)
+    docs = ["ASSEMBLY.md", "TEST_PROTOCOL.md", "test_result_template.json", "mesh_checks.json", "README.md"]
+    doc_status = {x: os.path.exists(os.path.join(d, x)) for x in docs}
+    for x, ex in doc_status.items():
+        if not ex:
+            issues.append("missing doc %s" % x)
+    physical = (m.get("physical_status") or {}).get("status")
+    if not physical:
+        issues.append("missing physical_status")
+    return {
+        "ok": not issues, "dir": d, "design": m.get("design"), "version": m.get("version"),
+        "manifest_sha256": sha_file(mpath), "parts": parts,
+        "print_pieces": sum(int(p.get("qty") or 0) for p in m.get("parts", [])),
+        "docs": doc_status, "physical_status": physical,
+        "mesh_all_ok": all(x.get("mesh_ok") for x in parts) if parts else False,
+        "issues": issues,
+    }
+
+
+def _files_for_zip(d):
+    out = []
+    for root, _, files in os.walk(d):
+        for fn in sorted(files):
+            if fn.endswith(".zip") or fn in ("KIT_INDEX.json", "CHECKSUMS.sha256"):
+                continue
+            fp = os.path.join(root, fn)
+            rel = os.path.relpath(fp, d).replace(os.sep, "/")
+            out.append((rel, fp))
+    out.sort()
+    return out
+
+
+def verify_zip(zp):
+    issues = []
+    with zipfile.ZipFile(zp) as z:
+        names = z.namelist()
+        if "KIT_INDEX.json" not in names or "CHECKSUMS.sha256" not in names:
+            return {"ok": False, "error": "missing KIT_INDEX.json or CHECKSUMS.sha256", "zip": zp}
+        sums = {}
+        for line in z.read("CHECKSUMS.sha256").decode().splitlines():
+            line = line.strip()
+            if not line:
+                continue
+            h, name = line.split(None, 1)
+            sums[name.strip()] = h
+        for name in names:
+            if name == "CHECKSUMS.sha256":
+                continue
+            if name not in sums:
+                issues.append("unlisted file " + name)
+                continue
+            if sha_bytes(z.read(name)) != sums[name]:
+                issues.append("sha256 mismatch " + name)
+        for name in sums:
+            if name not in names:
+                issues.append("missing listed file " + name)
+        idx = json.loads(z.read("KIT_INDEX.json"))
+        if idx.get("schema") != KIT_SCHEMA:
+            issues.append("unexpected KIT_INDEX schema")
+        if "MANIFEST.json" in names:
+            m = json.loads(z.read("MANIFEST.json"))
+            if idx.get("design") != m.get("design"):
+                issues.append("KIT_INDEX design != MANIFEST design")
+        else:
+            issues.append("missing MANIFEST.json")
+        stls = [n for n in names if n.endswith(".stl")]
+    return {"ok": not issues, "zip": zp, "files": len(names), "stl_files": len(stls),
+            "design": idx.get("design"), "schema": idx.get("schema"),
+            "physical_status": idx.get("physical_status"), "issues": issues}
+
+
+def pack(d, out=None):
+    v = verify_dir(d)
+    if not v["ok"]:
+        return {"ok": False, "error": "kit verify failed", "verify": v}
+    design = v["design"] or os.path.basename(d.rstrip("/"))
+    out = out or os.path.join(d, "%s_kit.zip" % design)
+    files = _files_for_zip(d)
+    file_entries = []
+    for rel, fp in files:
+        file_entries.append({"path": rel, "bytes": os.path.getsize(fp), "sha256": sha_file(fp)})
+    idx = {
+        "schema": KIT_SCHEMA, "design": design, "version": v["version"], "generated_utc": ts(),
+        "parts": [{"name": p["name"], "qty": p["qty"], "file": p["file"], "sha256": p["sha256"]} for p in v["parts"]],
+        "print_pieces": v["print_pieces"], "physical_status": v["physical_status"],
+        "manifest_sha256": v["manifest_sha256"], "files": file_entries,
+        "note": "KIT_INDEX.json and CHECKSUMS.sha256 are excluded from file_entries; CHECKSUMS covers them.",
+    }
+    idx_bytes = (json.dumps(idx, indent=2) + "\n").encode()
+    sums = ["%s  %s" % (e["sha256"], e["path"]) for e in file_entries]
+    sums.append("%s  %s" % (sha_bytes(idx_bytes), "KIT_INDEX.json"))
+    with zipfile.ZipFile(out, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as z:
+        for e in file_entries:
+            z.write(os.path.join(d, e["path"]), e["path"])
+        z.writestr("KIT_INDEX.json", idx_bytes)
+        z.writestr("CHECKSUMS.sha256", "\n".join(sums) + "\n")
+    check = verify_zip(out)
+    res = {"ok": check["ok"], "out": out, "zip_sha256": sha_file(out), "zip_bytes": os.path.getsize(out),
+           "files": check["files"], "design": design, "verify_dir": v, "verify_zip": check}
+    return res
+
+
+def inspect(zp):
+    return verify_zip(zp)
+
+
+def main(argv):
+    if len(argv) < 3:
+        print(__doc__)
+        return 2
+    cmd, target = argv[1], argv[2]
+    if cmd == "verify":
+        r = verify_dir(target)
+        print(json.dumps(r, indent=2))
+        return 0 if r.get("ok") else 1
+    if cmd == "pack":
+        out = None
+        if "--out" in argv:
+            out = argv[argv.index("--out") + 1]
+        r = pack(target, out=out)
+        print(json.dumps({k: r[k] for k in r if k != "verify_dir"}, indent=2) if "ok" in r else json.dumps(r, indent=2))
+        return 0 if r.get("ok") else 1
+    if cmd == "inspect":
+        r = inspect(target)
+        print(json.dumps(r, indent=2))
+        return 0 if r.get("ok") else 1
+    print(__doc__)
+    return 2
+
+
+if __name__ == "__main__":
+    raise SystemExit(main(sys.argv))

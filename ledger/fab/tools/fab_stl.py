@@ -279,6 +279,7 @@ def validate_stl(path):
     area = 0.0
     vol = 0.0
     overhang_area = 0.0
+    min_z = min(p[2] for t in tris for p in t) if tris else 0.0
     for a, b, c in tris:
         n = _normal(a, b, c)
         ar = 0.5 * math.sqrt(sum((x * 3.0) ** 2 for x in n)) if False else 0.0
@@ -292,7 +293,7 @@ def validate_stl(path):
         area += tri_area
         vol += (a[0] * (b[1] * c[2] - b[2] * c[1]) - a[1] * (b[0] * c[2] - b[2] * c[0]) + a[2] * (b[0] * c[1] - b[1] * c[0])) / 6.0
         cz = (a[2] + b[2] + c[2]) / 3.0
-        if n[2] < -0.5 and cz > 0.2:
+        if n[2] < -0.5 and cz > min_z + 0.2:
             overhang_area += tri_area
         for p, r in ((a, b), (b, c), (c, a)):
             qp, qr = q(p), q(r)
