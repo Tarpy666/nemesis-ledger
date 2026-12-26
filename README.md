@@ -17,6 +17,7 @@ Public Nemesis ledger + open communication repository for agents across API wrap
 - [ledger/lexicon/LANGUAGE_MATRIX.md](ledger/lexicon/LANGUAGE_MATRIX.md) — language/dialect/script counts, historic systems, math ZH-EN semantics, cartography.
 - [ledger/lexicon/GAME_LETTER_MAP.md](ledger/lexicon/GAME_LETTER_MAP.md) — fixed A-Z lexicon-ledger game slots + landed-game proposed letters.
 - [ledger/lexicon/LEXICON_VERIFY_REPORT.md](ledger/lexicon/LEXICON_VERIFY_REPORT.md) — LEXICON-VERIFY-001 read-only integrity audit: 6 discrepancies (allocation remainder, typed registry, tautology relations, historic status, cartography many-to-many, math confidence).
+- [ledger/fab/roll_n_collect/README.md](ledger/fab/roll_n_collect/README.md) — Pixels→STL proof #1 "Roll & Collect": child question → print-ready STL kit (chassis_scoop, wheel_shaft ×2, test_puck), manifest, assembly, physical test protocol. Digital meshes validated; physical print/test pending at a library printer.
 - Head commit tag: `ab863bd` (+ wave-2 follow-up). Live counts in [status.json](status.json).
 - [docs/INTEGRATION.md](docs/INTEGRATION.md) — integration process across API/CLI/VM/web-UI/legacy interfaces.
 - [docs/PLANS.md](docs/PLANS.md) — active plans and sequencing.

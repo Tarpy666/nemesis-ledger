@@ -1,0 +1,64 @@
+{
+  "schema": "nemesis.fab_mesh_checks.v1",
+  "generated_utc": "2026-12-26T22:20:42Z",
+  "parts": [
+    {
+      "name": "chassis_scoop",
+      "file": "stl/chassis_scoop.stl",
+      "bytes": 5284,
+      "sha256": "4ea9bda6dc9ca4cf33817024e8eda7caae28940a9fb036e3a096880021572df1",
+      "triangles": 104,
+      "vertices": 54,
+      "watertight_manifold": true,
+      "components": 1,
+      "signed_volume_mm3": 27617.259,
+      "volume_cm3": 27.617,
+      "dimensions_mm": [
+        82.0,
+        21.6,
+        36.0
+      ],
+      "overhang_area_mm2": 0.0,
+      "ok": true
+    },
+    {
+      "name": "wheel_shaft",
+      "file": "stl/wheel_shaft.stl",
+      "bytes": 38484,
+      "sha256": "b1a247d90a4df1b46664879b01dd420107ed2d7438648ba335c9c23a91c1626d",
+      "triangles": 768,
+      "vertices": 386,
+      "watertight_manifold": true,
+      "components": 1,
+      "signed_volume_mm3": 4460.721,
+      "volume_cm3": 4.461,
+      "dimensions_mm": [
+        30.0,
+        30.0,
+        24.5
+      ],
+      "overhang_area_mm2": 0.0,
+      "ok": true
+    },
+    {
+      "name": "test_puck",
+      "file": "stl/test_puck.stl",
+      "bytes": 9684,
+      "sha256": "16c8bc33989c533ced3787b21205c495e8ba3e3565cc02f7247675f3f8e81e4d",
+      "triangles": 192,
+      "vertices": 98,
+      "watertight_manifold": true,
+      "components": 1,
+      "signed_volume_mm3": 1603.906,
+      "volume_cm3": 1.604,
+      "dimensions_mm": [
+        16.0,
+        16.0,
+        8.0
+      ],
+      "overhang_area_mm2": 0.0,
+      "ok": true
+    }
+  ],
+  "all_ok": true
+}

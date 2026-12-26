@@ -1,0 +1,317 @@
+#!/usr/bin/env python3
+"""pixels-fab — child question -> print-ready STL kit + manifest + physical test protocol.
+
+Proof design "roll_n_collect": a tool-free, modular rolling scoop toy.
+Pure stdlib geometry (lib/fab_stl.py); writes binary STL (mm) and re-validates
+each file from disk (watertight manifold, positive signed volume, one component,
+no overhang surfaces in the print orientation).
+
+Usage: pixels-fab {build|check <stl>|list}
+"""
+from __future__ import annotations
+
+import datetime as dt
+import hashlib
+import json
+import os
+import shutil
+import sys
+
+BASE = "/root/.opencode"
+sys.path.insert(0, os.path.join(BASE, "lib"))
+import fab_stl as F  # noqa: E402
+
+OUT = os.path.join(BASE, "session_audit", "fab", "roll_n_collect")
+SCHEMA = "nemesis.fab_package.v1"
+DESIGN = "roll_n_collect"
+QUESTION = "Can you make a small toy that rolls and collects little paper balls?"
+
+# Design parameters (mm)
+P = {
+    "chassis_width_z": 36.0,
+    "chassis_length_x": 82.0,
+    "axle_center": [-28.0, 15.0],
+    "axle_slot_half_width": 2.2,
+    "wheel_radius": 15.0,
+    "wheel_thickness": 6.0,
+    "shaft_radius": 1.9,
+    "shaft_length": 17.5,
+    "collar_radius": 3.0,
+    "collar_thickness": 1.0,
+    "scoop_lip_top_y": 1.6,
+    "scoop_floor_bottom_y": 0.4,
+    "scoop_back_top_y": 6.5,
+    "back_wall_top_y": 22.0,
+    "rear_block_bottom_y": 4.0,
+    "rear_x": -42.0,
+    "front_x": 40.0,
+    "puck_radius": 8.0,
+    "puck_height": 8.0,
+    "radial_clearance_mm": 0.3,
+}
+
+
+def ts():
+    return dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def chassis_polygon():
+    cx, cy = P["axle_center"]
+    r = P["axle_slot_half_width"]
+    hi = P["back_wall_top_y"]
+    n_arc = 16
+    pts = [
+        (-8.0, P["rear_block_bottom_y"]),          # step under rear block
+        (-8.0, P["scoop_floor_bottom_y"]),         # floor bottom back
+        (P["front_x"], P["scoop_floor_bottom_y"]), # floor bottom front
+        (P["front_x"], P["scoop_lip_top_y"]),      # front lip
+        (-6.0, P["scoop_back_top_y"]),             # ramp top at back wall
+        (-6.0, hi),                                # back wall front face
+        (P["rear_x"], hi),                         # top rear
+        (P["rear_x"], P["rear_block_bottom_y"]),   # rear bottom
+        (cx - r, P["rear_block_bottom_y"]),        # slot left wall base
+        (cx - r, cy),                              # slot left wall top
+    ]
+    for i in range(1, n_arc):
+        a = __import__("math").radians(180 - i * 180.0 / n_arc)
+        pts.append((cx + r * __import__("math").cos(a), cy + r * __import__("math").sin(a)))
+    pts.append((cx + r, cy))                       # slot right wall top
+    pts.append((cx + r, P["rear_block_bottom_y"])) # slot right wall base
+    return pts
+
+
+def est_mass_g(vol_cm3, density=1.24):
+    return round(vol_cm3 * density, 2)
+
+
+def build():
+    stl_dir = os.path.join(OUT, "stl")
+    os.makedirs(stl_dir, exist_ok=True)
+    chassis = F.extrude_polygon(chassis_polygon(), P["chassis_width_z"])
+    wheel = F.wheel_with_shaft(P["wheel_radius"], P["wheel_thickness"], P["shaft_radius"], P["shaft_length"],
+                               collar_r=P["collar_radius"], collar_t=P["collar_thickness"])
+    puck = F.cylinder(P["puck_radius"], P["puck_height"], n=48)
+    parts = [
+        {"name": "chassis_scoop", "qty": 1, "file": "stl/chassis_scoop.stl", "mesh": chassis,
+         "role": "Chassis + front scoop + open drop-in axle channel (integral, no fasteners).",
+         "print_orientation": "as-oriented; Z is chassis width/height 36 mm; brim recommended; no supports"},
+        {"name": "wheel_shaft", "qty": 2, "file": "stl/wheel_shaft.stl", "mesh": wheel,
+         "role": "Wheel Ø30x6 mm with Ø6x1 mm axial standoff collar and integral Ø3.8x17.5 mm shaft (print 2 identical).",
+         "print_orientation": "as-oriented; disk flat on bed z=0..6, collar z=6..7, shaft vertical +Z to 24.5; no supports"},
+        {"name": "test_puck", "qty": 1, "file": "stl/test_puck.stl", "mesh": puck,
+         "role": "Optional standard collect target Ø16x8 mm (or use crumpled paper balls).",
+         "print_orientation": "as-oriented; flat disk; no supports"},
+    ]
+    checks = {"schema": "nemesis.fab_mesh_checks.v1", "generated_utc": ts(), "parts": []}
+    manifest_parts = []
+    total_vol = 0.0
+    for p in parts:
+        path = os.path.join(OUT, p["file"])
+        F.write_stl_binary(p["mesh"], path, header="nemesis pixels-fab %s" % p["name"])
+        v = F.validate_stl(path)
+        v["sha256"] = hashlib.sha256(open(path, "rb").read()).hexdigest()
+        chk = {"name": p["name"], "file": p["file"], **{k: v[k] for k in ("bytes", "sha256", "triangles", "vertices", "watertight_manifold", "components", "signed_volume_mm3", "volume_cm3", "dimensions_mm", "overhang_area_mm2", "ok")}}
+        checks["parts"].append(chk)
+        vol = v["volume_cm3"]
+        total_vol += vol * p["qty"]
+        manifest_parts.append({
+            "name": p["name"], "qty": p["qty"], "file": p["file"], "role": p["role"],
+            "dimensions_mm": v["dimensions_mm"], "volume_cm3_each": vol,
+            "mass_g_solid_pla_each": est_mass_g(vol), "print_orientation": p["print_orientation"],
+            "supports": False, "mesh_ok": v["ok"], "sha256": v["sha256"],
+            "triangles": v["triangles"],
+        })
+    checks["all_ok"] = all(x["ok"] for x in checks["parts"])
+    json.dump(checks, open(os.path.join(OUT, "mesh_checks.json"), "w"), indent=2)
+
+    manifest = {
+        "schema": SCHEMA, "design": DESIGN, "version": "1.0.0", "generated_utc": ts(),
+        "source_question": QUESTION,
+        "translation_chain": [
+            "1. child question -> functional requirements (rolls on a table; collects small light objects; no tools; printable on any 0.4 mm FDM printer)",
+            "2. requirements -> parametric geometry (mm): chassis profile with open axle channel + ramp scoop; wheel disk with integral shaft; optional puck",
+            "3. geometry -> closed manifold triangle meshes (lib/fab_stl.py: simple-polygon extrusion + annular/cylinder solids)",
+            "4. meshes -> binary STL (millimetres) written to stl/, then re-read from disk and validated",
+            "5. STL -> library slicer (0.2 mm layers, 3 perimeters, 15-25% infill) -> print -> assembly -> physical test (TEST_PROTOCOL.md)",
+        ],
+        "units": "mm", "coordinate_note": "STL files are in print orientation (Z up). Device coords: X forward, Y up, Z lateral; chassis extrusion axis = lateral width 36 mm.",
+        "parameters_mm": P,
+        "parts": manifest_parts,
+        "assembly_checks": {
+            "shaft_length_each_mm": P["shaft_length"],
+            "shaft_end_gap_mm": round(P["chassis_width_z"] - 2 * P["shaft_length"], 2),
+            "radial_clearance_mm": round(P["axle_slot_half_width"] - P["shaft_radius"], 2),
+            "axial_collar_standoff_mm_each_side": P["collar_thickness"],
+            "scoop_lip_ground_clearance_mm": P["scoop_floor_bottom_y"],
+            "wheel_bottom_y_mm": 0.0,
+            "assembled_overall_dims_mm": [83.0, 50.0, 30.0],
+            "assembled_notes": "wheels outside chassis both sides; collars ride at the chassis faces as 1 mm axial standoffs; shafts meet with a 1 mm centre gap; no fasteners",
+        },
+        "totals": {
+            "print_pieces": sum(p["qty"] for p in manifest_parts),
+            "unique_stl_files": len(manifest_parts),
+            "solid_volume_cm3": round(total_vol, 2),
+            "solid_mass_g_pla": est_mass_g(total_vol),
+            "typical_fdm_mass_g_range_pla": [round(total_vol * 1.24 * 0.30, 1), round(total_vol * 1.24 * 0.55, 1)],
+            "filament_note": "Solid-equivalent mass; printed mass is lower with 15-25% infill (~30-55% of solid).",
+        },
+        "print_settings": {
+            "process": "FDM/FFF", "nozzle_mm": 0.4, "layer_mm": 0.2, "perimeters": 3,
+            "top_bottom_layers": 4, "infill_percent": "15-25", "supports": False,
+            "brim": "recommended for chassis (upright 36 mm tall, footprint 82 x 21.6 mm)",
+            "material": "PLA or PETG (PLA recommended for library printers)",
+            "min_wall_mm": 1.2, "tolerance_mm": {"axle_radial_clearance": P["radial_clearance_mm"], "typical_fdm": "+/-0.2 to 0.3"},
+            "notes": "All three parts are zero-overhang in the given orientation (overhang_area_mm2 = 0). The axle channel is a concave profile open at the bottom edge, not a bridge.",
+        },
+        "bill_of_materials": {
+            "printed": ["chassis_scoop.stl x1", "wheel_shaft.stl x2", "test_puck.stl x1 (optional)"],
+            "hardware": "none (no screws, glue, bearings or electronics required for the table test); optional small tape strips if wheels slide axially",
+            "tools": ["FDM 3D printer", "slicer", "deburring tool or fine sandpaper", "ruler or calipers", "3 small light targets (crumpled paper balls ~20 mm or test_puck)"],
+        },
+        "assembly": [
+            "1. Print chassis_scoop.stl x1 and wheel_shaft.stl x2 as-oriented (no supports).",
+            "2. Remove brim/strings; test that a wheel shaft slides into either open end of the chassis side channel with light friction (0.3 mm radial clearance).",
+            "3. Insert one wheel's shaft into the channel from the z=0 side (disk outside the chassis, its 1 mm collar touching the chassis face). Insert the second identical wheel flipped, shaft from the z=36 side; the shaft ends meet near the centre with ~1 mm gap.",
+            "4. Place the toy on a flat table: the two wheel shafts must seat in the top of the channel arch (centre 15 mm above table) and the front scoop lip must hover ~0.4 mm above the table. Assembled envelope is ~83 x 50 x 30 mm.",
+            "5. If wheels can slide outward axially, press them fully inward; optional tape on the outer shaft ends is enough (the toy is not designed to be thrown or lifted by the wheels).",
+        ],
+        "known_limits": [
+            "The scoop is open on top: it collects while pushed along a table; it is not a sealed container and will spill if tipped or lifted abruptly.",
+            "Targets must be light and <= ~22 mm tall for the ramp lip / back wall to capture them.",
+            "Not waterproof; not food-safe; small parts are a choking hazard for children under 3 — supervise children and do not put parts in the mouth.",
+            "FDM shrinkage/over-extrusion may tighten the 0.3 mm radial axle clearance; sand the channel lightly if binding.",
+        ],
+        "mesh_validation": {"all_ok": checks["all_ok"], "file": "mesh_checks.json",
+                            "checks": ["watertight_manifold (every edge shared by exactly 2 opposite-directed triangles)", "single connected component", "positive signed volume", "zero degenerate triangles", "zero overhang area in print orientation"]},
+        "physical_status": {
+            "status": "pending_physical_print_and_test",
+            "printed": False, "tested": False,
+            "blocked_by": "No 3D printer attached to this runtime and no human operator at a library with a printer. Digital meshes are validated; physical capability is NOT claimed.",
+            "how_to_complete": "Take stl/*.stl to any library/FDM printer, follow ASSEMBLY.md and TEST_PROTOCOL.md, fill test_result_template.json, and attach one photo per test. Acceptance = roll 300 mm straight + collect 3/3 light targets.",
+            "test_result_template": "test_result_template.json",
+            "test_protocol": "TEST_PROTOCOL.md",
+        },
+        "files": {
+            "manifest_json": "MANIFEST.json", "manifest_md": "MANIFEST.md", "assembly": "ASSEMBLY.md",
+            "test_protocol": "TEST_PROTOCOL.md", "test_result_template": "test_result_template.json",
+            "mesh_checks": "mesh_checks.json", "readme": "README.md",
+        },
+    }
+    json.dump(manifest, open(os.path.join(OUT, "MANIFEST.json"), "w"), indent=2, ensure_ascii=False)
+    # markdown manifest
+    md = ["# Pixels → STL Fabrication Package — Roll & Collect", "",
+          f"**Child question:** “{QUESTION}”", f"**Design:** `{DESIGN}` v1.0.0 · Generated {manifest['generated_utc']} · Units mm · Schema `{SCHEMA}`", "",
+          "## What this is", "",
+          "A print-ready, tool-free rolling scoop toy: a chassis with an integrated front ramp scoop and open drop-in axle channel, plus two identical wheels with integral shafts (and an optional test puck). The digital meshes are validated here; the physical print and table test happen at any library FDM printer (see `TEST_PROTOCOL.md`).", "",
+          "## Parts", "", "| Part | Qty | STL | Dimensions (mm) | Volume (cm³, solid) | Solid PLA mass (g) |", "|---|---:|---|---|---:|---:|"]
+    for p in manifest_parts:
+        d = " × ".join(str(x) for x in p["dimensions_mm"])
+        md.append(f"| {p['name']} | {p['qty']} | `{p['file']}` | {d} | {p['volume_cm3_each']} | {p['mass_g_solid_pla_each']} |")
+    md += ["", f"Total printed pieces: **{manifest['totals']['print_pieces']}** · solid volume **{manifest['totals']['solid_volume_cm3']} cm³** · solid PLA mass **{manifest['totals']['solid_mass_g_pla']} g** (typical printed 30–55% of solid with 15–25% infill).", "",
+           "## Print settings", "",
+           "- FDM, 0.4 mm nozzle, 0.2 mm layers, 3 perimeters, 15–25% infill, **no supports**, brim recommended for chassis.",
+           "- Print every STL **as-oriented (Z up)**. Overhang area in this orientation = 0 mm² for all parts.", "",
+           "## Translation chain", ""]
+    md += [f"- {s}" for s in manifest["translation_chain"]]
+    md += ["", "## Assembly (short)", ""] + [f"- {s}" for s in manifest["assembly"]]
+    md += ["", "## Known limits & safety", ""] + [f"- {s}" for s in manifest["known_limits"]]
+    md += ["", "## Physical status", "",
+           f"**{manifest['physical_status']['status']}** — printed: {manifest['physical_status']['printed']}, tested: {manifest['physical_status']['tested']}.", "",
+           f"Blocked by: {manifest['physical_status']['blocked_by']}", "", manifest["physical_status"]["how_to_complete"], "",
+           "## Mesh validation", "", f"all_ok = **{checks['all_ok']}** — see `mesh_checks.json`.", ""]
+    open(os.path.join(OUT, "MANIFEST.md"), "w").write("\n".join(md))
+
+    open(os.path.join(OUT, "ASSEMBLY.md"), "w").write("\n".join([
+        "# Assembly — Roll & Collect", "", "No tools, glue, screws or bearings are required for the table test.", "",
+        "## Parts", "- `stl/chassis_scoop.stl` ×1", "- `stl/wheel_shaft.stl` ×2", "- `stl/test_puck.stl` ×1 (optional test target)", "",
+        "## Steps", ""] + [f"{i+1}. {s.split('. ',1)[1]}" for i, s in enumerate(manifest["assembly"])] + [
+        "", "## Fit checks after printing", "",
+        "- Shaft Ø3.8 mm should slide into the 4.4 mm wide channel with ~0.3 mm radial clearance.",
+        "- Wheel disk Ø30 mm; assembled overall width 48 mm; overall length 82 mm; overall height to top of scoop wall 22 mm (wheels top at 30 mm).",
+        "- On a flat table the wheel shafts rest in the top of the channel arch; the scoop lip sits ~0.4 mm above the table.",
+        "- If the shaft binds: lightly sand the channel arc or shaft with fine sandpaper. If too loose: one wrap of tape on the shaft is acceptable for the proof.", ""]))
+
+    open(os.path.join(OUT, "TEST_PROTOCOL.md"), "w").write("\n".join([
+        "# Physical Test Protocol — Roll & Collect", "",
+        "The first proof must be modest and physical. Record everything in `test_result_template.json`; a result without measured numbers is not a pass.", "",
+        "## Setup", "",
+        "- Printer: any FDM printer with ≥0.4 mm nozzle. Material: PLA/PETG. Settings: 0.2 mm layers, 3 perimeters, 15–25% infill, no supports.",
+        "- Print 1× chassis, 2× wheels, 1× optional puck. Record print time, material, measured key dimensions (ruler/calipers).",
+        "- Surface: smooth, flat table (e.g., library table). Targets: 2 crumpled paper balls (~20 mm) + 1 test_puck (Ø16×8 mm), or 3 similar light targets ≤22 mm.", "",
+        "## T1 — Roll test", "",
+        "1. Assemble the toy (see ASSEMBLY.md). Place on table, mark start.",
+        "2. Push gently forward 300 mm in a straight line without lifting.",
+        "3. **Pass:** rolls ≥300 mm smoothly without binding, wheels stay on, lateral deviation ≤30 mm over 300 mm.", "",
+        "## T2 — Collect test", "",
+        "1. Place the 3 targets on the table in a line with 150 mm spacing.",
+        "2. Starting behind the first target, push the toy forward 350 mm in a straight line through all 3 targets; do not touch targets by hand.",
+        "3. **Pass:** all 3 targets end up behind the front lip of the scoop (inside the trough against the back wall or ramp) and none fall out the sides during the push.", "",
+        "## T3 — Gentle carry (optional, informational)", "",
+        "1. With targets in the trough, lift the chassis 50 mm vertically while keeping it level.",
+        "2. **Pass (optional):** at least 1 target remains in the trough. Open-top scoop may spill if tipped; note the result honestly.", "",
+        "## T4 — Structure & safety", "",
+        "1. Inspect for layer cracks, sharp edges, loose wheels. Debris from a failed print must be discarded.",
+        "2. **Pass:** no cracks after T1–T2; no sharp edges; small parts kept away from children under 3 (choking hazard).", "",
+        "## Verdict", "",
+        "The physical proof passes only if **T1 pass AND T2 pass** and `test_result.json` is filled with measured values and at least one photo per test. Until then status remains `pending_physical_print_and_test`.", ""]))
+
+    tmpl = {
+        "schema": "nemesis.fab_physical_test.v1", "design": DESIGN, "version": "1.0.0",
+        "tester": "", "location_library": "", "date_utc": "", "printer_model": "", "slicer": "",
+        "material": "", "layer_height_mm": 0.2, "infill_percent": 20, "print_time_min": None,
+        "measured_mm": {"chassis_length": None, "chassis_width": None, "chassis_height": None,
+                        "wheel_diameter": None, "wheel_thickness": None, "shaft_diameter": None, "shaft_length": None,
+                        "scoop_lip_ground_clearance": None},
+        "T1_roll": {"distance_mm": None, "lateral_deviation_mm": None, "pass": None, "notes": ""},
+        "T2_collect": {"targets_total": 3, "targets_collected": None, "targets_fell_out": None, "pass": None, "notes": ""},
+        "T3_carry_optional": {"lift_mm": 50, "targets_remaining": None, "notes": ""},
+        "T4_structure_safety": {"cracks": None, "sharp_edges": None, "pass": None, "notes": ""},
+        "photos": [], "overall_pass": None, "timestamp_utc": "",
+    }
+    json.dump(tmpl, open(os.path.join(OUT, "test_result_template.json"), "w"), indent=2)
+
+    open(os.path.join(OUT, "README.md"), "w").write("\n".join([
+        "# Roll & Collect — Pixels Fab Proof #1", "",
+        f"Child question: “{QUESTION}”", "",
+        "## Files", "",
+        "- `stl/chassis_scoop.stl`, `stl/wheel_shaft.stl` (print 2), `stl/test_puck.stl`",
+        "- `MANIFEST.json` / `MANIFEST.md` — parameters, parts, totals, print settings, BOM, known limits, physical status",
+        "- `ASSEMBLY.md`, `TEST_PROTOCOL.md`, `test_result_template.json`",
+        "- `mesh_checks.json` — read-back validation of every STL",
+        "- Generator: `bin/pixels-fab` + `lib/fab_stl.py` (pure stdlib; deterministic STL bytes except timestamps in docs)", "",
+        "## Status", "",
+        "Digital meshes: validated (watertight manifold, single component, positive volume, zero overhang in print orientation).",
+        "Physical print + table test: **pending** at a library/FDM printer (no printer in this runtime; not claimed as printed or tested).", "",
+        "## Quick library flow", "",
+        "1. Download/copy `stl/*.stl` to a USB stick or library computer.",
+        "2. Slice chassis ×1 and wheel ×2 (0.2 mm, 3 perimeters, 20% infill, no supports; brim for chassis).",
+        "3. Print, assemble per `ASSEMBLY.md`, run `TEST_PROTOCOL.md`, fill `test_result_template.json`.", ""]))
+    return manifest, checks
+
+
+def cmd_check(path):
+    v = F.validate_stl(path)
+    print(json.dumps(v, indent=2))
+    return 0 if v["ok"] else 1
+
+
+def main(argv):
+    cmd = argv[1] if len(argv) > 1 else "build"
+    if cmd == "build":
+        m, c = build()
+        print(json.dumps({"out": OUT, "design": DESIGN, "parts": [{"name": p["name"], "qty": p["qty"], "file": p["file"]} for p in m["parts"]],
+                          "mesh_all_ok": c["all_ok"], "checks": [{"name": x["name"], "ok": x["ok"], "watertight": x["watertight_manifold"], "components": x["components"], "volume_cm3": x["volume_cm3"], "dimensions_mm": x["dimensions_mm"], "overhang_mm2": x["overhang_area_mm2"], "sha256": x["sha256"]} for x in c["parts"]],
+                          "physical_status": m["physical_status"]["status"]}, indent=2))
+        return 0 if c["all_ok"] else 1
+    if cmd == "check":
+        return cmd_check(argv[2])
+    if cmd == "list":
+        print(json.dumps({"design": DESIGN, "question": QUESTION, "out": OUT,
+                          "files": sorted(os.listdir(OUT)) if os.path.isdir(OUT) else []}, indent=2))
+        return 0
+    print(__doc__)
+    return 2
+
+
+if __name__ == "__main__":
+    raise SystemExit(main(sys.argv))

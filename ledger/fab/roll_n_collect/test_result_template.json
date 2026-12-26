@@ -1,0 +1,51 @@
+{
+  "schema": "nemesis.fab_physical_test.v1",
+  "design": "roll_n_collect",
+  "version": "1.0.0",
+  "tester": "",
+  "location_library": "",
+  "date_utc": "",
+  "printer_model": "",
+  "slicer": "",
+  "material": "",
+  "layer_height_mm": 0.2,
+  "infill_percent": 20,
+  "print_time_min": null,
+  "measured_mm": {
+    "chassis_length": null,
+    "chassis_width": null,
+    "chassis_height": null,
+    "wheel_diameter": null,
+    "wheel_thickness": null,
+    "shaft_diameter": null,
+    "shaft_length": null,
+    "scoop_lip_ground_clearance": null
+  },
+  "T1_roll": {
+    "distance_mm": null,
+    "lateral_deviation_mm": null,
+    "pass": null,
+    "notes": ""
+  },
+  "T2_collect": {
+    "targets_total": 3,
+    "targets_collected": null,
+    "targets_fell_out": null,
+    "pass": null,
+    "notes": ""
+  },
+  "T3_carry_optional": {
+    "lift_mm": 50,
+    "targets_remaining": null,
+    "notes": ""
+  },
+  "T4_structure_safety": {
+    "cracks": null,
+    "sharp_edges": null,
+    "pass": null,
+    "notes": ""
+  },
+  "photos": [],
+  "overall_pass": null,
+  "timestamp_utc": ""
+}
