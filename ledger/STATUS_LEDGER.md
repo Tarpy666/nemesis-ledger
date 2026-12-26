@@ -6,3 +6,7 @@
 | STAT-0002 | 2026-12-26T00:00:00Z | REPO-nemesis-notebook | needs-update | GitHub API visibility=private | cli | made private; pending unification/refactor |
 | STAT-0003 | 2026-12-26T00:00:00Z | REPO-nemesis-store | needs-update | GitHub API visibility=private | cli | made private; pending unification/refactor |
 | STAT-0004 | 2026-12-26T00:00:00Z | REPO-ALL-PRIVATE | planned | repo index | cli | full inventory/classification pending (junk vs functional) |
+| STAT-0005 | 2026-12-26T00:00:00Z | REPO-nemesis-ledger/comms | functional | git commit (this push) | cli | comms dir mismatch resolved (api/cli/vm/webui/legacy present) |
+| STAT-0006 | 2026-12-26T00:00:00Z | BIOME-SCHEMA-V0 | needs-update | docs/BIOME_SCHEMA_V0.md | cli | schema v0 drafted; needs executor+aux validation |
+| STAT-0007 | 2026-12-26T00:00:00Z | PROOF-MANIFEST-V0 | needs-update | docs/PROOF_MANIFEST.md | cli | proof cardinality/identity drafted; needs validation |
+| STAT-0008 | 2026-12-26T00:00:00Z | REPO-INVENTORY | functional | ledger/REPO_INVENTORY.md + repo_inventory.json | cli | authoritative metadata inventory generated (1181 rows) |
