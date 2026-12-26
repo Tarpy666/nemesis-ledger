@@ -1,0 +1,135 @@
+{
+  "manifest_batch": "NOTEBOOK-CORPUS-GEMINI-20261226",
+  "notebook_id": "notebooks/713118d2-e120-4bd7-9cc0-2ef88b37d20e",
+  "notebook_title": "Didactic decomposition of 3D spatial environments through analog input devices",
+  "generated_by": "gemini-web",
+  "timestamp_utc": "2026-12-26T07:55:00Z",
+  "hash_verification_status": "UNVERIFIED_IN_RAG \u2014 executor must compute sha256 against local source files",
+  "sources": [
+    {
+      "nb_id": "NB-0001",
+      "title": "Cerberus Harness Protocol",
+      "doc_id": "CERBERUS-HARNESS-SPEC",
+      "sha256": null,
+      "local_path": null,
+      "maps_to": [
+        "PROJ-CERBERUS-HYDRA-TARTARUS"
+      ]
+    },
+    {
+      "nb_id": "NB-0002",
+      "title": "Unified System Architecture",
+      "doc_id": "SPEC-MASTER-2026-12-16",
+      "sha256": null,
+      "local_path": null,
+      "maps_to": [
+        "PAPER-PRESSURE-TRANSPORT",
+        "PAPER-EXNIHILO-COSMOLOGY",
+        "PAPER-AI-RHETORICAL-DISTINCTION",
+        "PROJ-BIOPOLYMER"
+      ]
+    },
+    {
+      "nb_id": "NB-0003",
+      "title": "Nemesis Autonomous HUD",
+      "doc_id": "NEMESIS-HUD-STX-SPEC",
+      "sha256": null,
+      "local_path": null,
+      "maps_to": [
+        "PROJ-NEMESIS",
+        "PROJ-MARIA",
+        "PROJ-NMS-TERRA",
+        "PROJ-CERBERUS-HYDRA-TARTARUS"
+      ]
+    },
+    {
+      "nb_id": "NB-0004",
+      "title": "Substrate Wish Protocol",
+      "doc_id": "SBWM-v1.0",
+      "sha256": null,
+      "local_path": null,
+      "maps_to": [
+        "PROJ-BIOPOLYMER",
+        "PROJ-NMS-TERRA",
+        "PROJ-DJINN",
+        "PROJ-ASSET-CONVEYOR"
+      ]
+    },
+    {
+      "nb_id": "NB-0005",
+      "title": "Spatial State Memory",
+      "doc_id": "SPATIAL-STATE-MEMORY-WP",
+      "sha256": null,
+      "local_path": null,
+      "maps_to": [
+        "PAPER-SPATIAL-STATE"
+      ]
+    },
+    {
+      "nb_id": "NB-0006",
+      "title": "ASCII-HSL Mesh",
+      "doc_id": "ASCII-HSL-MESH-SPEC",
+      "sha256": null,
+      "local_path": null,
+      "maps_to": [
+        "PAPER-SPATIAL-STATE",
+        "PROJ-BAYESIAN-ASCII"
+      ]
+    },
+    {
+      "nb_id": "NB-0007",
+      "title": "Project Paprika",
+      "doc_id": ".paprika",
+      "sha256": null,
+      "local_path": null,
+      "maps_to": [
+        "PROJ-VOIDSCRIPT",
+        "PROJ-BAYESIAN-ASCII"
+      ]
+    },
+    {
+      "nb_id": "NB-0008",
+      "title": "Cognitive_Architecture_Hacker_Hunter_Presentation-v2.pptx",
+      "doc_id": "HACKER-HUNTER-MASTER-V2",
+      "sha256": null,
+      "local_path": null,
+      "maps_to": [
+        "PAPER-GAME-DECOMPOSITION",
+        "PROJ-3A"
+      ]
+    },
+    {
+      "nb_id": "NB-0009",
+      "title": "Ultra_Rumble_Competency_Master_White_Paper_v7.pdf",
+      "doc_id": "MHUR-COMPETENCY-S11-S20",
+      "sha256": null,
+      "local_path": null,
+      "maps_to": [
+        "PAPER-GAME-DECOMPOSITION",
+        "PROJ-3A"
+      ]
+    },
+    {
+      "nb_id": "NB-0010",
+      "title": "Live-Service Collapse",
+      "doc_id": "LIVE-SERVICE-COLLAPSE-AUDIT",
+      "sha256": null,
+      "local_path": null,
+      "maps_to": [
+        "PAPER-GAME-DECOMPOSITION",
+        "PROJ-3A"
+      ]
+    },
+    {
+      "nb_id": "NB-0011",
+      "title": "Bikini Bottom AI Topology",
+      "doc_id": "BIKINI-BOTTOM-TOPOLOGY-WP05",
+      "sha256": null,
+      "local_path": null,
+      "maps_to": [
+        "PAPER-AI-RHETORICAL-DISTINCTION",
+        "PROJ-TEMPERANCE"
+      ]
+    }
+  ]
+}

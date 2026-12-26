@@ -1,6 +1,6 @@
 {
   "schema": "nemesis.conversation_source_manifest.v0",
-  "generated_utc": "2026-12-26T07:46:07Z",
+  "generated_utc": "2026-12-26T07:49:04Z",
   "entries": [
     {
       "id": "CSM-0001",
@@ -50,6 +50,22 @@
       "recovery_status": "captured",
       "proof": "git:pending",
       "utc": "2026-12-26T07:46:07Z"
+    },
+    {
+      "id": "CSM-0004",
+      "conversation_id": "gemini-web:notebooklm:713118d2-e120-4bd7-9cc0-2ef88b37d20e",
+      "notebook_id": "notebooks/713118d2-e120-4bd7-9cc0-2ef88b37d20e",
+      "source_hash": "sha256:d313f2b4d7cc163386460050de4ab0d66298fa72aca6f19ee7d944acf7f414bb",
+      "repository_paths": [
+        "nemesis-ledger/comms/inbox/20261226T075500Z-gemini-web-notebook-corpus-index.md",
+        "nemesis-ledger/ledger/NOTEBOOK_CORPUS_GEMINI_20261226.json"
+      ],
+      "decisions": [
+        "AUX-20261226-GEMINI-001 notebook corpus ingested (NB-0001..NB-0011). hashes/local paths UNVERIFIED_IN_RAG; executor must backfill from local/private sources only."
+      ],
+      "recovery_status": "partial",
+      "proof": "git:pending",
+      "utc": "2026-12-26T07:49:04Z"
     }
   ]
 }

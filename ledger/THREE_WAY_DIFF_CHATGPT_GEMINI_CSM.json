@@ -1,0 +1,272 @@
+{
+  "schema": "nemesis.three_way_diff.v0",
+  "generated_utc": "2026-12-26T07:49:54Z",
+  "inputs": {
+    "chatgpt": {
+      "id": "AUX-20261226-CHATGPT-003",
+      "csm": "CSM-0003",
+      "project_ids": [
+        "PROJ-MARIA",
+        "PROJ-LOA",
+        "PROJ-AGENT-FACTORY",
+        "PROJ-TRINITY",
+        "PROJ-VOIDSCRIPT",
+        "PROJ-THING2",
+        "PROJ-BAYESIAN-ASCII",
+        "PROJ-GHOST-ARCADE",
+        "PROJ-EXNIHILO",
+        "PROJ-NMS-TERRA",
+        "PROJ-FACTORY-WORKSPACE",
+        "PROJ-DJINN",
+        "PROJ-ASSET-CONVEYOR",
+        "PROJ-QUANTUM-HARMONY",
+        "PROJ-BIOPOLYMER",
+        "PROJ-GEODESICS",
+        "PROJ-3A",
+        "PROJ-L4L",
+        "PROJ-UPI",
+        "PROJ-NEMESIS",
+        "PROJ-CERBERUS-HYDRA-TARTARUS",
+        "PROJ-CONTROLLED-BURN",
+        "PROJ-TEMPERANCE",
+        "PROJ-DUAT-VAULT",
+        "PROJ-DIRECTIVE",
+        "PROJ-AUTOLOOP",
+        "PAPER-SPATIAL-STATE",
+        "PAPER-PRESSURE-TRANSPORT",
+        "PAPER-EXNIHILO-COSMOLOGY",
+        "PAPER-AI-RHETORICAL-DISTINCTION",
+        "PAPER-GAME-DECOMPOSITION",
+        "CUSTOM-GPT-INVENTORY",
+        "NOTEBOOK-CORPUS"
+      ]
+    },
+    "gemini": {
+      "id": "AUX-20261226-GEMINI-001",
+      "csm": "CSM-0004",
+      "notebook": "notebooks/713118d2-e120-4bd7-9cc0-2ef88b37d20e",
+      "nb_ids": [
+        "NB-0001",
+        "NB-0002",
+        "NB-0003",
+        "NB-0004",
+        "NB-0005",
+        "NB-0006",
+        "NB-0007",
+        "NB-0008",
+        "NB-0009",
+        "NB-0010",
+        "NB-0011"
+      ],
+      "mapped_project_ids": [
+        "PAPER-AI-RHETORICAL-DISTINCTION",
+        "PAPER-EXNIHILO-COSMOLOGY",
+        "PAPER-GAME-DECOMPOSITION",
+        "PAPER-PRESSURE-TRANSPORT",
+        "PAPER-SPATIAL-STATE",
+        "PROJ-3A",
+        "PROJ-ASSET-CONVEYOR",
+        "PROJ-BAYESIAN-ASCII",
+        "PROJ-BIOPOLYMER",
+        "PROJ-CERBERUS-HYDRA-TARTARUS",
+        "PROJ-DJINN",
+        "PROJ-MARIA",
+        "PROJ-NEMESIS",
+        "PROJ-NMS-TERRA",
+        "PROJ-TEMPERANCE",
+        "PROJ-VOIDSCRIPT"
+      ]
+    },
+    "csm": {
+      "ids": [
+        "CSM-0001",
+        "CSM-0002",
+        "CSM-0003",
+        "CSM-0004"
+      ],
+      "notebook_ids": [
+        "notebooks/713118d2-e120-4bd7-9cc0-2ef88b37d20e"
+      ]
+    }
+  },
+  "result": {
+    "matched_project_ids": [
+      "PAPER-AI-RHETORICAL-DISTINCTION",
+      "PAPER-EXNIHILO-COSMOLOGY",
+      "PAPER-GAME-DECOMPOSITION",
+      "PAPER-PRESSURE-TRANSPORT",
+      "PAPER-SPATIAL-STATE",
+      "PROJ-3A",
+      "PROJ-ASSET-CONVEYOR",
+      "PROJ-BAYESIAN-ASCII",
+      "PROJ-BIOPOLYMER",
+      "PROJ-CERBERUS-HYDRA-TARTARUS",
+      "PROJ-DJINN",
+      "PROJ-MARIA",
+      "PROJ-NEMESIS",
+      "PROJ-NMS-TERRA",
+      "PROJ-TEMPERANCE",
+      "PROJ-VOIDSCRIPT"
+    ],
+    "chatgpt_only_project_ids": [
+      "CUSTOM-GPT-INVENTORY",
+      "NOTEBOOK-CORPUS",
+      "PROJ-AGENT-FACTORY",
+      "PROJ-AUTOLOOP",
+      "PROJ-CONTROLLED-BURN",
+      "PROJ-DIRECTIVE",
+      "PROJ-DUAT-VAULT",
+      "PROJ-EXNIHILO",
+      "PROJ-FACTORY-WORKSPACE",
+      "PROJ-GEODESICS",
+      "PROJ-GHOST-ARCADE",
+      "PROJ-L4L",
+      "PROJ-LOA",
+      "PROJ-QUANTUM-HARMONY",
+      "PROJ-THING2",
+      "PROJ-TRINITY",
+      "PROJ-UPI"
+    ],
+    "gemini_only_project_ids": [],
+    "new_records": [
+      "CSM-0004",
+      "NB-0001..NB-0011",
+      "AUX-20261226-GEMINI-001"
+    ],
+    "aliases_conflicts": [
+      {
+        "type": "alias",
+        "a": "PROJ-CERBERUS-HYDRA-TARTARUS",
+        "b": [
+          "Cerberus/Hydra/Tartarus named refs (ChatGPT)",
+          "NB-0001/NB-0003 Cerberus+Tartarus (Gemini)"
+        ],
+        "note": "same family name; repo/artifact mapping unresolved"
+      },
+      {
+        "type": "alias",
+        "a": "PROJ-NEMESIS",
+        "b": [
+          "Nemesis repos/architecture (ChatGPT)",
+          "NB-0003 Nemesis Autonomous HUD (Gemini)"
+        ],
+        "note": "legacy Nemesis vs Maria singular substrate conflict remains; keep quarantined/mine-by-proof"
+      },
+      {
+        "type": "count",
+        "a": "repo_count=1180 (earlier)",
+        "b": "repo_count=1181 (inventory)",
+        "note": "inventory supersedes; metadata-only"
+      }
+    ],
+    "unresolved": [
+      {
+        "nb": "NB-0001",
+        "title": "Cerberus Harness Protocol",
+        "status": "partial",
+        "reason": "sha256/local_path UNVERIFIED_IN_RAG; needs local backfill"
+      },
+      {
+        "nb": "NB-0002",
+        "title": "Unified System Architecture",
+        "status": "partial",
+        "reason": "sha256/local_path UNVERIFIED_IN_RAG; needs local backfill"
+      },
+      {
+        "nb": "NB-0003",
+        "title": "Nemesis Autonomous HUD",
+        "status": "partial",
+        "reason": "sha256/local_path UNVERIFIED_IN_RAG; needs local backfill"
+      },
+      {
+        "nb": "NB-0004",
+        "title": "Substrate Wish Protocol",
+        "status": "partial",
+        "reason": "sha256/local_path UNVERIFIED_IN_RAG; needs local backfill"
+      },
+      {
+        "nb": "NB-0005",
+        "title": "Spatial State Memory",
+        "status": "partial",
+        "reason": "sha256/local_path UNVERIFIED_IN_RAG; needs local backfill"
+      },
+      {
+        "nb": "NB-0006",
+        "title": "ASCII-HSL Mesh",
+        "status": "partial",
+        "reason": "sha256/local_path UNVERIFIED_IN_RAG; needs local backfill"
+      },
+      {
+        "nb": "NB-0007",
+        "title": "Project Paprika",
+        "status": "partial",
+        "reason": "sha256/local_path UNVERIFIED_IN_RAG; needs local backfill"
+      },
+      {
+        "nb": "NB-0008",
+        "title": "Cognitive_Architecture_Hacker_Hunter_Presentation-v2.pptx",
+        "status": "partial",
+        "reason": "sha256/local_path UNVERIFIED_IN_RAG; needs local backfill"
+      },
+      {
+        "nb": "NB-0009",
+        "title": "Ultra_Rumble_Competency_Master_White_Paper_v7.pdf",
+        "status": "partial",
+        "reason": "sha256/local_path UNVERIFIED_IN_RAG; needs local backfill"
+      },
+      {
+        "nb": "NB-0010",
+        "title": "Live-Service Collapse",
+        "status": "partial",
+        "reason": "sha256/local_path UNVERIFIED_IN_RAG; needs local backfill"
+      },
+      {
+        "nb": "NB-0011",
+        "title": "Bikini Bottom AI Topology",
+        "status": "partial",
+        "reason": "sha256/local_path UNVERIFIED_IN_RAG; needs local backfill"
+      },
+      {
+        "id": "CUSTOM-GPT-INVENTORY",
+        "status": "unknown",
+        "reason": "not accessible in either web audit"
+      },
+      {
+        "id": "NOTEBOOK-CORPUS-GEMINI-20261226",
+        "status": "partial",
+        "reason": "indexed but no source bytes hashed"
+      }
+    ]
+  },
+  "executor_receipt": {
+    "id": "RCPT-2d9f59bbeec9f328",
+    "files": [
+      {
+        "path": "comms/inbox/20261226T074500Z-chatgpt-web-cross-model-inventory-audit.md",
+        "sha256": "811d225c93bee7e74f2c8d1070133bb0524ee6650446ecb1b3579628354d8861",
+        "bytes": 4302
+      },
+      {
+        "path": "comms/inbox/20261226T075500Z-gemini-web-notebook-corpus-index.md",
+        "sha256": "d313f2b4d7cc163386460050de4ab0d66298fa72aca6f19ee7d944acf7f414bb",
+        "bytes": 5163
+      },
+      {
+        "path": "ledger/NOTEBOOK_CORPUS_GEMINI_20261226.json",
+        "sha256": "fb3e54892c17c4759ee02b6c984eb54c80ef1cb0a10eb417cdc854421d2bb3c4",
+        "bytes": 3413
+      },
+      {
+        "path": "ledger/CONVERSATION_SOURCE_MANIFEST.json",
+        "sha256": "4949bce7b018c2cc34c2d5c73e840cd42b6cf4eb482e09064a77533167c4ce9e",
+        "bytes": 2901
+      },
+      {
+        "path": "ledger/CONVERSATION_SOURCE_MANIFEST.md",
+        "sha256": "f06dacafecfec8c43942f0d1c6abd24d83d399b3f603be183c81f8fd9da9cbb7",
+        "bytes": 2057
+      }
+    ],
+    "note": "manifest/index ingest only; no source bytes hashed; no status promotion"
+  }
+}
