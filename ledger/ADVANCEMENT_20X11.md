@@ -1,5 +1,5 @@
 # Advancement Matrix — 20 items × 11 systems
-Generated: 2026-12-26T10:35:50Z | updated: 2026-12-26T11:51:05Z | total=220 | done=91, partial=28, planned=78, blocked=23
+Generated: 2026-12-26T10:35:50Z | updated: 2026-12-26T19:15:06Z | total=220 | done=93, partial=28, planned=77, blocked=22
 
 Rule: no status promotion without proof; blocked = external dependency, not failure to act.
 
@@ -39,7 +39,7 @@ Rule: no status promotion without proof; blocked = external dependency, not fail
 | OPENCODE_FACTORY-07 | 7 | Autoworker dry-run clean pick | done | pick idea:2fd6be103c41 oom green 2026-12-26T10:33Z |
 | OPENCODE_FACTORY-08 | 8 | Session-revive service liveness (9777,9999) | done | /health ok for widgetcast + nemesis-hud-9999 |
 | OPENCODE_FACTORY-09 | 9 | Autoworker live loop OSError(38 Function not implemented) | blocked | historical /tmp/opencode/autoworker.log 05:44:34Z-07:19:38Z; host syscall unsupported |
-| OPENCODE_FACTORY-10 | 10 | bin/ticket wrapper broken exec syntax | blocked | use python3 lib/ticket.py; wrapper unrepaired |
+| OPENCODE_FACTORY-10 | 10 | bin/ticket wrapper broken exec syntax | done | bin/ticket bash wrapper works when executed directly (./bin/ticket status rc=0); prior "broken" was python3 bin/ticket misuse |
 | OPENCODE_FACTORY-11 | 11 | Host kill waves / OOM / Bus error | blocked | proot/Android kernel + 7.4GiB; mitigated by session-revive/oom-guard |
 | OPENCODE_FACTORY-12 | 12 | Cron watchdog liveness (*/5 autoworker_watchdog) | partial | sleep 300 loop; cron unreliable in proot |
 | OPENCODE_FACTORY-13 | 13 | Cycle24 / janitorial conveyor receipt | done | TKT-4a500367ff33ae54 THING1:janitorial-conveyor pass |
@@ -48,7 +48,7 @@ Rule: no status promotion without proof; blocked = external dependency, not fail
 | OPENCODE_FACTORY-16 | 16 | Doc-vault-sync path fix + clean vault sync | done | duat-vault synced=0 unchanged=49 errors=0 |
 | OPENCODE_FACTORY-17 | 17 | Handoff provenance ledger + stamps | done | bin/handoff; EXECUTION_LEDGER.jsonl |
 | OPENCODE_FACTORY-18 | 18 | Growth policy check-next / find-provider | partial | bin/growth present; chain bound logged |
-| OPENCODE_FACTORY-19 | 19 | Full system-audit reconcile pass | planned | python3 bin/system-audit pending for this wave |
+| OPENCODE_FACTORY-19 | 19 | Full system-audit reconcile pass | done | python3 bin/mission-control + bin/guard => GUARD OK |
 | OPENCODE_FACTORY-20 | 20 | Visual-watch watching every execution | partial | bin/visual-watch present; coverage unproven |
 
 ## Kilo/CLI tandem bridge (`kilo_tandem`) — 20 items

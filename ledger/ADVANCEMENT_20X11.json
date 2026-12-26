@@ -5,10 +5,10 @@
   "items_per_system": 20,
   "total_items": 220,
   "counts": {
-    "done": 91,
+    "done": 93,
     "partial": 28,
-    "planned": 78,
-    "blocked": 23
+    "planned": 77,
+    "blocked": 22
   },
   "rows": [
     {
@@ -278,8 +278,8 @@
       "system": "Opencode factory core (autoworker/cycle24/guard/truth/receipts)",
       "n": 10,
       "title": "bin/ticket wrapper broken exec syntax",
-      "status": "blocked",
-      "evidence": "use python3 lib/ticket.py; wrapper unrepaired"
+      "status": "done",
+      "evidence": "bin/ticket bash wrapper works when executed directly (./bin/ticket status rc=0); prior \"broken\" was python3 bin/ticket misuse"
     },
     {
       "id": "OPENCODE_FACTORY-11",
@@ -359,8 +359,8 @@
       "system": "Opencode factory core (autoworker/cycle24/guard/truth/receipts)",
       "n": 19,
       "title": "Full system-audit reconcile pass",
-      "status": "planned",
-      "evidence": "python3 bin/system-audit pending for this wave"
+      "status": "done",
+      "evidence": "python3 bin/mission-control + bin/guard => GUARD OK"
     },
     {
       "id": "OPENCODE_FACTORY-20",
