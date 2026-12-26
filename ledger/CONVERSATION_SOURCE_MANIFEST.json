@@ -1,0 +1,40 @@
+{
+  "schema": "nemesis.conversation_source_manifest.v0",
+  "generated_utc": "2026-12-26T06:46:05Z",
+  "entries": [
+    {
+      "id": "CSM-0001",
+      "conversation_id": "chatgpt-web:unknown",
+      "notebook_id": "",
+      "source_hash": "sha256:dca90e146005ccb7c8d652aff91a3735213796b862842ed1a7833d2e158093db",
+      "repository_paths": [
+        "nemesis-ledger/comms/webui/20261225T000000Z-chatgpt-web-architecture-review.md",
+        "nemesis-ledger/comms/webui/20261225T000000Z-chatgpt-web-architecture-review-v2.md"
+      ],
+      "decisions": [
+        "AUX-20261225-CHATGPT-001 accepted as architecture review; comms dirs normalized; biome/proof schemas added; status/validation/disposition separated"
+      ],
+      "recovery_status": "captured",
+      "proof": "git:9fa0267,git:27b8e37",
+      "utc": "2026-12-26T06:46:05Z"
+    },
+    {
+      "id": "CSM-0002",
+      "conversation_id": "opencode:ses_d878ab0feffecEGgHjqtCQR0cy",
+      "notebook_id": "",
+      "source_hash": "",
+      "repository_paths": [
+        "nemesis-ledger/README.md",
+        "nemesis-ledger/docs/",
+        "nemesis-ledger/ledger/",
+        "nemesis-ledger/comms/"
+      ],
+      "decisions": [
+        "make all repos private; create sole public nemesis-ledger; publish scaffold/integration/ledgers; ingest AUX-001"
+      ],
+      "recovery_status": "active",
+      "proof": "git:f821c7d,git:43a5f12,git:9fa0267,git:27b8e37,git:6fe4bf1",
+      "utc": "2026-12-26T06:46:05Z"
+    }
+  ]
+}

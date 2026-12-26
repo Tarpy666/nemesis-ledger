@@ -10,3 +10,4 @@
 | STAT-0006 | 2026-12-26T00:00:00Z | BIOME-SCHEMA-V0 | needs-update | docs/BIOME_SCHEMA_V0.md | cli | schema v0 drafted; needs executor+aux validation |
 | STAT-0007 | 2026-12-26T00:00:00Z | PROOF-MANIFEST-V0 | needs-update | docs/PROOF_MANIFEST.md | cli | proof cardinality/identity drafted; needs validation |
 | STAT-0008 | 2026-12-26T00:00:00Z | REPO-INVENTORY | functional | ledger/REPO_INVENTORY.md + repo_inventory.json | cli | authoritative metadata inventory generated (1181 rows) |
+| STAT-0009 | 2026-12-26T00:00:00Z | CONVERSATION-SOURCE-MANIFEST | functional | ledger/CONVERSATION_SOURCE_MANIFEST.md + .json | cli | conversation/notebook/source/decision/recovery index added |

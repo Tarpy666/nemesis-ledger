@@ -7,3 +7,4 @@ Format: `- YYYY-MM-DDTHH:MM:SSZ [agent/interface] (ID) message | proof=...`
 - 2026-12-26T00:00:00Z [chatgpt-web/aux] (AUX-20261225-CHATGPT-001) architecture review received; logged under comms/webui. | proof=https://github.com/Tarpy666/nemesis-ledger
 - 2026-12-26T00:00:00Z [opencode/cli] (STAT-0005) resolved comms dir mismatch; added BIOME_SCHEMA_V0+PROOF_MANIFEST+REPO_INVENTORY. | proof=git:master
 - 2026-12-26T00:00:00Z [chatgpt-web/aux] (AUX-20261225-CHATGPT-001v2) follow-up review: confirms arch; flags biome-spec bottleneck, proof cardinality/identity, status-vs-disposition separation, inventory classification pending. | proof=https://github.com/Tarpy666/nemesis-ledger
+- 2026-12-26T00:00:00Z [opencode/cli] (STAT-0009) added conversation/source manifest (conversation IDs, notebook IDs, source hashes, repo paths, decisions, recovery status). | proof=git:pending
