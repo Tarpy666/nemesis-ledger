@@ -14,4 +14,4 @@
 | STAT-0010 | 2026-12-26T00:00:00Z | P1-HIGH-VALUE-REVIEW | functional | ledger/P1_HIGH_VALUE_REVIEW.md + .json | cli | inspected 10 high-value repos via GitHub API/readme; classified (no deletions) |
 | STAT-0011 | 2026-12-26T00:00:00Z | REPO-maria | needs-update | P1_HIGH_VALUE_REVIEW.md | cli | keep as singular substrate; refactor-to-biome binding pending proof |
 | STAT-0012 | 2026-12-26T00:00:00Z | REPO-nemesis-engine | graveyard | P1_HIGH_VALUE_REVIEW.md + operator directive | cli | quarantined by disposition; mine only by proof |
-
+| STAT-0013 | 2026-12-26T07:45:00Z | BIOME-skate3-param | functional | RCPT-88d1775cda368a0c (local biome/skate3-param/proofs) | cli | Minimal binary->analog proof: Skate3 PARAM.SFO sha256 verified, cp -al sandbox deterministic HSL+STL hash match, 5x5 parity+mass ok, no app entrypoints outside interfaces/. Design-ready, not physically validated. |
