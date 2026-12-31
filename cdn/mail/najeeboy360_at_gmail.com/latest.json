@@ -1,0 +1,11 @@
+{
+  "ts": "2026-12-31T13:56:33Z",
+  "peer": "('127.0.0.1', 58298)",
+  "from": "<soak@localhost>",
+  "to": "<najeeboy360@gmail.com>",
+  "subject": "Nemesis mail provider test 2",
+  "text": "hello from nemesis mail provider\r\n",
+  "file": "/root/.opencode/session_audit/mail/boxes/najeeboy360_at_gmail.com/20261231T135633Z_ae45da1d64b0.eml",
+  "bytes": 219,
+  "box": "najeeboy360_at_gmail.com"
+}
