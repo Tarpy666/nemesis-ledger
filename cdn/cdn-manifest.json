@@ -3,7 +3,7 @@
   "version": "v1",
   "tag": "lillucira-nms-v1",
   "repo": "Tarpy666/nemesis-ledger",
-  "built_at": "2026-12-31T02:07:34Z",
+  "built_at": "2026-12-31T05:20:05Z",
   "update_interval_hours": 6,
   "apk_status": "blocked-toolchain",
   "build_seq": 7,
@@ -18,9 +18,45 @@
     },
     {
       "name": "lillucira-bundle.tar.gz",
-      "sha256": "276fd008a76d7712f1c1fc313d298de0adee4f5cfe7419cfbea462401a74951a",
-      "size": 14273226,
+      "sha256": "a4be7606e9268c45bfd8bfc73ba7c18b66bd1fc7d3a1c051b03dac97c65e4029",
+      "size": 14274107,
       "download_url": "https://github.com/Tarpy666/nemesis-ledger/releases/download/lillucira-nms-v1/lillucira-bundle.tar.gz"
+    },
+    {
+      "name": "tri-calc-engine.tar.gz",
+      "sha256": "39661ed28f488226de7b70394638c231702c6356987a4b38ba16b4f5e741e1eb",
+      "size": 7231,
+      "download_url": "https://github.com/Tarpy666/nemesis-ledger/releases/download/lillucira-nms-v1/tri-calc-engine.tar.gz"
+    },
+    {
+      "name": "freebuff-scaffold.tar.gz",
+      "sha256": "ef690fa8b8d366d79c8bd1a9b7432b0878049055e37d78bc17a9670ae93e941c",
+      "size": 120035,
+      "download_url": "https://github.com/Tarpy666/nemesis-ledger/releases/download/lillucira-nms-v1/freebuff-scaffold.tar.gz"
+    },
+    {
+      "name": "keyless.tar.gz",
+      "sha256": "92df2ebd1677329676a20b1da862a74887339f58eb9ade8d65a3da7ca4baf89d",
+      "size": 43261,
+      "download_url": "https://github.com/Tarpy666/nemesis-ledger/releases/download/lillucira-nms-v1/keyless.tar.gz"
+    },
+    {
+      "name": "tri-calc.html",
+      "sha256": "576efe73e1ae9e643f8d62b48ddc0f1c0994c929592a39c18b9946fcd58580f0",
+      "size": 16731,
+      "download_url": "https://github.com/Tarpy666/nemesis-ledger/releases/download/lillucira-nms-v1/tri-calc.html"
+    },
+    {
+      "name": "tri-calc-WHITEPAPER.md",
+      "sha256": "86adfe83c568dc9f4c503d14bedf034c8a8ab7edef08f8bf57cae20ca4c865c1",
+      "size": 7612,
+      "download_url": "https://github.com/Tarpy666/nemesis-ledger/releases/download/lillucira-nms-v1/tri-calc-WHITEPAPER.md"
+    },
+    {
+      "name": "tri-calc-OPCODE_SPEC.md",
+      "sha256": "258e2e1a33a24f672106032921af875514dacef896bd285e920dd885664d02eb",
+      "size": 10649,
+      "download_url": "https://github.com/Tarpy666/nemesis-ledger/releases/download/lillucira-nms-v1/tri-calc-OPCODE_SPEC.md"
     }
   ]
 }
