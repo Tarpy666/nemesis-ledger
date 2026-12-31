@@ -1,0 +1,26 @@
+{
+  "app": "lillucira+nemesis-nms",
+  "version": "v1",
+  "tag": "lillucira-nms-v1",
+  "repo": "Tarpy666/nemesis-ledger",
+  "built_at": "2026-12-31T02:07:34Z",
+  "update_interval_hours": 6,
+  "apk_status": "blocked-toolchain",
+  "build_seq": 7,
+  "previous": {},
+  "channel": "stable",
+  "artifacts": [
+    {
+      "name": "nemesis-nms.tar.gz",
+      "sha256": "607373e505a6709fa03cec69ec75c3b0d9538f629b77440ef5147bc6613baad2",
+      "size": 150998,
+      "download_url": "https://github.com/Tarpy666/nemesis-ledger/releases/download/lillucira-nms-v1/nemesis-nms.tar.gz"
+    },
+    {
+      "name": "lillucira-bundle.tar.gz",
+      "sha256": "276fd008a76d7712f1c1fc313d298de0adee4f5cfe7419cfbea462401a74951a",
+      "size": 14273226,
+      "download_url": "https://github.com/Tarpy666/nemesis-ledger/releases/download/lillucira-nms-v1/lillucira-bundle.tar.gz"
+    }
+  ]
+}
