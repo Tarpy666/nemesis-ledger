@@ -7,7 +7,7 @@ Stable Endpoints
 
 Client Algorithm
 ========================================
-- Poll raw manifest at startup + every 6h (cron 0 */6 * * *)
+- Poll raw manifest at startup + every 2h (cron 0 */2 * * *)
 - Compare build_seq + per-artifact sha256
 - If build_seq or any sha differ, download changed artifacts from release URLs
 - Verify sha256 + size of each downloaded artifact
@@ -26,7 +26,7 @@ Producer Rule
 ========================================
 - Any model/lane: change artifacts -> run bin/cdn-update
 - GitHub raw manifest + release assets update globally within the run
-- Cron 0 */6 * * * does it automatically every 6h
+- Cron 0 */2 * * * does it automatically every 2h
 
 Artifact Registry Table
 ========================================
