@@ -1,0 +1,429 @@
+{
+  "customer_id": "CUST-AI-CHATGPT-001",
+  "request_id": "AI-CUSTOMER-ALLOCATION-20261231-001",
+  "resource_id": "nemesis-factory-main",
+  "availability": {
+    "timestamp": "2026-12-31T14:48:23Z",
+    "source": "one-click audit + slots.json + cdn-manifest.json + curl HEAD checks",
+    "registered_slots_total": 48,
+    "slots_by_status": {
+      "available": 19,
+      "disabled": 4,
+      "standby": 22,
+      "key_optional": 3
+    },
+    "keyless_available_or_standby": 22,
+    "executable_now_available_keyless": [
+      {
+        "id": "local/bash",
+        "cli": "bash",
+        "model": "local-shell",
+        "status": "available"
+      },
+      {
+        "id": "opencode/big-pickle",
+        "cli": "opencode",
+        "model": "big-pickle",
+        "status": "available"
+      },
+      {
+        "id": "opencode/mimo-v2.6-flash-free",
+        "cli": "opencode",
+        "model": "mimo-v2.6-flash-free",
+        "status": "available"
+      },
+      {
+        "id": "opencode/hy4-flash-free",
+        "cli": "opencode",
+        "model": "hy4-flash-free",
+        "status": "available"
+      },
+      {
+        "id": "opencode/nemotron-3.5-super-vl-free",
+        "cli": "opencode",
+        "model": "nemotron-3.5-super-vl-free",
+        "status": "available"
+      },
+      {
+        "id": "opencode/iceman-free",
+        "cli": "opencode",
+        "model": "iceman-free",
+        "status": "available"
+      },
+      {
+        "id": "opencode/nemotron-3.5-lightning-free",
+        "cli": "opencode",
+        "model": "nemotron-3.5-lightning-free",
+        "status": "available"
+      },
+      {
+        "id": "opencode/muse-ember-1.1-free",
+        "cli": "opencode",
+        "model": "muse-ember-1.1-free",
+        "status": "available"
+      },
+      {
+        "id": "opencode/deepseek-v4.1-flash-free",
+        "cli": "opencode",
+        "model": "deepseek-v4.1-flash-free",
+        "status": "available"
+      },
+      {
+        "id": "local/python3",
+        "cli": "bash",
+        "model": "python3",
+        "status": "available"
+      },
+      {
+        "id": "keyless/lillucira-fb",
+        "cli": "lillucira-fb",
+        "model": "multi (KEYLESS_MODEL)",
+        "status": "available"
+      },
+      {
+        "id": "keyless/cline",
+        "cli": "cline-keyless",
+        "model": "nemotron-3.5-lightning-free via ocrun",
+        "status": "available"
+      },
+      {
+        "id": "keyless/copilot",
+        "cli": "copilot-keyless",
+        "model": "nemotron-3.5-lightning-free via ocrun",
+        "status": "available"
+      },
+      {
+        "id": "keyless/crush",
+        "cli": "crush-keyless",
+        "model": "nemotron-3.5-lightning-free via ocrun",
+        "status": "available"
+      },
+      {
+        "id": "keyless/goose",
+        "cli": "goose-keyless",
+        "model": "nemotron-3.5-lightning-free via ocrun",
+        "status": "available"
+      },
+      {
+        "id": "keyless/qwen",
+        "cli": "qwen-keyless",
+        "model": "nemotron-3.5-lightning-free via ocrun",
+        "status": "available"
+      },
+      {
+        "id": "keyless/codex",
+        "cli": "codex-keyless",
+        "model": "nemotron-3.5-lightning-free via ocrun",
+        "status": "available"
+      },
+      {
+        "id": "keyless/agy",
+        "cli": "agy-keyless",
+        "model": "nemotron-3.5-lightning-free via ocrun",
+        "status": "available"
+      }
+    ],
+    "task_capable_available_keyless": [
+      {
+        "id": "local/bash",
+        "cli": "bash",
+        "model": "local-shell"
+      },
+      {
+        "id": "opencode/big-pickle",
+        "cli": "opencode",
+        "model": "big-pickle"
+      },
+      {
+        "id": "opencode/mimo-v2.6-flash-free",
+        "cli": "opencode",
+        "model": "mimo-v2.6-flash-free"
+      },
+      {
+        "id": "opencode/hy4-flash-free",
+        "cli": "opencode",
+        "model": "hy4-flash-free"
+      },
+      {
+        "id": "opencode/nemotron-3.5-super-vl-free",
+        "cli": "opencode",
+        "model": "nemotron-3.5-super-vl-free"
+      },
+      {
+        "id": "opencode/iceman-free",
+        "cli": "opencode",
+        "model": "iceman-free"
+      },
+      {
+        "id": "opencode/nemotron-3.5-lightning-free",
+        "cli": "opencode",
+        "model": "nemotron-3.5-lightning-free"
+      },
+      {
+        "id": "opencode/muse-ember-1.1-free",
+        "cli": "opencode",
+        "model": "muse-ember-1.1-free"
+      },
+      {
+        "id": "opencode/deepseek-v4.1-flash-free",
+        "cli": "opencode",
+        "model": "deepseek-v4.1-flash-free"
+      },
+      {
+        "id": "local/python3",
+        "cli": "bash",
+        "model": "python3"
+      }
+    ],
+    "externally_reachable_artifacts": {
+      "cdn_manifest_raw": "https://raw.githubusercontent.com/Tarpy666/nemesis-ledger/master/cdn/cdn-manifest.json",
+      "cdn_manifest_http": "200",
+      "release_tag": "https://github.com/Tarpy666/nemesis-ledger/releases/tag/lillucira-nms-v1"
+    },
+    "degraded_or_blocked": {
+      "slots_disabled": 4,
+      "slots_standby": 22,
+      "slots_key_optional": 3,
+      "apk": "blocked-toolchain",
+      "disk": "tight (~4.2G free class at last soak tick; 97% previously observed)"
+    },
+    "compute_memory_execution_limits": {
+      "org_allocations_pct": {
+        "CEO-1_CORE": {
+          "compute": 25,
+          "memory": 25
+        },
+        "CEO-2_CLI_FLEET": {
+          "compute": 20,
+          "memory": 20
+        },
+        "CEO-3_WIDGET_CRANIA": {
+          "compute": 20,
+          "memory": 15
+        },
+        "CEO-4_GAMES_NEMESIS": {
+          "compute": 15,
+          "memory": 20
+        },
+        "CEO-5_CDN_GITHUB": {
+          "compute": 20,
+          "memory": 20
+        }
+      },
+      "execution_limits": "slot/circuit-breaker governed; no exclusive reservation granted by this record; keyless-first; no new sessions for continuity",
+      "current_customer_allocation": "advisory visibility + routing access record"
+    }
+  },
+  "allocation_status": {
+    "customer_registered": true,
+    "customer_record_path": "session_audit/customers/AI-CUSTOMER-ALLOCATION-20261231-001.json",
+    "ledger_append_only": "session_audit/customers/customer_ledger.jsonl",
+    "allocated_now": "advisory/customer-access record only; no exclusive compute/memory reservation",
+    "reserved_resources": [],
+    "execution_mode": "ticketed WO + keyless CLI lanes + verified receipts"
+  },
+  "selected_route": {
+    "switchboard": "bin/one-click + lib/wo.py + bin/ticket + bin/receiptctl + lib/aperture/hatch/hexreg",
+    "preferred_execution_lanes": [
+      "local/bash",
+      "opencode/big-pickle",
+      "opencode/mimo-v2.6-flash-free",
+      "opencode/hy4-flash-free",
+      "opencode/nemotron-3.5-super-vl-free",
+      "opencode/iceman-free",
+      "opencode/nemotron-3.5-lightning-free",
+      "opencode/muse-ember-1.1-free"
+    ],
+    "fallback": [
+      "local/bash",
+      "local/python3"
+    ],
+    "correlation": {
+      "request_id": "AI-CUSTOMER-ALLOCATION-20261231-001",
+      "ticket_id": "TKT-51b61e4cd4548e74"
+    }
+  },
+  "dependencies": [
+    "session_audit/router/slots.json (circuit breaker / availability)",
+    "session_audit/cdn/cdn-manifest.json + GitHub release/raw manifest",
+    "bin/one-click audit --json",
+    "bin/ticket / lib/wo.py / bin/receiptctl",
+    "Android SDK platform-29 + build-tools dx/d8 for APK (missing)"
+  ],
+  "blockers": [
+    {
+      "status": "blocked-toolchain",
+      "apk_downloadable": false,
+      "verified_apk": null,
+      "blocker": {
+        "cause": "Android toolchain missing on host; APK not fabricated",
+        "missing": [
+          "android.jar (SDK platform 29 / stub jar)",
+          "dx/d8/r8 dex compiler",
+          "gradle",
+          "adb",
+          "offline Capacitor/Bubblewrap install not performed"
+        ],
+        "present": [
+          "javac 17.0.21.1",
+          "aapt v0.2-debian",
+          "aapt2",
+          "apksigner 0.9",
+          "zipalign",
+          "keytool",
+          "node",
+          "npm 12.2.3"
+        ],
+        "evidence": [
+          "session_audit/lillucira/BLOCKED_TOOLCHAIN.md",
+          "session_audit/lillucira/BUILD_LOG.txt",
+          "staged/build.sh (build-ready)"
+        ]
+      },
+      "remediation": [
+        "Install android-platform-29 (provides android.jar + platform resources) and Android build-tools 29.0.3 (dx/d8).",
+        "Run: cd /root/.opencode/session_audit/lillucira/staged && sh build.sh",
+        "Validate: apksigner verify lillucira.apk && aapt dump badging lillucira.apk",
+        "Copy lillucira.apk to /root/.opencode/session_audit/lillucira/lillucira.apk and run bin/cdn-update to publish verified APK (manifest apk_status becomes ready).",
+        "Alternative: Capacitor/Bubblewrap release path on network-enabled host per BUILD.md."
+      ]
+    }
+  ],
+  "artifact_urls": [
+    {
+      "name": "nemesis-nms.tar.gz",
+      "url": "https://github.com/Tarpy666/nemesis-ledger/releases/download/lillucira-nms-v1/nemesis-nms.tar.gz",
+      "http_status": "200",
+      "release_status": "published"
+    },
+    {
+      "name": "lillucira-bundle.tar.gz",
+      "url": "https://github.com/Tarpy666/nemesis-ledger/releases/download/lillucira-nms-v1/lillucira-bundle.tar.gz",
+      "http_status": "200",
+      "release_status": "published"
+    },
+    {
+      "name": "tri-calc-engine.tar.gz",
+      "url": "https://github.com/Tarpy666/nemesis-ledger/releases/download/lillucira-nms-v1/tri-calc-engine.tar.gz",
+      "http_status": "200",
+      "release_status": "published"
+    },
+    {
+      "name": "freebuff-scaffold.tar.gz",
+      "url": "https://github.com/Tarpy666/nemesis-ledger/releases/download/lillucira-nms-v1/freebuff-scaffold.tar.gz",
+      "http_status": "200",
+      "release_status": "published"
+    },
+    {
+      "name": "keyless.tar.gz",
+      "url": "https://github.com/Tarpy666/nemesis-ledger/releases/download/lillucira-nms-v1/keyless.tar.gz",
+      "http_status": "200",
+      "release_status": "published"
+    },
+    {
+      "name": "hexreg.tar.gz",
+      "url": "https://github.com/Tarpy666/nemesis-ledger/releases/download/lillucira-nms-v1/hexreg.tar.gz",
+      "http_status": "200",
+      "release_status": "published"
+    },
+    {
+      "name": "tri-calc.html",
+      "url": "https://github.com/Tarpy666/nemesis-ledger/releases/download/lillucira-nms-v1/tri-calc.html",
+      "http_status": "200",
+      "release_status": "published"
+    },
+    {
+      "name": "tri-calc-WHITEPAPER.md",
+      "url": "https://github.com/Tarpy666/nemesis-ledger/releases/download/lillucira-nms-v1/tri-calc-WHITEPAPER.md",
+      "http_status": "200",
+      "release_status": "published"
+    },
+    {
+      "name": "tri-calc-OPCODE_SPEC.md",
+      "url": "https://github.com/Tarpy666/nemesis-ledger/releases/download/lillucira-nms-v1/tri-calc-OPCODE_SPEC.md",
+      "http_status": "200",
+      "release_status": "published"
+    },
+    {
+      "name": "cdn-manifest.json (raw)",
+      "url": "https://raw.githubusercontent.com/Tarpy666/nemesis-ledger/master/cdn/cdn-manifest.json",
+      "http_status": "200",
+      "release_status": "published"
+    }
+  ],
+  "artifact_hashes": [
+    {
+      "name": "nemesis-nms.tar.gz",
+      "sha256": "607373e505a6709fa03cec69ec75c3b0d9538f629b77440ef5147bc6613baad2",
+      "size": 150998,
+      "build_seq": 9,
+      "version": "lillucira-nms-v1"
+    },
+    {
+      "name": "lillucira-bundle.tar.gz",
+      "sha256": "e9547f7038265cc3c63718062194d94248d0697b7ab63a9bdfc98d871477ef96",
+      "size": 14298778,
+      "build_seq": 9,
+      "version": "lillucira-nms-v1"
+    },
+    {
+      "name": "tri-calc-engine.tar.gz",
+      "sha256": "fe0ba2e75cccd1daa21f5faa545fdf5670d155c868211830538e6f447e85c499",
+      "size": 7231,
+      "build_seq": 9,
+      "version": "lillucira-nms-v1"
+    },
+    {
+      "name": "freebuff-scaffold.tar.gz",
+      "sha256": "cb29c6d66a9df14fbd9e0ad11bed33b722875df47c91da47c935204da8b92e4b",
+      "size": 120035,
+      "build_seq": 9,
+      "version": "lillucira-nms-v1"
+    },
+    {
+      "name": "keyless.tar.gz",
+      "sha256": "6759f4ad98180776bdc24cb9f3352f350d934b212833d43bc4865b60234a1159",
+      "size": 43261,
+      "build_seq": 9,
+      "version": "lillucira-nms-v1"
+    },
+    {
+      "name": "hexreg.tar.gz",
+      "sha256": "c7ad5935852029f109620e9892361a9cacbe36d7fe91b2d22920875cac307599",
+      "size": 77769,
+      "build_seq": 9,
+      "version": "lillucira-nms-v1"
+    },
+    {
+      "name": "tri-calc.html",
+      "sha256": "576efe73e1ae9e643f8d62b48ddc0f1c0994c929592a39c18b9946fcd58580f0",
+      "size": 16731,
+      "build_seq": 9,
+      "version": "lillucira-nms-v1"
+    },
+    {
+      "name": "tri-calc-WHITEPAPER.md",
+      "sha256": "86adfe83c568dc9f4c503d14bedf034c8a8ab7edef08f8bf57cae20ca4c865c1",
+      "size": 7612,
+      "build_seq": 9,
+      "version": "lillucira-nms-v1"
+    },
+    {
+      "name": "tri-calc-OPCODE_SPEC.md",
+      "sha256": "258e2e1a33a24f672106032921af875514dacef896bd285e920dd885664d02eb",
+      "size": 10649,
+      "build_seq": 9,
+      "version": "lillucira-nms-v1"
+    }
+  ],
+  "receipt_id": "TKT-51b61e4cd4548e74",
+  "verification_status": {
+    "artifact_urls_tested": true,
+    "all_artifact_urls_http_200_or_302": true,
+    "apk_verified": false,
+    "apk_blocker_documented": true,
+    "no_credentials_exposed": true,
+    "resumable_by_ledger": true
+  },
+  "timestamp": "2026-12-31T14:48:23Z"
+}
