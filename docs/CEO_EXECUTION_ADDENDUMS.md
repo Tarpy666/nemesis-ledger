@@ -1,7 +1,7 @@
 # Checklist Ledger Report
 
-Generated: 2026-12-31T14:37:24Z
-Entries: 5
+Generated: 2027-01-01T09:31:42Z
+Entries: 10
 
 ## 1. CEO-1 CORE — Factory conveyor/tickets/receipts execution
 - id: `63c2ac505bc0718d`
@@ -67,3 +67,54 @@ Entries: 5
   - [x] Non-SMTP proof channels live :: GitHub issue #2 comment + raw soak-status.json + ntfy 200
   - [ ] External Gmail inbox delivery proven :: blocked without relay/creds; direct MX 550 not authorized; local mailbox+mirror only
   - [x] Exit+verify+receipt delivered :: SYNC/SOAK/MAIL tickets verified/delivered
+
+## 6. CEO-1 CORE (embodiment) — Nucleus recuperation + evidence gate
+- id: `51074fb36e331237`
+- ts: 2027-01-01T09:31:40Z interval: 2027-01-01T09:30:20Z..2027-01-01T10:00:00Z
+- WO/ticket/receipt: WO-EMBOD-001 / TKT-9726a0458026903b / pending-exit
+- score: **75.0%** (3/4 filled, 1 not filled)
+- markers:
+  - [x] Meta ontology validate passes :: bin/meta-ontology validate ok=true errors=[]
+  - [x] Nucleus rebuild from ledger artifacts :: bin/meta-ontology rebuild nucleus_sha256 computed from 8 sources
+  - [ ] Fresh-session self-rebuild proven end-to-end :: rebuild command proven; separate fresh-session run still pending
+  - [x] Evidence gate (no unverified promotion) :: ontology D6/control aperture + unresolved_gaps explicit
+
+## 7. CEO-2 CLI FLEET (embodiment) — Runtime/device capacity allocation
+- id: `55a3c5356a819ce5`
+- ts: 2027-01-01T09:31:41Z interval: 2027-01-01T09:30:20Z..2027-01-01T10:00:00Z
+- WO/ticket/receipt: WO-EMBOD-001 / TKT-9726a0458026903b / pending-exit
+- score: **66.67%** (2/3 filled, 1 not filled)
+- markers:
+  - [x] Bounded unit/swarm plan :: plan 36 units; CEO-2=7 units/1 swarm
+  - [x] Runtime slots visible via one-click :: slots 19 available/48 after status-field fix
+  - [ ] Analog device adapters hardware-verified :: no attached robotics hardware evidence on host
+
+## 8. CEO-3 WIDGET/CRANIA (embodiment) — Naaraw virtual embodiment characterization
+- id: `0f8173f89ce43eb1`
+- ts: 2027-01-01T09:31:41Z interval: 2027-01-01T09:30:20Z..2027-01-01T10:00:00Z
+- WO/ticket/receipt: WO-EMBOD-001 / TKT-9726a0458026903b / pending-exit
+- score: **66.67%** (2/3 filled, 1 not filled)
+- markers:
+  - [x] Naaraw sources hashed/bound :: 8 embed sources exist; widget/engine hashes recorded in META_DIMENSIONAL_ONTOLOGY.json
+  - [x] Packaged crania/CDP characterization present :: staged www cdp-overlay/crania/PWA in portable ZIP
+  - [ ] Public served PWA install/offline proven :: customer test found /index.html /sw.js 404 under bundled server; fix pending
+
+## 9. CEO-4 GAMES/NEMESIS (embodiment) — Analog scaffolding / terraformia synthesis readiness
+- id: `27650c65411a531d`
+- ts: 2027-01-01T09:31:41Z interval: 2027-01-01T09:30:20Z..2027-01-01T10:00:00Z
+- WO/ticket/receipt: WO-EMBOD-001 / TKT-9726a0458026903b / pending-exit
+- score: **66.67%** (2/3 filled, 1 not filled)
+- markers:
+  - [x] Fab pipeline defined (HSL->STL->STX->Morpheus) :: META_DIMENSIONAL_ONTOLOGY analog_bridge.fabrication
+  - [x] Terraformia dispositions defined :: 5 environment dispositions with readiness/gates
+  - [ ] Printed/tested scaffold evidence :: readiness only; no print/test artifact on host
+
+## 10. CEO-5 CDN/GITHUB (embodiment) — Publish embodiment proof to GitHub branches
+- id: `ef43a6518b77d166`
+- ts: 2027-01-01T09:31:41Z interval: 2027-01-01T09:30:20Z..2027-01-01T10:00:00Z
+- WO/ticket/receipt: WO-EMBOD-001 / TKT-9726a0458026903b / pending-exit
+- score: **66.67%** (2/3 filled, 1 not filled)
+- markers:
+  - [x] Master governance docs published :: contents API publish to docs/governance/* (verified by raw fetch after publish)
+  - [x] Branch subtitle files published :: BRANCH_TITLE.md written to each ceo-* branch via contents API
+  - [ ] External Gmail/physical-device delivery proven :: non-SMTP proof active; external relay/hardware evidence pending
