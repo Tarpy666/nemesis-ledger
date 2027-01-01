@@ -7,7 +7,7 @@
 - Scope: staged UI/PWA, CDP overlay, crania, mailbox/dashboard
 - Version channel: widget (widget-v*)
 - Cross-synthesis: CEO-2, CEO-4, CEO-5
-- Current bounded allocation (plan): 7 unit credits / 1 swarm(s); bottleneck_count=0
+- Current bounded allocation (corrected plan): 6 unit credits / 1 swarm(s); bottleneck_count=0
 
 ## Rules
 - Bifurcated from `master`; promote only verified work to master.
