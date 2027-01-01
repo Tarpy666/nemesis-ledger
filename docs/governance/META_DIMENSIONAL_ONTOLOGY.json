@@ -1,0 +1,313 @@
+{
+  "schema": "nemesis.gov.meta_dimensional_ontology.v1",
+  "generated_at": "2027-01-01T09:30:54Z",
+  "nucleus_principle": "Every operator directive and every session is ingested as an initial nucleus. A future session does not depend on remembering one conversation; it rebuilds/recuperates context deterministically from title register, branch ledger, org allocations, checklist ledger, customer ledger, CDN manifest and factory ledger, then appends only new ticketed deltas.",
+  "dimensions": [
+    {
+      "id": "D0",
+      "name": "Nucleus / Context Recuperation",
+      "purpose": "Canonical session reconstruction from ledger artifacts; nucleus_sha256 binds the snapshot."
+    },
+    {
+      "id": "D1",
+      "name": "Identity / Ledger Disposition",
+      "purpose": "Hex/title/branch/customer identity and public-private disposition for every artifact."
+    },
+    {
+      "id": "D2",
+      "name": "Virtual Embodiment / Widget Characterization",
+      "purpose": "Naaraw + crania/CDP characterization gives AI customers a perceivable/controllable virtual body across devices."
+    },
+    {
+      "id": "D3",
+      "name": "Analog Embodiment Bridge",
+      "purpose": "Robotics interfaces and 3D-printable scaffolding readiness; simulation/fabrication artifacts bridge virtual intent to physical form."
+    },
+    {
+      "id": "D4",
+      "name": "Allocation / Iterative Units & Swarms",
+      "purpose": "Each ledger disposition budgets bounded unit credits and swarms for distribution."
+    },
+    {
+      "id": "D5",
+      "name": "Cross-Synthesis / Competition Network",
+      "purpose": "Branches synthesize, compete on bottleneck reduction, and aggregate through the main control aperture."
+    },
+    {
+      "id": "D6",
+      "name": "Governance / Control Aperture",
+      "purpose": "MAIN CEO (master) promotes only verified work; subtitle branches retain distinction and accountability."
+    },
+    {
+      "id": "D7",
+      "name": "Terraformia Environment Nodes",
+      "purpose": "Environment dispositions (browser/device, bench, fab-lab, simulated field, distributed node) allocated as planning/simulation nodes."
+    }
+  ],
+  "virtual_embodiment": {
+    "claim_boundary": "Virtual embodiment provides accessible agency, communication and environmental-control interfaces. It does not claim medical cure/restoration.",
+    "primary_surfaces": [
+      {
+        "name": "Naaraw widget/engine (source of truth on this host)",
+        "paths": [
+          "/opt/opencode-rebrand/embed/naaraw-widget.js",
+          "/opt/opencode-rebrand/embed/naaraw-engine3d.js",
+          "/opt/opencode-rebrand/embed/body-retarget.js",
+          "/opt/opencode-rebrand/embed/body-arbiter.js",
+          "/opt/opencode-rebrand/embed/body-apply.js",
+          "/opt/opencode-rebrand/embed/body-source.js",
+          "/opt/opencode-rebrand/embed/emulate-camera.js",
+          "/opt/opencode-rebrand/embed/pose-proof.json"
+        ]
+      },
+      {
+        "name": "Packaged staged shell",
+        "paths": [
+          "session_audit/lillucira/staged/www/index.html",
+          "session_audit/lillucira/staged/www/cdp-overlay.js",
+          "session_audit/lillucira/staged/www/manifest.webmanifest",
+          "session_audit/lillucira/staged/www/sw.js",
+          "session_audit/lillucira/staged/crania.json"
+        ]
+      }
+    ],
+    "naaraw_sources": [
+      {
+        "path": "/opt/opencode-rebrand/embed/naaraw-widget.js",
+        "exists": true,
+        "sha256": "f76ee3f65ff7aa23fdc8c853d6f5d1847a02bdbe6198c0a5d205cdd87aea1333",
+        "bytes": 56142
+      },
+      {
+        "path": "/opt/opencode-rebrand/embed/naaraw-engine3d.js",
+        "exists": true,
+        "sha256": "f2dd715b9f109fdd32aeadbe8d8f089ab86ab7c6cfd19909129580dcf13d53cc",
+        "bytes": 116312
+      },
+      {
+        "path": "/opt/opencode-rebrand/embed/body-retarget.js",
+        "exists": true,
+        "sha256": "366b20ecdf4c47f188ed78282314d841ade9d33c90f6cab2bdeb646d3a9bd553",
+        "bytes": 10583
+      },
+      {
+        "path": "/opt/opencode-rebrand/embed/body-arbiter.js",
+        "exists": true,
+        "sha256": "0f35d75680f8d80413694b160d123c92b251b7fdc257a14015108a7fba7a6fcb",
+        "bytes": 2623
+      },
+      {
+        "path": "/opt/opencode-rebrand/embed/body-apply.js",
+        "exists": true,
+        "sha256": "a641789dc49fec274d2ba975be971404a34997053796d1059576498926c617f4",
+        "bytes": 3959
+      },
+      {
+        "path": "/opt/opencode-rebrand/embed/body-source.js",
+        "exists": true,
+        "sha256": "26372928e51a20b7b0f6576460e20d04197365f9a416cc1f9a9f3ac4d183f411",
+        "bytes": 6447
+      },
+      {
+        "path": "/opt/opencode-rebrand/embed/emulate-camera.js",
+        "exists": true,
+        "sha256": "015609a260a1d81e81e817d67b09798010f32a0b59195eca6ead62ebf8129328",
+        "bytes": 5587
+      },
+      {
+        "path": "/opt/opencode-rebrand/embed/pose-proof.json",
+        "exists": true,
+        "sha256": "594fd5713dee7f03ff19981e1c1d7516be3d3a30f52c45acdf0d69e7258de5c2",
+        "bytes": 1743
+      }
+    ],
+    "characterization": [
+      "presence/avatar binding",
+      "voice + text channels",
+      "pose/body retarget signals",
+      "camera/pose proof hooks",
+      "transparent AR retract overlay",
+      "device-agnostic PWA/web + portable ZIP delivery"
+    ]
+  },
+  "analog_bridge": {
+    "claim_boundary": "Simulation/fabrication-readiness only on this host. No hardware-in-loop medical or autonomous actuator claim without attached-device evidence and human approval.",
+    "interfaces": [
+      "sensor/actuator abstraction contracts",
+      "environmental-control intent events from virtual embodiment",
+      "assistive-interface event mapping (human-in-the-loop)",
+      "robotics bench simulation adapters",
+      "safety interlocks and audit events"
+    ],
+    "fabrication": {
+      "pipeline": "HSL (state) -> STL (geometry) -> STX (spatial programs) -> Morpheus (morph/transition ledger)",
+      "artifacts": [
+        "STL/3MF scaffold candidates",
+        "scaffold parameter tables",
+        "print-readiness checklist (units, tolerances, supports, material assumptions marked unverified until printed/tested)",
+        "simulation renders/proof images when produced"
+      ],
+      "honesty_rule": "Unknown geometry/material/process stays unknown; no invented print success."
+    },
+    "human_in_the_loop": [
+      "explicit operator/AI-customer intent confirmation for physical actions",
+      "abort/retract path mirroring AR widget retract semantics",
+      "evidence ledger for every physical-world claim"
+    ]
+  },
+  "allocation_model": {
+    "rule": "Each ledger disposition (CEO branch) receives deterministic unit credits from base compute allocation, boosted by current blocked/failed bottleneck load, then bounded swarms are derived.",
+    "max_swarms_per_disposition": 3,
+    "unit_per_swarm": 8,
+    "channels": [
+      "distribute",
+      "synthesize",
+      "aggregate",
+      "verify"
+    ],
+    "execution_guard": "Plan emits orders only; actual execution remains crew-conveyor/hatch cadence with flocking and ticket verification. No unbounded process spawning.",
+    "terraformia_dispositions": [
+      {
+        "id": "browser-device",
+        "name": "Browser/Device Environment",
+        "readiness": "live (PWA/web + ZIP)",
+        "gate": "served-mode PWA defect fix required for install/offline"
+      },
+      {
+        "id": "simulated-field",
+        "name": "Simulated Field / Digital Twin",
+        "readiness": "simulation/planning only",
+        "gate": "no physical claim without evidence"
+      },
+      {
+        "id": "fabrication-bench",
+        "name": "Fabrication Bench (3D Print Scaffolding)",
+        "readiness": "readiness artifacts only",
+        "gate": "print/test evidence required before success claim"
+      },
+      {
+        "id": "robotics-bench",
+        "name": "Robotics Bench",
+        "readiness": "not hardware-verified on this host",
+        "gate": "human-in-the-loop + device evidence required"
+      },
+      {
+        "id": "distributed-global",
+        "name": "Distributed/Global Node",
+        "readiness": "GitHub raw/release reachable",
+        "gate": "public/private redaction + hash verify"
+      }
+    ]
+  },
+  "cross_synthesis": {
+    "control_aperture": "MAIN CEO (master)",
+    "edges": [
+      {
+        "from": "CEO-3",
+        "to": "CEO-4",
+        "kind": "virtual-character -> printable scaffold candidate"
+      },
+      {
+        "from": "CEO-2",
+        "to": "CEO-3",
+        "kind": "runtime/device slots -> embodiment surfaces"
+      },
+      {
+        "from": "CEO-4",
+        "to": "CEO-2",
+        "kind": "fabrication/world assets -> runtime/tooling needs"
+      },
+      {
+        "from": "CEO-5",
+        "to": "ALL",
+        "kind": "publish/proof distribution"
+      },
+      {
+        "from": "ALL",
+        "to": "CEO-1/MAIN",
+        "kind": "verified evidence aggregation and promotion"
+      }
+    ],
+    "competition_metrics": [
+      "bottleneck_count (blocked+failed latest WOs mapped to branch)",
+      "checklist score (filled/total markers)",
+      "verified receipts and raw==local/hash verification",
+      "time-to-promote from branch to master with evidence"
+    ],
+    "aggregation_rule": "MAIN CEO aperture aggregates branch syntheses; unverified branch claims never become global truth."
+  },
+  "branch_profiles": [
+    {
+      "id": "CEO-1",
+      "branch": "ceo-1-core",
+      "dimensions": [
+        "D0",
+        "D1",
+        "D6"
+      ],
+      "embodiment_role": "nucleus recuperation + evidence gate for every embodiment claim"
+    },
+    {
+      "id": "CEO-2",
+      "branch": "ceo-2-cli-fleet",
+      "dimensions": [
+        "D2",
+        "D4"
+      ],
+      "embodiment_role": "runtime/device/slot capacity for virtual surfaces and bench adapters"
+    },
+    {
+      "id": "CEO-3",
+      "branch": "ceo-3-widget-crania",
+      "dimensions": [
+        "D2",
+        "D3"
+      ],
+      "embodiment_role": "Naaraw/widget characterization owner; virtual-to-analog intent events"
+    },
+    {
+      "id": "CEO-4",
+      "branch": "ceo-4-games-nemesis",
+      "dimensions": [
+        "D3",
+        "D5",
+        "D7"
+      ],
+      "embodiment_role": "worlds/scaffolding/fabrication-readiness synthesis owner"
+    },
+    {
+      "id": "CEO-5",
+      "branch": "ceo-5-cdn-github",
+      "dimensions": [
+        "D4",
+        "D5",
+        "D6"
+      ],
+      "embodiment_role": "publish/proof distribution for embodiment artifacts and mirrors"
+    }
+  ],
+  "session_reconstruction": {
+    "sources": [
+      "session_audit/gov/TITLE_REGISTER.json",
+      "session_audit/gov/ORG.json",
+      "session_audit/gov/META_DIMENSIONAL_ONTOLOGY.json",
+      "session_audit/gov/BRANCH_LEDGER.jsonl",
+      "session_audit/checklists/ledger.jsonl",
+      "session_audit/customers/customer_ledger.jsonl",
+      "session_audit/cdn/cdn-manifest.json",
+      "session_audit/factory_ledger.jsonl"
+    ],
+    "command": "bin/meta-ontology rebuild --out <snapshot.json>",
+    "delta_rule": "After rebuild, new work must be docked as WOs/tickets and appended as checklist addendums; the nucleus hash changes only from ledger evidence, never from chat memory alone."
+  },
+  "safety": {
+    "human_in_the_loop": true,
+    "no_medical_efficacy_claims": true,
+    "no_autonomous_harmful_actuation": true,
+    "notes": [
+      "Accessibility framing: virtual embodiment supports agency/communication/control interfaces; no cure/restoration claim.",
+      "Physical fabrication/robotics claims require device/print/test evidence and explicit approval.",
+      "No credentials or sensitive local configuration in public artifacts."
+    ]
+  }
+}
