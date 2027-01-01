@@ -1,0 +1,78 @@
+{
+  "schema": "nemesis.gov.ledger_reconcile.v1",
+  "generated_at": "2027-01-01T21:01:18Z",
+  "sources": {
+    "factory_ledger": "session_audit/factory_ledger.jsonl",
+    "tickets": "session_audit/tickets/**/exit.json",
+    "slots": "session_audit/router/slots.json",
+    "cdn_manifest": "session_audit/cdn/cdn-manifest.json",
+    "hexreg": "session_audit/hexreg/REGISTER.json",
+    "hatch": "session_audit/hatch/HATCHES.json"
+  },
+  "public": {
+    "project": "Nemesis/Lillucira",
+    "release": {
+      "repo": "Tarpy666/nemesis-ledger",
+      "tag": "lillucira-nms-v1",
+      "raw_manifest": "https://raw.githubusercontent.com/Tarpy666/nemesis-ledger/master/cdn/cdn-manifest.json",
+      "channel": "stable"
+    },
+    "cdn": {
+      "build_seq": 12,
+      "update_interval_hours": 2,
+      "artifact_count": 10,
+      "apk_status": "optional-legacy-not-required"
+    },
+    "counts": {
+      "hexreg_assets": 1162,
+      "hatches": 36,
+      "crania": 10,
+      "tickets_verified_pass": 661
+    },
+    "wo_states": {
+      "done": 98,
+      "unknown": 1,
+      "retracted": 1,
+      "proposed": 7,
+      "failed": 14,
+      "blocked": 2,
+      "running": 1
+    },
+    "apk_status": "optional-legacy-not-required (device-agnostic PWA/ZIP primary; APK optional legacy, not a blocker)"
+  },
+  "private": {
+    "local_paths": {
+      "hexreg": "session_audit/hexreg/REGISTER.json",
+      "associations": "session_audit/hexreg/ASSOCIATIONS.json",
+      "distribution": "session_audit/hexreg/DISTRIBUTION.json",
+      "hatches": "session_audit/hatch/HATCHES.json",
+      "crew_ledger": "session_audit/hatch/crew_ledger.jsonl",
+      "cdn_manifest": "session_audit/cdn/cdn-manifest.json",
+      "identity_ledger": "session_audit/cdn/identity_ledger.jsonl",
+      "slots": "session_audit/router/slots.json",
+      "factory_ledger": "session_audit/factory_ledger.jsonl",
+      "staged_shell": "session_audit/lillucira/staged/shell-server.mjs"
+    },
+    "ticket_scope": "session_audit/tickets/* (630 verified pass exits; ids retained locally)",
+    "operator_handle": "[REDACTED:operator]",
+    "notes": "Private side retains evidence paths/ids; public side exposes only aggregate counts and release URLs."
+  },
+  "redaction_list": [
+    "operator handles/account identifiers",
+    "session_audit/vault/* secrets/tokens/PAT values",
+    "raw operator message content",
+    "local absolute sensitive paths outside publish scope",
+    "ticket-internal evidence payloads containing secrets (none published)"
+  ],
+  "reconciliation": {
+    "hexreg_assets_match": true,
+    "hatch_count_match": true,
+    "cdn_seq_match": true,
+    "slots_summary": {
+      "available": 0,
+      "broken": 48,
+      "total": 48
+    },
+    "status": "reconciled_from_source_files_at_generation_time"
+  }
+}
