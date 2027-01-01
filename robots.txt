@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://github.com/Tarpy666/nemesis-ledger/raw/master/sitemap.xml
