@@ -1,12 +1,12 @@
 {
   "schema": "nemesis.unimodel.unitary.v1",
-  "generated_at": "2027-01-01T19:12:33Z",
+  "generated_at": "2027-01-01T19:17:20Z",
   "system": "unitary-model-v1",
   "unification": "single AAQ catalog + router/verifier over independently compressed models; no cross-architecture weight averaging claimed",
   "local_model_role": "workbench inputs only (compressed by AAQ); NOT the verifier",
   "verifier_seat8": {
     "provider": "stronger external CLI lane",
-    "dispatch_model_default": "opencode/iceman-free",
+    "dispatch_model_default": "opencode/nemotron-3.5-lightning-free",
     "fallback": "deterministic local verifier (bin/point-scanner statement --seat 8)",
     "local_model_in_verifier_seat": false
   },
