@@ -7,7 +7,7 @@
 - Scope: cdn-update, manifest/raw publish, release artifacts, soak/proof publishing
 - Version channel: cdn (cdn-v*)
 - Cross-synthesis: CEO-1, CEO-3, CEO-4
-- Current bounded allocation (plan): 7 unit credits / 1 swarm(s); bottleneck_count=0
+- Current bounded allocation (corrected plan): 6 unit credits / 1 swarm(s); bottleneck_count=0
 
 ## Rules
 - Bifurcated from `master`; promote only verified work to master.
