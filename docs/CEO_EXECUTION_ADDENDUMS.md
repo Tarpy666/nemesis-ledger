@@ -1,7 +1,7 @@
 # Checklist Ledger Report
 
-Generated: 2027-01-01T09:42:36Z
-Entries: 15
+Generated: 2027-01-01T18:56:41Z
+Entries: 16
 
 ## 1. CEO-1 CORE — Factory conveyor/tickets/receipts execution
 - id: `63c2ac505bc0718d`
@@ -172,3 +172,16 @@ Entries: 15
   - [x] Real CDN republish seq12 :: cdn-update RC=0 GLOBAL_PUSH_SUCCESS; portable zip sha/size match from public download
   - [x] Branch titles/proof published :: master docs + per-branch BRANCH_TITLE.md via contents API
   - [ ] External Gmail/physical delivery proven :: waiver: Gmail relay creds/hardware absent; non-SMTP GitHub/ntfy/dashboard/local mailbox proof active
+
+## 16. MAIN (oligarchy convening) — Oligarchy circuit breaker + point scanner convened
+- id: `f8da225e74d7c35a`
+- ts: 2027-01-01T18:56:40Z interval: 2027-01-01T09:55:00Z..2027-01-01T10:05:00Z
+- WO/ticket/receipt: WO-OLIGARCHY-001 / TKT-027240c7c597beb4 / pending-exit
+- score: **83.33%** (5/6 filled, 1 not filled)
+- markers:
+  - [x] Oligarchy charter 8 active / max 40 :: session_audit/gov/OLIGARCHY.json
+  - [x] Point scanner automatic ticket-bound amendments :: POINTS_LEDGER 1352 events; rerun new_events=0 idempotent
+  - [x] Atomization register (atom/meta/role/call/recall) :: AGENT_ATOMIZATION_REGISTER 56 agents
+  - [x] Oligarchy quorum statements collected :: 6/8 approve_with_waivers (seats1-6); supermajority met
+  - [ ] All 8 member statements collected :: waiver: seats7-8 CLI lanes timed out after reads; recorded in OLIGARCHY_STATEMENTS.json
+  - [x] Circuit breaker active state :: CIRCUIT_BREAKER half_open reasons supermajority_6/8_proceed_cautiously
