@@ -1,0 +1,18 @@
+{
+  "ts": "2027-01-01T09:37:27Z",
+  "steps": {
+    "guard_flag": true,
+    "buttons": [
+      "▲ AR"
+    ],
+    "ar_clicked": true,
+    "body_has_cdp": true,
+    "visible_panel_text": [
+      "document.title: \"Arbitrary Host Page\" | location: \"file:///tmp/hostpage.html\"maddieK-A · opencodemikuK-A · opencodetetoK",
+      "\n      Queue WO\n      Sync\n      DOM Snapshot\n    ",
+      "Queue WO"
+    ],
+    "esc_no_error": true
+  },
+  "ok": true
+}
