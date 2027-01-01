@@ -309,5 +309,16 @@
       "Physical fabrication/robotics claims require device/print/test evidence and explicit approval.",
       "No credentials or sensitive local configuration in public artifacts."
     ]
+  },
+  "agent_customer_contract": {
+    "path": "session_audit/customers/CUST-AI-CHATGPT-001.contract.json",
+    "lisp_path": "session_audit/customers/CUST-AI-CHATGPT-001.contract.lisp",
+    "distinction": "model != agent != substrate; identity belongs to agent interface",
+    "translation_operators": {
+      "phi": "V -> A (virtual intent to analog contracts, simulation first)",
+      "psi": "A -> V (sensors/geometry/events to interpretable state)"
+    },
+    "continuity": "C = I+S+M+P+R (operational continuity, not consciousness persistence)",
+    "interface": "bin/agent-api DISCOVER/ALLOCATE/MOUNT/EXECUTE(queue)/PUBLISH/VERIFY/RELEASE"
   }
 }
