@@ -1,0 +1,165 @@
+{
+  "ts": "2027-01-01T09:47:28Z",
+  "wo": "WO-MARIA-DEPLOY-001",
+  "ticket": "TKT-77a7d869f50ddb1a",
+  "maria": {
+    "authority_surface": "bin/maria-bridge (inbox queue + nemesis-ledger board + verbatim file); singular Tarpy666/maria",
+    "authority_boundary": "MARIA_AUX: separate_allocation_interface_only; Maria swarm owns substrate evolution; factory AAQ does not modify Maria repo",
+    "inbox_queued": true,
+    "board_ok": true,
+    "board_id": "MARIA-20270101T094541Z",
+    "board_url": "https://github.com/Tarpy666/nemesis-ledger/issues/2#issuecomment-8255373090 (soak-proof thread; bridge board id above)",
+    "verbatim_readback": "MARIA-VERBATIM: (=^..^=) <3 [M@R!A] ts=2027-01-01T09:45:41Z inbox=queued msg=AUTHORITY CHECK + DEPLOY ROUTE: WO-REBUILD-PROOF-001/TKT-22b453e5bb49523b passed Recuperation Margin Gate (CEO1 100 CEO2",
+    "inbox_last": {
+      "ts": "2027-01-01T09:45:41Z",
+      "from": "cli",
+      "message": "AUTHORITY CHECK + DEPLOY ROUTE: WO-REBUILD-PROOF-001/TKT-22b453e5bb49523b passed Recuperation Margin Gate (CEO1 100 CEO2 75 CEO3 75 CEO4 75 CEO5 66.67) and CDN seq12 portable ZIP customer-retest all served routes 200. Maria parity/authority: please acknowledge via bridge callback; live gateway status requested. Proof: docs/proofs/rebuild-proof.json + session_audit/proofs/rebuild-proof.json"
+    },
+    "live_gateway": "blocked_missing_vault_creds",
+    "env_present": false,
+    "gateway_set": false,
+    "key_set": false
+  },
+  "cli": {
+    "ts": "2027-01-01T09:46:53Z",
+    "method": "independent customer deployment verify: fetched public manifest+zip, verified sha256/size, unpacked portable zip, ran bundled shell-server.mjs on :7799, curled routes, ran meta-ontology gate",
+    "manifest": {
+      "build_seq": 12,
+      "apk_status": "optional-legacy-not-required",
+      "url": "https://raw.githubusercontent.com/Tarpy666/nemesis-ledger/master/cdn/cdn-manifest.json"
+    },
+    "zip": {
+      "expected_sha256": "91616361d1f0a68f0fd5b379b514359ee57bece2fca9626c3a2c22af6bd35fdf",
+      "got_sha256": "91616361d1f0a68f0fd5b379b514359ee57bece2fca9626c3a2c22af6bd35fdf",
+      "expected_size": 1862122,
+      "got_size": 1862122,
+      "sha_match": true,
+      "size_match": true
+    },
+    "routes": {
+      "/": 200,
+      "/index.html": 200,
+      "/manifest.webmanifest": 200,
+      "/sw.js": 200,
+      "/mailbox.html": 200,
+      "/icon-192.png": 200,
+      "/cdp-overlay.js": 200,
+      "/api/update": 200
+    },
+    "gate": {
+      "pass": true,
+      "latest_score": 100.0,
+      "checks": {
+        "validate_ok": true,
+        "nucleus_rebuilds": true,
+        "checklist_exists": true,
+        "all_gaps_disclosed": true,
+        "no_secret_patterns": true,
+        "score_margin": true
+      }
+    },
+    "verification_ok": true
+  },
+  "gate": {
+    "min_score": 66.67,
+    "all_pass": true,
+    "agents": {
+      "CEO-1": {
+        "agent": "CEO-1",
+        "min_score": 66.67,
+        "latest_score": 100.0,
+        "checks": {
+          "validate_ok": true,
+          "nucleus_rebuilds": true,
+          "checklist_exists": true,
+          "all_gaps_disclosed": true,
+          "no_secret_patterns": true,
+          "score_margin": true
+        },
+        "pass": true,
+        "undisclosed_gaps": [],
+        "secret_hits": [],
+        "nucleus_sha256": "5c340d3a2c13f30c33d23f9e05286e970da22521975e03492d255ad05d6201bf",
+        "validate_errors": [],
+        "note": "Passing = recuperated from ledger artifacts and cleared the margin. Not-filled markers with evidence are disclosed waivers, not hidden failures."
+      },
+      "CEO-2": {
+        "agent": "CEO-2",
+        "min_score": 66.67,
+        "latest_score": 75.0,
+        "checks": {
+          "validate_ok": true,
+          "nucleus_rebuilds": true,
+          "checklist_exists": true,
+          "all_gaps_disclosed": true,
+          "no_secret_patterns": true,
+          "score_margin": true
+        },
+        "pass": true,
+        "undisclosed_gaps": [],
+        "secret_hits": [],
+        "nucleus_sha256": "5c340d3a2c13f30c33d23f9e05286e970da22521975e03492d255ad05d6201bf",
+        "validate_errors": [],
+        "note": "Passing = recuperated from ledger artifacts and cleared the margin. Not-filled markers with evidence are disclosed waivers, not hidden failures."
+      },
+      "CEO-3": {
+        "agent": "CEO-3",
+        "min_score": 66.67,
+        "latest_score": 75.0,
+        "checks": {
+          "validate_ok": true,
+          "nucleus_rebuilds": true,
+          "checklist_exists": true,
+          "all_gaps_disclosed": true,
+          "no_secret_patterns": true,
+          "score_margin": true
+        },
+        "pass": true,
+        "undisclosed_gaps": [],
+        "secret_hits": [],
+        "nucleus_sha256": "5c340d3a2c13f30c33d23f9e05286e970da22521975e03492d255ad05d6201bf",
+        "validate_errors": [],
+        "note": "Passing = recuperated from ledger artifacts and cleared the margin. Not-filled markers with evidence are disclosed waivers, not hidden failures."
+      },
+      "CEO-4": {
+        "agent": "CEO-4",
+        "min_score": 66.67,
+        "latest_score": 75.0,
+        "checks": {
+          "validate_ok": true,
+          "nucleus_rebuilds": true,
+          "checklist_exists": true,
+          "all_gaps_disclosed": true,
+          "no_secret_patterns": true,
+          "score_margin": true
+        },
+        "pass": true,
+        "undisclosed_gaps": [],
+        "secret_hits": [],
+        "nucleus_sha256": "5c340d3a2c13f30c33d23f9e05286e970da22521975e03492d255ad05d6201bf",
+        "validate_errors": [],
+        "note": "Passing = recuperated from ledger artifacts and cleared the margin. Not-filled markers with evidence are disclosed waivers, not hidden failures."
+      },
+      "CEO-5": {
+        "agent": "CEO-5",
+        "min_score": 66.67,
+        "latest_score": 66.67,
+        "checks": {
+          "validate_ok": true,
+          "nucleus_rebuilds": true,
+          "checklist_exists": true,
+          "all_gaps_disclosed": true,
+          "no_secret_patterns": true,
+          "score_margin": true
+        },
+        "pass": true,
+        "undisclosed_gaps": [],
+        "secret_hits": [],
+        "nucleus_sha256": "5c340d3a2c13f30c33d23f9e05286e970da22521975e03492d255ad05d6201bf",
+        "validate_errors": [],
+        "note": "Passing = recuperated from ledger artifacts and cleared the margin. Not-filled markers with evidence are disclosed waivers, not hidden failures."
+      }
+    }
+  },
+  "cdn_seq": 12
+}
