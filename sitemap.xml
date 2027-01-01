@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://github.com/Tarpy666/nemesis-ledger</loc></url>
+  <url><loc>https://github.com/Tarpy666/nemesis-ledger/releases/tag/lillucira-nms-v1</loc></url>
+  <url><loc>https://github.com/Tarpy666/nemesis-ledger/releases/download/lillucira-nms-v1/lillucira-portable.zip</loc></url>
+  <url><loc>https://raw.githubusercontent.com/Tarpy666/nemesis-ledger/master/cdn/cdn-manifest.json</loc></url>
+  <url><loc>https://raw.githubusercontent.com/Tarpy666/nemesis-ledger/master/docs/customers/CUST-AI-CHATGPT-001.contract.json</loc></url>
+  <url><loc>https://raw.githubusercontent.com/Tarpy666/nemesis-ledger/master/docs/governance/CIRCUIT_BREAKER.json</loc></url>
+</urlset>
