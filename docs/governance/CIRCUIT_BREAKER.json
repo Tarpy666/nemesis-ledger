@@ -1,0 +1,43 @@
+{
+  "schema": "nemesis.gov.circuit_breaker.v1",
+  "ts": "2027-01-01T18:56:51Z",
+  "state": "half_open",
+  "reasons": [
+    "supermajority_6/8_proceed_cautiously_stale_load_bad_latest=17"
+  ],
+  "metrics": {
+    "pass_rate_last100": 0.89,
+    "exits_considered": 100,
+    "bad_latest": 17,
+    "bad_latest_ids_sample": [
+      "S7-NMS-INFRA-001",
+      "S11-CLEANUP-001",
+      "S12-UPGRADES-001",
+      "HYD-CONVEYOR-002",
+      "S4-SHELL-HARDEN-002",
+      "HYD-CONVEYOR-003",
+      "S4-SHELL-HARDEN-003",
+      "S12-UPGRADES-002",
+      "S11-CLEANUP-002",
+      "COMPRESS-PCODE-001",
+      "COMPRESS-PCODE-002",
+      "S12-UPGRADES-003",
+      "S12-UPGRADES-004",
+      "S6-AR-VR-002",
+      "S12-UPGRADES-005",
+      "COMPRESS-PCODE-003",
+      "WO-AQ-004"
+    ],
+    "disk_gb_free": 4.387,
+    "maria_gateway_ok": true,
+    "ceo1_gate_ok": true,
+    "oligarchy_approvals": 6
+  },
+  "chain": [
+    "worker_agent",
+    "ceo_portfolio",
+    "oligarchy_8",
+    "main_ceo_control_aperture",
+    "operator"
+  ]
+}
