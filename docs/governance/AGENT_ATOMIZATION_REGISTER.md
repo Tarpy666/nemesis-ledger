@@ -1,7 +1,7 @@
 # Agent Atomization Register
 
-Generated: 2027-01-01T18:56:51Z | Circuit: **half_open**
-Agents: 57 | New point events this scan: 1
+Generated: 2027-01-01T19:10:54Z | Circuit: **half_open**
+Agents: 57 | New point events this scan: 0
 
 | Recall | Call tag | Agent | Atom | Points | Tickets (P/F/B) | Latest checklist | Role |
 |---:|---|---|---:|---:|---|---:|---|
@@ -31,7 +31,7 @@ Agents: 57 | New point events this scan: 1
 | 24 | `@IDEAC-8F0C` | IDEAC | `8f0cf20c7707` | 10 | 1/0/0 | None | worker_cli |
 | 25 | `@KILO-CLI-5909` | KILO-CLI | `59094eb9d2ed` | 10 | 1/0/0 | None | worker_cli |
 | 26 | `@KILO-TANDEM-FEEF` | KILO-TANDEM | `feef13c1a1e8` | 40 | 4/0/0 | None | worker_cli |
-| 27 | `@MAIN-9583` | MAIN | `95832d038fbf` | 200 | 20/0/0 | None | main CEO control aperture / orchestrator |
+| 27 | `@MAIN-9583` | MAIN | `95832d038fbf` | 360 | 36/0/0 | None | main CEO control aperture / orchestrator |
 | 28 | `@NEMOTRON-BUILDER-4BB0` | NEMOTRON-BUILDER | `4bb09c794efa` | 10 | 1/0/0 | None | worker_cli |
 | 29 | `@NEMOTRON-CLI-745A` | NEMOTRON-CLI | `745a998bbf4f` | 80 | 8/0/0 | None | worker_cli |
 | 30 | `@OPENCODE-128C` | OPENCODE | `128c2820eff6` | 408 | 41/0/1 | None | worker_cli |
