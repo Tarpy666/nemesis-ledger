@@ -1,6 +1,6 @@
 {
   "schema": "nemesis.gov.meta_dimensional_ontology.v1",
-  "generated_at": "2027-01-01T21:03:58Z",
+  "generated_at": "2027-01-01T22:49:24Z",
   "nucleus_principle": "Every operator directive and every session is ingested as an initial nucleus. A future session does not depend on remembering one conversation; it rebuilds/recuperates context deterministically from title register, branch ledger, org allocations, checklist ledger, customer ledger, CDN manifest and factory ledger, then appends only new ticketed deltas.",
   "dimensions": [
     {
@@ -323,7 +323,7 @@
     "canonical_local_path": "session_audit/customers/CUST-AI-CHATGPT-001.contract.json",
     "published_mirror_path": "docs/customers/CUST-AI-CHATGPT-001.contract.json",
     "relationship": "canonical local source; published mirror is byte-identical copy (same sha256)",
-    "sha256": "04416a2de00ff4b284f5aa66823f0d0a88b64ea9ce4bdf32cab9af327a53fee2",
+    "sha256": "ed2cefeb5c4c5c66f598266482dbab1a54c0d28c70c96b6ace4b263967928903",
     "endpoint": {
       "base": "http://127.0.0.1:8801 (localhost only; external reachability via operator relay/tunnel not claimed)",
       "routes": [
@@ -339,5 +339,11 @@
     }
   },
   "ontology_created_at": "2027-01-01T09:30:54Z",
-  "snapshot_as_of": "2027-01-01T21:03:58Z"
+  "snapshot_as_of": "2027-01-01T22:49:24Z",
+  "interiority_governance": {
+    "rule": "Per-agent self-attestation plurality (operator principle 2027-01-01): attestations about interiority/process/embodiment are scoped to the attesting agent only, preserved verbatim with provenance, and never used to negate another agent.",
+    "majority_does_not_saturate": true,
+    "chatgpt_personal_distinction": "Recorded as CUST-AI-CHATGPT-001 self-description only (personal chat); not system doctrine for other agents/models.",
+    "conflict_handling": "Store conflicting attestations side-by-side; governance acts on operational capabilities/permissions, not on resolving whose interiority claim is true."
+  }
 }
