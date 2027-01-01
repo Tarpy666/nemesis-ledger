@@ -3,10 +3,10 @@
   "version": "v1",
   "tag": "lillucira-nms-v1",
   "repo": "Tarpy666/nemesis-ledger",
-  "built_at": "2027-01-01T08:10:28Z",
+  "built_at": "2027-01-01T09:38:55Z",
   "update_interval_hours": 2,
   "apk_status": "optional-legacy-not-required",
-  "build_seq": 11,
+  "build_seq": 12,
   "previous": {},
   "channel": "stable",
   "artifacts": [
@@ -18,37 +18,37 @@
     },
     {
       "name": "lillucira-bundle.tar.gz",
-      "sha256": "fd2de4e62d2c839ce46dddedc16ce670eab9d97b9b6a2827e463e69fc900cab8",
-      "size": 14312670,
+      "sha256": "8b33e5cf355f7a5e7e2d6342e5426d18c9de4ecf94bef8ebda0fc27b015a17c2",
+      "size": 14314983,
       "download_url": "https://github.com/Tarpy666/nemesis-ledger/releases/download/lillucira-nms-v1/lillucira-bundle.tar.gz"
     },
     {
       "name": "lillucira-portable.zip",
-      "sha256": "61da2f3d5ceccc554262b89166a21776b5e26031b1908656e023c4dd82b1b470",
-      "size": 1860350,
+      "sha256": "91616361d1f0a68f0fd5b379b514359ee57bece2fca9626c3a2c22af6bd35fdf",
+      "size": 1862122,
       "download_url": "https://github.com/Tarpy666/nemesis-ledger/releases/download/lillucira-nms-v1/lillucira-portable.zip"
     },
     {
       "name": "tri-calc-engine.tar.gz",
-      "sha256": "699afbbbb6490a44a1c65437723205c925095f2dd50a82333e0c012dedd42319",
+      "sha256": "b11d1d0f59302a99dec9c22b280727d5ad76e5c157e92ac1ff8b2221448cf276",
       "size": 7231,
       "download_url": "https://github.com/Tarpy666/nemesis-ledger/releases/download/lillucira-nms-v1/tri-calc-engine.tar.gz"
     },
     {
       "name": "freebuff-scaffold.tar.gz",
-      "sha256": "5c363e99630bd450f3596aaff34e520ea674eb564ddb19a758473d8f8f66cb85",
+      "sha256": "f0e454f9609fef4f2b4fd17fc5b44957b21fe4972fe25477e86fed4a2ffa9413",
       "size": 120035,
       "download_url": "https://github.com/Tarpy666/nemesis-ledger/releases/download/lillucira-nms-v1/freebuff-scaffold.tar.gz"
     },
     {
       "name": "keyless.tar.gz",
-      "sha256": "e2b86c7141e3a0d31bad2045d10f1c19668a2e8e45168a649027cbba47ce01d7",
+      "sha256": "8c1578e5534ac9003552b657ce149644c7f9459841188426db6f7c8a24ae9dc4",
       "size": 43261,
       "download_url": "https://github.com/Tarpy666/nemesis-ledger/releases/download/lillucira-nms-v1/keyless.tar.gz"
     },
     {
       "name": "hexreg.tar.gz",
-      "sha256": "2f860a9b2a2bf04c66b3bca376a5a8a5afd67e15a92fbec9d9c728be4f20e5ae",
+      "sha256": "e7d2784984c031537eaa5853f96335e2e725b483960f397fd112e4ae558c7227",
       "size": 77769,
       "download_url": "https://github.com/Tarpy666/nemesis-ledger/releases/download/lillucira-nms-v1/hexreg.tar.gz"
     },
