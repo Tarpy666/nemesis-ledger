@@ -7,7 +7,7 @@
 - Scope: cli matrix, slots/circuit-breaker, keyless shims, runtimes
 - Version channel: cli-fleet (fleet-v*)
 - Cross-synthesis: CEO-1, CEO-3
-- Current bounded allocation (plan): 7 unit credits / 1 swarm(s); bottleneck_count=0
+- Current bounded allocation (corrected plan): 7 unit credits / 1 swarm(s); bottleneck_count=0
 
 ## Rules
 - Bifurcated from `master`; promote only verified work to master.
