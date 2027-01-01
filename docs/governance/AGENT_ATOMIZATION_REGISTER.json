@@ -1,0 +1,2104 @@
+{
+  "schema": "nemesis.gov.agent_atomization_register.v1",
+  "ts": "2027-01-01T18:56:51Z",
+  "agents": [
+    {
+      "agent_id": "CEO-1",
+      "atom_hex_id": "67adbbe62c45",
+      "call_tag": "@OLY1-CORE",
+      "role": "CEO-1 CORE / Conveyor & Receipts",
+      "recall_number": 1,
+      "points": 28,
+      "tickets": {
+        "total": 0,
+        "pass": 0,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 0
+      },
+      "checklist": {
+        "entries": 3,
+        "latest_score": 100.0,
+        "filled_markers": 13,
+        "not_filled_markers": 1
+      },
+      "meta_tags": {
+        "ticket_outcomes": {},
+        "wo_prefixes": {},
+        "checklist_marker_status": {
+          "filled": 13,
+          "not_filled": 1
+        }
+      },
+      "last_ticket": null,
+      "last_ts": "2027-01-01T09:42:34Z",
+      "oligarchy_seat": 1
+    },
+    {
+      "agent_id": "CEO-2",
+      "atom_hex_id": "3af9f5d32325",
+      "call_tag": "@OLY2-FLEET",
+      "role": "CEO-2 CLI FLEET / Slots & Keyless Runtimes",
+      "recall_number": 2,
+      "points": 8,
+      "tickets": {
+        "total": 0,
+        "pass": 0,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 0
+      },
+      "checklist": {
+        "entries": 3,
+        "latest_score": 75.0,
+        "filled_markers": 9,
+        "not_filled_markers": 4
+      },
+      "meta_tags": {
+        "ticket_outcomes": {},
+        "wo_prefixes": {},
+        "checklist_marker_status": {
+          "filled": 9,
+          "not_filled": 4
+        }
+      },
+      "last_ticket": null,
+      "last_ts": "2027-01-01T09:42:35Z",
+      "oligarchy_seat": 2
+    },
+    {
+      "agent_id": "CEO-3",
+      "atom_hex_id": "c882053cff70",
+      "call_tag": "@OLY3-EMBODY",
+      "role": "CEO-3 WIDGET/CRANIA / Interface & CDP",
+      "recall_number": 3,
+      "points": 18,
+      "tickets": {
+        "total": 0,
+        "pass": 0,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 0
+      },
+      "checklist": {
+        "entries": 3,
+        "latest_score": 75.0,
+        "filled_markers": 10,
+        "not_filled_markers": 3
+      },
+      "meta_tags": {
+        "ticket_outcomes": {},
+        "wo_prefixes": {},
+        "checklist_marker_status": {
+          "filled": 10,
+          "not_filled": 3
+        }
+      },
+      "last_ticket": null,
+      "last_ts": "2027-01-01T09:42:35Z",
+      "oligarchy_seat": 3
+    },
+    {
+      "agent_id": "CEO-4",
+      "atom_hex_id": "8750b53b8fc6",
+      "call_tag": "@OLY4-WORLDS",
+      "role": "CEO-4 GAMES/NEMESIS / Worlds & Distribution",
+      "recall_number": 4,
+      "points": 18,
+      "tickets": {
+        "total": 0,
+        "pass": 0,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 0
+      },
+      "checklist": {
+        "entries": 3,
+        "latest_score": 75.0,
+        "filled_markers": 10,
+        "not_filled_markers": 3
+      },
+      "meta_tags": {
+        "ticket_outcomes": {},
+        "wo_prefixes": {},
+        "checklist_marker_status": {
+          "filled": 10,
+          "not_filled": 3
+        }
+      },
+      "last_ticket": null,
+      "last_ts": "2027-01-01T09:42:36Z",
+      "oligarchy_seat": 4
+    },
+    {
+      "agent_id": "CEO-5",
+      "atom_hex_id": "ba6b6d2d21b0",
+      "call_tag": "@OLY5-PUBLISH",
+      "role": "CEO-5 CDN/GITHUB / Publish & Global Update",
+      "recall_number": 5,
+      "points": 10,
+      "tickets": {
+        "total": 0,
+        "pass": 0,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 0
+      },
+      "checklist": {
+        "entries": 3,
+        "latest_score": 66.67,
+        "filled_markers": 9,
+        "not_filled_markers": 3
+      },
+      "meta_tags": {
+        "ticket_outcomes": {},
+        "wo_prefixes": {},
+        "checklist_marker_status": {
+          "filled": 9,
+          "not_filled": 3
+        }
+      },
+      "last_ticket": null,
+      "last_ts": "2027-01-01T09:42:36Z",
+      "oligarchy_seat": 5
+    },
+    {
+      "agent_id": "MARIA",
+      "atom_hex_id": "2cf4dfd593ef",
+      "call_tag": "@OLY6-MARIA",
+      "role": "MARIA / Singular Geometric Authority (Tarpy666/maria)",
+      "recall_number": 6,
+      "points": 0,
+      "tickets": {
+        "total": 0,
+        "pass": 0,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 0
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {},
+        "wo_prefixes": {},
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": null,
+      "last_ts": null,
+      "oligarchy_seat": 6
+    },
+    {
+      "agent_id": "CUSTOMER",
+      "atom_hex_id": "8df6bc3f93a2",
+      "call_tag": "@OLY7-CUSTOMER",
+      "role": "AI CUSTOMER / CUST-AI-CHATGPT-001",
+      "recall_number": 7,
+      "points": 0,
+      "tickets": {
+        "total": 0,
+        "pass": 0,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 0
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {},
+        "wo_prefixes": {},
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": null,
+      "last_ts": null,
+      "oligarchy_seat": 7
+    },
+    {
+      "agent_id": "VERIFIER",
+      "atom_hex_id": "6b563e67bb07",
+      "call_tag": "@OLY8-VERIFY",
+      "role": "INDEPENDENT VERIFIER / CLI Auditor",
+      "recall_number": 8,
+      "points": 0,
+      "tickets": {
+        "total": 0,
+        "pass": 0,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 0
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {},
+        "wo_prefixes": {},
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": null,
+      "last_ts": null,
+      "oligarchy_seat": 8
+    },
+    {
+      "agent_id": "BIG-PICKLE",
+      "atom_hex_id": "cc175cd4b00d",
+      "call_tag": "@BIG-PICKLE-CC17",
+      "role": "worker_cli",
+      "recall_number": 9,
+      "points": 10,
+      "tickets": {
+        "total": 1,
+        "pass": 1,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 1
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 1
+        },
+        "wo_prefixes": {
+          "opencode_nemotron_3_5_lightning_free_03": 1
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-98acd39ff56b240c",
+      "last_ts": "2026-12-12T05:41:42Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "BIGPICKLE-CLI",
+      "atom_hex_id": "e945f2761d07",
+      "call_tag": "@BIGPICKLE-CLI-E945",
+      "role": "worker_cli",
+      "recall_number": 10,
+      "points": 40,
+      "tickets": {
+        "total": 4,
+        "pass": 4,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 4
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 4
+        },
+        "wo_prefixes": {
+          "WO": 4
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-7c5381d6173e85c7",
+      "last_ts": "2026-12-31T09:37:18Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "BUILDER",
+      "atom_hex_id": "6c3beaa7177c",
+      "call_tag": "@BUILDER-6C3B",
+      "role": "worker_cli",
+      "recall_number": 11,
+      "points": 320,
+      "tickets": {
+        "total": 32,
+        "pass": 32,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 32
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 32
+        },
+        "wo_prefixes": {
+          "WO": 18,
+          "RACE:B": 1,
+          "RACE:A": 1,
+          "IDEA_COMPILER::deploy::iter2b_v4_v2::verify": 1,
+          "LOCAL": 1,
+          "P0": 1,
+          "SEED:ses_d8f87aee8ffeSUMWZn0FJeDfRN:snapshot": 1,
+          "HYDRA": 1,
+          "REACTIVATE": 1,
+          "BUILD": 1
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-91ec24a88dc5036d",
+      "last_ts": "2026-12-29T06:52:44Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "BUILDER-BIG-PICKLE",
+      "atom_hex_id": "645a7213ec04",
+      "call_tag": "@BUILDER-BIG-PICK-645A",
+      "role": "worker_cli",
+      "recall_number": 12,
+      "points": 208,
+      "tickets": {
+        "total": 22,
+        "pass": 21,
+        "fail": 0,
+        "blocked": 1,
+        "verified": 21
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 21,
+          "blocked": 1
+        },
+        "wo_prefixes": {
+          "WO": 22
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-71cf998e899ee0e8",
+      "last_ts": "2026-12-13T21:46:38Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "BUILDER-ICEMAN-FREE",
+      "atom_hex_id": "1c04776923a9",
+      "call_tag": "@BUILDER-ICEMAN-F-1C04",
+      "role": "worker_cli",
+      "recall_number": 13,
+      "points": 10,
+      "tickets": {
+        "total": 1,
+        "pass": 1,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 1
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 1
+        },
+        "wo_prefixes": {
+          "WO": 1
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-8a459719549d4328",
+      "last_ts": "2026-12-15T00:20:12Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "CLOCKTICK",
+      "atom_hex_id": "a0c7c9fc8f6b",
+      "call_tag": "@CLOCKTICK-A0C7",
+      "role": "worker_cli",
+      "recall_number": 14,
+      "points": 58,
+      "tickets": {
+        "total": 7,
+        "pass": 6,
+        "fail": 0,
+        "blocked": 1,
+        "verified": 6
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 6,
+          "blocked": 1
+        },
+        "wo_prefixes": {
+          "CLOCK:opencode/muse": 7
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-fd63737a73c82c40",
+      "last_ts": "2026-12-13T17:34:09Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "COORDINATOR",
+      "atom_hex_id": "02907fc2c47f",
+      "call_tag": "@COORDINATOR-0290",
+      "role": "worker_cli",
+      "recall_number": 15,
+      "points": 10,
+      "tickets": {
+        "total": 1,
+        "pass": 1,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 1
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 1
+        },
+        "wo_prefixes": {
+          "S1": 1
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-4cd721963b97fdad",
+      "last_ts": "2026-12-19T04:37:28Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "CYCLE24",
+      "atom_hex_id": "f5cb7dda769f",
+      "call_tag": "@CYCLE24-F5CB",
+      "role": "worker_cli",
+      "recall_number": 16,
+      "points": -960,
+      "tickets": {
+        "total": 531,
+        "pass": 112,
+        "fail": 414,
+        "blocked": 5,
+        "verified": 112
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "fail": 414,
+          "pass": 112,
+          "blocked": 5
+        },
+        "wo_prefixes": {
+          "CYCLE24:directive:restore": 24,
+          "CYCLE24:directive:add": 10,
+          "CYCLE24:build": 9,
+          "CYCLE24:drift": 5,
+          "CYCLE24:WO": 3,
+          "CYCLE24:wp:prompt": 3,
+          "CYCLE24:upg:failure": 3,
+          "CYCLE24:upg:episodic": 3,
+          "CYCLE24:upg:test": 3,
+          "CYCLE24:idea:port": 3
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-185458555c48e958",
+      "last_ts": "2026-12-27T02:13:02Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "CYCLEPROOF",
+      "atom_hex_id": "2827243f95cc",
+      "call_tag": "@CYCLEPROOF-2827",
+      "role": "worker_cli",
+      "recall_number": 17,
+      "points": -2,
+      "tickets": {
+        "total": 4,
+        "pass": 1,
+        "fail": 2,
+        "blocked": 1,
+        "verified": 1
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "fail": 2,
+          "blocked": 1,
+          "pass": 1
+        },
+        "wo_prefixes": {
+          "CYCLE:CYCLE": 4
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-529ce10b4e8d0b49",
+      "last_ts": "2026-12-13T17:34:23Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "DIRECTIVE-EXECUTOR",
+      "atom_hex_id": "40293521abef",
+      "call_tag": "@DIRECTIVE-EXECUT-4029",
+      "role": "worker_cli",
+      "recall_number": 18,
+      "points": 80,
+      "tickets": {
+        "total": 8,
+        "pass": 8,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 8
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 8
+        },
+        "wo_prefixes": {
+          "DIRECTIVE:standard": 8
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-4509450d40d16851",
+      "last_ts": "2026-12-13T17:33:55Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "HYDRA-THING1",
+      "atom_hex_id": "8c2ae838c096",
+      "call_tag": "@HYDRA-THING1-8C2A",
+      "role": "worker_cli",
+      "recall_number": 19,
+      "points": 10,
+      "tickets": {
+        "total": 1,
+        "pass": 1,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 1
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 1
+        },
+        "wo_prefixes": {
+          "idea:397dd46a6630:thing1": 1
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-efd7b2a073e77024",
+      "last_ts": "2026-12-22T22:53:44Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "HYDRA-THING2",
+      "atom_hex_id": "8549dffd4114",
+      "call_tag": "@HYDRA-THING2-8549",
+      "role": "worker_cli",
+      "recall_number": 20,
+      "points": 30,
+      "tickets": {
+        "total": 3,
+        "pass": 3,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 3
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 3
+        },
+        "wo_prefixes": {
+          "VERIFY:idea:fc6100b3c0f9": 1,
+          "VERIFY:ui": 1,
+          "idea:397dd46a6630:thing2": 1
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-829b447094037a1b",
+      "last_ts": "2026-12-22T22:58:41Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "ICEMAN",
+      "atom_hex_id": "e4c09f7b509a",
+      "call_tag": "@ICEMAN-E4C0",
+      "role": "worker_cli",
+      "recall_number": 21,
+      "points": 10,
+      "tickets": {
+        "total": 1,
+        "pass": 1,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 1
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 1
+        },
+        "wo_prefixes": {
+          "glyph": 1
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-28136a469748a2fa",
+      "last_ts": "2026-12-13T18:14:10Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "ICEMAN-CLI",
+      "atom_hex_id": "3b45eec897ea",
+      "call_tag": "@ICEMAN-CLI-3B45",
+      "role": "worker_cli",
+      "recall_number": 22,
+      "points": 70,
+      "tickets": {
+        "total": 7,
+        "pass": 7,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 7
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 7
+        },
+        "wo_prefixes": {
+          "WO": 7
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-55533c33108e9a59",
+      "last_ts": "2026-12-31T09:29:30Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "ICEMAN-FREE",
+      "atom_hex_id": "20e7d49f86d5",
+      "call_tag": "@ICEMAN-FREE-20E7",
+      "role": "worker_cli",
+      "recall_number": 23,
+      "points": 10,
+      "tickets": {
+        "total": 1,
+        "pass": 1,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 1
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 1
+        },
+        "wo_prefixes": {
+          "WO": 1
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-43683e7878186e2f",
+      "last_ts": "2026-12-31T09:55:34Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "IDEAC",
+      "atom_hex_id": "8f0cf20c7707",
+      "call_tag": "@IDEAC-8F0C",
+      "role": "worker_cli",
+      "recall_number": 24,
+      "points": 10,
+      "tickets": {
+        "total": 1,
+        "pass": 1,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 1
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 1
+        },
+        "wo_prefixes": {
+          "DEPLOY:iter2b_v4_v4": 1
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-ea331e8c5b20a43a",
+      "last_ts": "2026-12-11T07:48:26Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "KILO-CLI",
+      "atom_hex_id": "59094eb9d2ed",
+      "call_tag": "@KILO-CLI-5909",
+      "role": "worker_cli",
+      "recall_number": 25,
+      "points": 10,
+      "tickets": {
+        "total": 1,
+        "pass": 1,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 1
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 1
+        },
+        "wo_prefixes": {
+          "WO": 1
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-7acf0166bb7c7e73",
+      "last_ts": "2026-12-29T23:37:06Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "KILO-TANDEM",
+      "atom_hex_id": "feef13c1a1e8",
+      "call_tag": "@KILO-TANDEM-FEEF",
+      "role": "worker_cli",
+      "recall_number": 26,
+      "points": 40,
+      "tickets": {
+        "total": 4,
+        "pass": 4,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 4
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 4
+        },
+        "wo_prefixes": {
+          "KILO": 4
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-f3857bd7e4dffec1",
+      "last_ts": "2026-12-26T05:01:32Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "MAIN",
+      "atom_hex_id": "95832d038fbf",
+      "call_tag": "@MAIN-9583",
+      "role": "main CEO control aperture / orchestrator",
+      "recall_number": 27,
+      "points": 200,
+      "tickets": {
+        "total": 20,
+        "pass": 20,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 20
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 20
+        },
+        "wo_prefixes": {
+          "WO": 17,
+          "RACEAPI:VERDICT": 2,
+          "RACE:VERDICT": 1
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-0164b1073fcebd59",
+      "last_ts": "2027-01-01T09:52:26Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "NEMOTRON-BUILDER",
+      "atom_hex_id": "4bb09c794efa",
+      "call_tag": "@NEMOTRON-BUILDER-4BB0",
+      "role": "worker_cli",
+      "recall_number": 28,
+      "points": 10,
+      "tickets": {
+        "total": 1,
+        "pass": 1,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 1
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 1
+        },
+        "wo_prefixes": {
+          "wo": 1
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-4cec9ebeb5ea7785",
+      "last_ts": "2026-12-14T18:45:37Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "NEMOTRON-CLI",
+      "atom_hex_id": "745a998bbf4f",
+      "call_tag": "@NEMOTRON-CLI-745A",
+      "role": "worker_cli",
+      "recall_number": 29,
+      "points": 80,
+      "tickets": {
+        "total": 8,
+        "pass": 8,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 8
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 8
+        },
+        "wo_prefixes": {
+          "WO": 8
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-1f6feef60c4f6dae",
+      "last_ts": "2026-12-31T09:43:53Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "OPENCODE",
+      "atom_hex_id": "128c2820eff6",
+      "call_tag": "@OPENCODE-128C",
+      "role": "worker_cli",
+      "recall_number": 30,
+      "points": 408,
+      "tickets": {
+        "total": 42,
+        "pass": 41,
+        "fail": 0,
+        "blocked": 1,
+        "verified": 41
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 41,
+          "blocked": 1
+        },
+        "wo_prefixes": {
+          "WO": 29,
+          "create": 1,
+          "SWARM": 1,
+          "AUTODELIVER": 1,
+          "ideas": 1,
+          "build": 1,
+          "ORCH:doc": 1,
+          "ORCH:autopilot": 1,
+          "ORCH:full": 1,
+          "HARDENING": 1
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-9ab6b8ea10ccbb8c",
+      "last_ts": "2026-12-27T02:09:10Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "OPENCODE-AUTOWORKER",
+      "atom_hex_id": "8c243700482b",
+      "call_tag": "@OPENCODE-AUTOWOR-8C24",
+      "role": "worker_cli",
+      "recall_number": 31,
+      "points": 10,
+      "tickets": {
+        "total": 1,
+        "pass": 1,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 1
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 1
+        },
+        "wo_prefixes": {
+          "SLOT": 1
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-fddf0c582d415bb0",
+      "last_ts": "2026-12-15T23:52:17Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "OPENCODE-BIG-PICKLE",
+      "atom_hex_id": "6e6a1dba995c",
+      "call_tag": "@OPENCODE-BIG-PIC-6E6A",
+      "role": "worker_cli",
+      "recall_number": 32,
+      "points": 790,
+      "tickets": {
+        "total": 79,
+        "pass": 79,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 79
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 79
+        },
+        "wo_prefixes": {
+          "WO": 76,
+          "DEMO:session": 1,
+          "NEMESIS": 1,
+          "VERIFY:idea:950be821477b:critique": 1
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-d2143fa5fccac4f9",
+      "last_ts": "2026-12-27T02:12:49Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "OPENCODE-ICEMAN-FREE",
+      "atom_hex_id": "194510f6c745",
+      "call_tag": "@OPENCODE-ICEMAN--1945",
+      "role": "worker_cli",
+      "recall_number": 33,
+      "points": 110,
+      "tickets": {
+        "total": 11,
+        "pass": 11,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 11
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 11
+        },
+        "wo_prefixes": {
+          "WO": 10,
+          "DEMO:flag": 1
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-07d03de305c9eb38",
+      "last_ts": "2026-12-15T06:40:07Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "OPENCODE-MAIN",
+      "atom_hex_id": "25ddfbd4d55b",
+      "call_tag": "@OPENCODE-MAIN-25DD",
+      "role": "worker_cli",
+      "recall_number": 34,
+      "points": 1282,
+      "tickets": {
+        "total": 139,
+        "pass": 130,
+        "fail": 0,
+        "blocked": 9,
+        "verified": 130
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 130,
+          "blocked": 9
+        },
+        "wo_prefixes": {
+          "kin": 11,
+          "MARIA": 7,
+          "kilo": 4,
+          "FIX": 4,
+          "ui": 3,
+          "draco": 3,
+          "glb": 3,
+          "embodiment": 3,
+          "mech": 3,
+          "S4": 3
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-8bf66ce61b353a30",
+      "last_ts": "2026-12-28T02:30:20Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "OPENCODE-MAIN-COORDINATOR",
+      "atom_hex_id": "7cdc4cc57d88",
+      "call_tag": "@OPENCODE-MAIN-CO-7CDC",
+      "role": "worker_cli",
+      "recall_number": 35,
+      "points": 10,
+      "tickets": {
+        "total": 1,
+        "pass": 1,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 1
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 1
+        },
+        "wo_prefixes": {
+          "RACE": 1
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-ce34632d42d1460e",
+      "last_ts": "2026-12-21T17:22:30Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "OPENCODE-MAIN-MUSE-EMBER",
+      "atom_hex_id": "ab562c6892b2",
+      "call_tag": "@OPENCODE-MAIN-MU-AB56",
+      "role": "worker_cli",
+      "recall_number": 36,
+      "points": 20,
+      "tickets": {
+        "total": 2,
+        "pass": 2,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 2
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 2
+        },
+        "wo_prefixes": {
+          "ghostline": 1,
+          "expert": 1
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-4441e4068ff72b76",
+      "last_ts": "2026-12-16T21:25:53Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "OPENCODE-MUSE-EMBER",
+      "atom_hex_id": "750fe213f595",
+      "call_tag": "@OPENCODE-MUSE-EM-750F",
+      "role": "worker_cli",
+      "recall_number": 37,
+      "points": 10,
+      "tickets": {
+        "total": 1,
+        "pass": 1,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 1
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 1
+        },
+        "wo_prefixes": {
+          "CERBERUS": 1
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-e7a98e95d7acedc5",
+      "last_ts": "2026-12-15T18:24:11Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "OPENCODE-NEMOTRON-3-5-LIGHTNING-FREE",
+      "atom_hex_id": "bf4e8e638e5f",
+      "call_tag": "@OPENCODE-NEMOTRO-BF4E",
+      "role": "worker_cli",
+      "recall_number": 38,
+      "points": 10,
+      "tickets": {
+        "total": 1,
+        "pass": 1,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 1
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 1
+        },
+        "wo_prefixes": {
+          "wo_nemotron_lightning_03": 1
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-98259fa0ed5479f2",
+      "last_ts": "2026-12-12T05:43:58Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "OPENCODE-SINGLE-ROOT",
+      "atom_hex_id": "d53182f77186",
+      "call_tag": "@OPENCODE-SINGLE--D531",
+      "role": "worker_cli",
+      "recall_number": 39,
+      "points": 10,
+      "tickets": {
+        "total": 1,
+        "pass": 1,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 1
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 1
+        },
+        "wo_prefixes": {
+          "MASTER": 1
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-5877287bbe48ecdb",
+      "last_ts": "2026-12-15T06:10:06Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "OPENCODE-THING1",
+      "atom_hex_id": "60ea43e3952b",
+      "call_tag": "@OPENCODE-THING1-60EA",
+      "role": "worker_cli",
+      "recall_number": 40,
+      "points": 10,
+      "tickets": {
+        "total": 1,
+        "pass": 1,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 1
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 1
+        },
+        "wo_prefixes": {
+          "CYCLE24:idea:378f0138128e:84e501": 1
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-1d19ba4389e384d8",
+      "last_ts": "2026-12-22T05:17:54Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "PROMPTER",
+      "atom_hex_id": "82ae054a9bf1",
+      "call_tag": "@PROMPTER-82AE",
+      "role": "worker_cli",
+      "recall_number": 41,
+      "points": -798,
+      "tickets": {
+        "total": 162,
+        "pass": 0,
+        "fail": 158,
+        "blocked": 4,
+        "verified": 0
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "blocked": 4,
+          "fail": 158
+        },
+        "wo_prefixes": {
+          "CHAIN:RUN": 160,
+          "PROMPT:RUN": 2
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-f40c9caa5f9ed669",
+      "last_ts": "2026-12-21T19:27:04Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "R1-A",
+      "atom_hex_id": "d53c08d00c2c",
+      "call_tag": "@R1-A-D53C",
+      "role": "worker_cli",
+      "recall_number": 42,
+      "points": 20,
+      "tickets": {
+        "total": 2,
+        "pass": 2,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 2
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 2
+        },
+        "wo_prefixes": {
+          "RACEAPI:R1": 2
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-abf799efedcda37f",
+      "last_ts": "2026-12-11T22:27:37Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "R1-B",
+      "atom_hex_id": "c36a3f27f533",
+      "call_tag": "@R1-B-C36A",
+      "role": "worker_cli",
+      "recall_number": 43,
+      "points": 20,
+      "tickets": {
+        "total": 2,
+        "pass": 2,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 2
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 2
+        },
+        "wo_prefixes": {
+          "RACEAPI:R1": 2
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-364113ba2e22aab6",
+      "last_ts": "2026-12-11T22:27:39Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "R2-A",
+      "atom_hex_id": "a60608832af0",
+      "call_tag": "@R2-A-A606",
+      "role": "worker_cli",
+      "recall_number": 44,
+      "points": 20,
+      "tickets": {
+        "total": 2,
+        "pass": 2,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 2
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 2
+        },
+        "wo_prefixes": {
+          "RACEAPI:R2": 2
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-91e8c0c2530f1173",
+      "last_ts": "2026-12-11T22:27:43Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "R2-B",
+      "atom_hex_id": "d965c34cdca3",
+      "call_tag": "@R2-B-D965",
+      "role": "worker_cli",
+      "recall_number": 45,
+      "points": 20,
+      "tickets": {
+        "total": 2,
+        "pass": 2,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 2
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 2
+        },
+        "wo_prefixes": {
+          "RACEAPI:R2": 2
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-19fe865daddded8c",
+      "last_ts": "2026-12-11T22:27:43Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "REVIEWER",
+      "atom_hex_id": "60140279fde2",
+      "call_tag": "@REVIEWER-6014",
+      "role": "worker_cli",
+      "recall_number": 46,
+      "points": 10,
+      "tickets": {
+        "total": 1,
+        "pass": 1,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 1
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 1
+        },
+        "wo_prefixes": {
+          "WO": 1
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-68b137c8a47e8ace",
+      "last_ts": "2026-12-29T01:48:05Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "SEED",
+      "atom_hex_id": "da5e401cb3ff",
+      "call_tag": "@SEED-DA5E",
+      "role": "worker_cli",
+      "recall_number": 47,
+      "points": 1018,
+      "tickets": {
+        "total": 136,
+        "pass": 113,
+        "fail": 22,
+        "blocked": 1,
+        "verified": 113
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 113,
+          "fail": 22,
+          "blocked": 1
+        },
+        "wo_prefixes": {
+          "SEED:ses_d7f66ceddffewErRodg2NH9k5o:snapshot": 2,
+          "SEED:ses_d88d85616ffeux0NgnI9MTp6xg:snapshot": 2,
+          "SEED:ses_da71a6439ffee2wqI1B8Nmr1If:session": 1,
+          "SEED:ses_da72371e5ffeBeaQUdoNE9ke5o:session": 1,
+          "SEED:ses_d8f87aedbffeNNiywdChUdj20N:seed": 1,
+          "SEED:ses_d8f87aedbffeNNiywdChUdj20N:empty": 1,
+          "SEED:ses_d8f87aef4ffe2JcYV9oAHuJGss:snapshot": 1,
+          "SEED:ses_d8f87af03ffeXtfQ8QY6kgx103:snapshot": 1,
+          "SEED:ses_d8f87af12ffeDQ1COXC2tK7vLl:snapshot": 1,
+          "SEED:ses_d8f87af1fffe2CoTS2iPFmna57:snapshot": 1
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-9f36c3e16e0befbf",
+      "last_ts": "2026-12-28T02:29:50Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "SOCIETY",
+      "atom_hex_id": "3e2dda2d0bc9",
+      "call_tag": "@SOCIETY-3E2D",
+      "role": "worker_cli",
+      "recall_number": 48,
+      "points": 30,
+      "tickets": {
+        "total": 3,
+        "pass": 3,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 3
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 3
+        },
+        "wo_prefixes": {
+          "SOCIETY": 3
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-92379e5d49d6318b",
+      "last_ts": "2026-12-13T17:39:25Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "THING1",
+      "atom_hex_id": "4727b3efb939",
+      "call_tag": "@THING1-4727",
+      "role": "worker_cli",
+      "recall_number": 49,
+      "points": 50,
+      "tickets": {
+        "total": 5,
+        "pass": 5,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 5
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 5
+        },
+        "wo_prefixes": {
+          "THING1:NEMESIS": 2,
+          "CYCLE24:idea:d99228632f4f:thing1:20261218T112535Z": 1,
+          "THING1:idea:950be821477b:rollback": 1,
+          "THING1:janitorial": 1
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-03abc91246e6f332",
+      "last_ts": "2026-12-26T21:55:20Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "THING1-BIG-PICKLE",
+      "atom_hex_id": "9a775b65bd38",
+      "call_tag": "@THING1-BIG-PICKL-9A77",
+      "role": "worker_cli",
+      "recall_number": 50,
+      "points": 10,
+      "tickets": {
+        "total": 1,
+        "pass": 1,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 1
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 1
+        },
+        "wo_prefixes": {
+          "WO": 1
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-988902f81471ca3e",
+      "last_ts": "2026-12-18T21:26:37Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "THING1-HYDRA",
+      "atom_hex_id": "a73c8e13e3d1",
+      "call_tag": "@THING1-HYDRA-A73C",
+      "role": "worker_cli",
+      "recall_number": 51,
+      "points": 20,
+      "tickets": {
+        "total": 2,
+        "pass": 2,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 2
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 2
+        },
+        "wo_prefixes": {
+          "HEAD:idea:923f2b4c32a5:thing1": 1,
+          "WO:idea:b98ba1571ba5:manual": 1
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-2dceddb56dfedcd3",
+      "last_ts": "2026-12-18T11:24:47Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "THING1-HYDRA-EXEC",
+      "atom_hex_id": "ce6c9ec4f418",
+      "call_tag": "@THING1-HYDRA-EXE-CE6C",
+      "role": "worker_cli",
+      "recall_number": 52,
+      "points": 10,
+      "tickets": {
+        "total": 1,
+        "pass": 1,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 1
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 1
+        },
+        "wo_prefixes": {
+          "WO": 1
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-a1959bd995ed1e8d",
+      "last_ts": "2026-12-18T11:22:04Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "THING2-HYDRA",
+      "atom_hex_id": "8838757cb50e",
+      "call_tag": "@THING2-HYDRA-8838",
+      "role": "worker_cli",
+      "recall_number": 53,
+      "points": 10,
+      "tickets": {
+        "total": 1,
+        "pass": 1,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 1
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 1
+        },
+        "wo_prefixes": {
+          "VERIFY:idea:b98ba1571ba5:thing2": 1
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-660d012c95347dba",
+      "last_ts": "2026-12-18T11:26:10Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "TICKET-BOT",
+      "atom_hex_id": "353c00e1b0ca",
+      "call_tag": "@TICKET-BOT-353C",
+      "role": "worker_cli",
+      "recall_number": 54,
+      "points": -150,
+      "tickets": {
+        "total": 75,
+        "pass": 0,
+        "fail": 0,
+        "blocked": 75,
+        "verified": 0
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "blocked": 75
+        },
+        "wo_prefixes": {
+          "ORG": 10,
+          "CHAIN:RUN": 9,
+          "CORP": 7,
+          "PROG": 5,
+          "WO": 4,
+          "S4": 2,
+          "COMPRESS": 2,
+          "S12": 2,
+          "S6": 1,
+          "CYCLE24:idea:804ef0b275a8:ff8d03": 1
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-083acd4f8f56b31d",
+      "last_ts": "2026-12-27T02:15:22Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "UI-TARS",
+      "atom_hex_id": "01d18231825a",
+      "call_tag": "@UI-TARS-01D1",
+      "role": "worker_cli",
+      "recall_number": 55,
+      "points": 30,
+      "tickets": {
+        "total": 3,
+        "pass": 3,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 3
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "pass": 3
+        },
+        "wo_prefixes": {
+          "UITARS:omni": 1,
+          "UITARS:connect": 1,
+          "UITARS:cli": 1
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-0f5c4248886eabcb",
+      "last_ts": "2026-12-17T03:59:22Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "VALIDATOR",
+      "atom_hex_id": "1661a6017b60",
+      "call_tag": "@VALIDATOR-1661",
+      "role": "worker_cli",
+      "recall_number": 56,
+      "points": -2,
+      "tickets": {
+        "total": 1,
+        "pass": 0,
+        "fail": 0,
+        "blocked": 1,
+        "verified": 0
+      },
+      "checklist": {
+        "entries": 0,
+        "latest_score": null,
+        "filled_markers": 0,
+        "not_filled_markers": 0
+      },
+      "meta_tags": {
+        "ticket_outcomes": {
+          "blocked": 1
+        },
+        "wo_prefixes": {
+          "WO": 1
+        },
+        "checklist_marker_status": {
+          "filled": 0,
+          "not_filled": 0
+        }
+      },
+      "last_ticket": "TKT-c50f4e53e323ec79",
+      "last_ts": "2026-12-29T02:04:44Z",
+      "oligarchy_seat": null
+    },
+    {
+      "agent_id": "MAIN-OLIGARCHY-CONVENING",
+      "atom_hex_id": "2a4d1668d841",
+      "call_tag": "@MAIN-OLIGARCHY-C-2A4D",
+      "role": "worker_cli",
+      "recall_number": 57,
+      "points": 10,
+      "tickets": {
+        "total": 0,
+        "pass": 0,
+        "fail": 0,
+        "blocked": 0,
+        "verified": 0
+      },
+      "checklist": {
+        "entries": 1,
+        "latest_score": 83.33,
+        "filled_markers": 5,
+        "not_filled_markers": 1
+      },
+      "meta_tags": {
+        "ticket_outcomes": {},
+        "wo_prefixes": {},
+        "checklist_marker_status": {
+          "filled": 5,
+          "not_filled": 1
+        }
+      },
+      "last_ticket": null,
+      "last_ts": "2027-01-01T18:56:40Z",
+      "oligarchy_seat": null
+    }
+  ],
+  "circuit_state": "half_open"
+}
