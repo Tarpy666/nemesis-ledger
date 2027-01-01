@@ -38,7 +38,15 @@
         "CEO-5"
       ],
       "status": "created",
-      "sha": "060eff66496debbc0885e4649ea8606a0f3fbb95"
+      "sha": "060eff66496debbc0885e4649ea8606a0f3fbb95",
+      "embodiment_profile": {
+        "dimensions": [
+          "D0",
+          "D1",
+          "D6"
+        ],
+        "role": "nucleus recuperation + evidence gate for every embodiment claim"
+      }
     },
     {
       "id": "CEO-2",
@@ -61,7 +69,14 @@
         "CEO-3"
       ],
       "status": "created",
-      "sha": "060eff66496debbc0885e4649ea8606a0f3fbb95"
+      "sha": "060eff66496debbc0885e4649ea8606a0f3fbb95",
+      "embodiment_profile": {
+        "dimensions": [
+          "D2",
+          "D4"
+        ],
+        "role": "runtime/device/slot capacity for virtual surfaces and bench adapters"
+      }
     },
     {
       "id": "CEO-3",
@@ -85,7 +100,14 @@
         "CEO-5"
       ],
       "status": "created",
-      "sha": "060eff66496debbc0885e4649ea8606a0f3fbb95"
+      "sha": "060eff66496debbc0885e4649ea8606a0f3fbb95",
+      "embodiment_profile": {
+        "dimensions": [
+          "D2",
+          "D3"
+        ],
+        "role": "Naaraw/widget characterization owner; virtual-to-analog intent events"
+      }
     },
     {
       "id": "CEO-4",
@@ -108,7 +130,15 @@
         "CEO-5"
       ],
       "status": "created",
-      "sha": "060eff66496debbc0885e4649ea8606a0f3fbb95"
+      "sha": "060eff66496debbc0885e4649ea8606a0f3fbb95",
+      "embodiment_profile": {
+        "dimensions": [
+          "D3",
+          "D5",
+          "D7"
+        ],
+        "role": "worlds/scaffolding/fabrication-readiness synthesis owner"
+      }
     },
     {
       "id": "CEO-5",
@@ -132,7 +162,15 @@
         "CEO-4"
       ],
       "status": "created",
-      "sha": "060eff66496debbc0885e4649ea8606a0f3fbb95"
+      "sha": "060eff66496debbc0885e4649ea8606a0f3fbb95",
+      "embodiment_profile": {
+        "dimensions": [
+          "D4",
+          "D5",
+          "D6"
+        ],
+        "role": "publish/proof distribution for embodiment artifacts and mirrors"
+      }
     }
   ],
   "rules": {
@@ -140,5 +178,20 @@
     "integration": "Cross-synthesis happens via verified tickets/receipts and merge/publish events recorded in BRANCH_LEDGER.jsonl.",
     "autonomy": "Branches may update autonomously on cadence but only verified evidence may be promoted to master/global manifest.",
     "public_private": "Public artifacts contain no secrets/PII beyond approved contact fields; private evidence remains local."
+  },
+  "meta_ontology": {
+    "schema": "nemesis.gov.meta_dimensional_ontology.v1",
+    "path": "session_audit/gov/META_DIMENSIONAL_ONTOLOGY.json",
+    "dimensions": [
+      "D0",
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6",
+      "D7"
+    ],
+    "nucleus_principle": "rebuild each session from ledger artifacts; append ticketed deltas only"
   }
 }
