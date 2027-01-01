@@ -1,0 +1,31 @@
+{
+  "main_branch": "master",
+  "branches": [
+    "ceo-1-core",
+    "ceo-2-cli-fleet",
+    "ceo-3-widget-crania",
+    "ceo-4-games-nemesis",
+    "ceo-5-cdn-github"
+  ],
+  "dimensions": [
+    "D0",
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D7"
+  ],
+  "ceo3_branch": "ceo-3-widget-crania",
+  "ceo3_role": "Naaraw/widget characterization owner; virtual-to-analog intent events",
+  "unresolved_gaps": [
+    "PWA served-mode static routing defect (index/manifest/sw 404 under bundled server) — fix then republish.",
+    "External Gmail inbox delivery requires relay creds (direct MX rejected); non-SMTP proof channels active.",
+    "Analog robotics/fabrication hardware not verified on this host (simulation/readiness only).",
+    "Real arbitrary-page CDP injection not yet proven (staged/demo overlay only)."
+  ],
+  "nucleus_sha256": "8865c89cb7cfcbb1a3fbceac46878714695b68b51271c0ceee39e69110427799",
+  "proof_kind": "fresh-agent-recuperation",
+  "method": "new opencode run worker read only nucleus-snapshot + TITLE_REGISTER + META_DIMENSIONAL_ONTOLOGY (read-only prompt)"
+}
