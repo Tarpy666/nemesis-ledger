@@ -1,5 +1,5 @@
 {
-  "ts": "2027-01-01T18:56:17Z",
+  "ts": "2027-01-01T19:20:52Z",
   "wo": "WO-OLIGARCHY-001",
   "ticket": "TKT-027240c7c597beb4",
   "quorum_required": 5,
@@ -99,25 +99,27 @@
       "member": "CUSTOMER",
       "call_tag": "@OLY7-CUSTOMER",
       "verdict": "approve_with_waivers",
-      "statement": "AI customer CUST-AI-CHATGPT-001 confirms device-agnostic delivery: CDN seq=12 sha/size verified, served routes 200, APK optional-legacy (ZIP/PWA primary). Waivers: Gmail relay + public HTTPS hosting pending.",
+      "statement": "I approve release of the CDN seq12 portable ZIP as the primary deliverable since its SHA and size are verified and all served routes return 200 with APK optional and ZIP/PWA primary, with waivers noted for the pending Gmail relay and pending public HTTPS hosting.",
       "evidence_refs": [
         "session_audit/customers/AI-CUSTOMER-ALLOCATION-20261231-001.json",
-        "session_audit/proofs/cli-verification.json"
+        "session_audit/proofs/cli-verification.json",
+        "docs/unimodel/unitary-v1/PROOF.json"
       ],
-      "provenance": "local_deterministic_customer_function (CLI model lanes for seat7 timed out; replaced with executable customer-record audit)"
+      "provenance": "external_model_inline (opencode/iceman-free, rc=0; deterministic customer_function retained as fallback corroboration)"
     },
     {
       "seat": 8,
       "member": "VERIFIER",
       "call_tag": "@OLY8-VERIFY",
       "verdict": "approve_with_waivers",
-      "statement": "Verifier audit: CEO1-5 gates all_pass=True (scores [100.0, 75.0, 75.0, 75.0, 66.67]), ticket verified_pass=658, scanner_pending_new=0, circuit=half_open bad_latest=2. Proceed half_open; waivers disclosed.",
+      "statement": "HALF_OPEN pass-rate 0.93 acceptable; all CEO1-5 gates pass; scanner idempotent; 5 AAQ models sha verified; proceed with waivers for disk usage 4.33GB",
       "evidence_refs": [
         "lib/point_scanner.py:verifier_statement",
         "session_audit/gov/CIRCUIT_BREAKER.json",
-        "session_audit/gov/POINTS_LEDGER.jsonl"
+        "session_audit/gov/POINTS_LEDGER.jsonl",
+        "docs/unimodel/unitary-v1/PROOF.json"
       ],
-      "provenance": "local_deterministic_verifier_function (CLI model lanes for seat8 timed out x4; replaced with executable audit)",
+      "provenance": "external_model_inline (opencode/nemotron-3.5-lightning-free, rc=0; deterministic verifier_function retained as fallback corroboration)",
       "gates": {
         "CEO-1": {
           "pass": true,
@@ -141,5 +143,6 @@
         }
       }
     }
-  ]
+  ],
+  "provenance_note": "8/8 collected: seats1-6 CLI file-read lanes (approve_with_waivers), seat7 external inline iceman-free, seat8 external inline nemotron-3.5-lightning-free. Deterministic local functions are fallbacks/corroboration, not the seat7/8 primary provenance."
 }
