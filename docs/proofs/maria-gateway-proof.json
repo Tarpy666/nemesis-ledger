@@ -1,0 +1,45 @@
+{
+  "ts": "2027-01-01T09:52:17Z",
+  "wo": "WO-MARIA-GATEWAY-001",
+  "ticket": "TKT-0164b1073fcebd59",
+  "gateway": {
+    "url": "http://127.0.0.1:8799",
+    "live": "configured_gateway_ok",
+    "env_present": true,
+    "mode": "600 (verified separately)",
+    "key_printed": false
+  },
+  "status": {
+    "ts": "2027-01-01T09:52:17Z",
+    "agent": "maria",
+    "singular": "Tarpy666/maria",
+    "meta": "(=^..^=) <3 [M@R!A:bridge]",
+    "env_present": true,
+    "gateway_set": true,
+    "key_set": true,
+    "gateway_url": "http://127.0.0.1:8799",
+    "inbox": "/root/.opencode/session_audit/router/maria_inbox.jsonl",
+    "inbox_count": 8,
+    "verbatim": "/root/.opencode/session_audit/router/maria_verbatim_last.txt",
+    "live": "configured_gateway_ok",
+    "gateway_probe": {
+      "configured": true,
+      "ok": true
+    }
+  },
+  "auth_tests": {
+    "state_noauth": 401,
+    "state_auth": 200,
+    "board_auth": 200,
+    "rpa_noauth": 401,
+    "rpa_auth_queue_only": 200
+  },
+  "ask_path": {
+    "queued": true,
+    "board_ok": true,
+    "gateway_append_ok": true
+  },
+  "inbox_last_kind": "board",
+  "inbox_count": 8,
+  "notes": "Local authenticated gateway (127.0.0.1 only). /rpa/run is queue-only; execution requires ticketed WO/CLI lane. GitHub PAT remains only in vault/github_pat; bridge key is separate vault env value, never printed."
+}
