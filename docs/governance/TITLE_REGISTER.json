@@ -1,0 +1,144 @@
+{
+  "schema": "nemesis.gov.title_register.v1",
+  "generated_at": "2027-01-01T09:28:31Z",
+  "repo": "Tarpy666/nemesis-ledger",
+  "main": {
+    "title": "MAIN CEO — Nemesis Control Aperture",
+    "role": "control_aperture",
+    "branch": "master",
+    "authority": "final ledger/control aperture; merges versioned updates from subtitle branches after verified evidence",
+    "ledger_sources": [
+      "session_audit/factory_ledger.jsonl",
+      "session_audit/tickets/",
+      "session_audit/cdn/cdn-manifest.json",
+      "session_audit/gov/LEDGER_RECONCILE.json",
+      "session_audit/gov/ORG.json"
+    ],
+    "sha": "060eff66496debbc0885e4649ea8606a0f3fbb95"
+  },
+  "branches": [
+    {
+      "id": "CEO-1",
+      "subtitle": "CEO-1 CORE / Conveyor & Receipts",
+      "branch": "ceo-1-core",
+      "parent": "master",
+      "scope": [
+        "factory conveyor",
+        "tickets",
+        "receipts",
+        "truth/verification"
+      ],
+      "versioning": {
+        "channel": "core",
+        "prefix": "core-v",
+        "update_policy": "autonomous PR/update candidate -> verify -> merge to master"
+      },
+      "cross_synthesis": [
+        "CEO-2",
+        "CEO-5"
+      ],
+      "status": "created",
+      "sha": "060eff66496debbc0885e4649ea8606a0f3fbb95"
+    },
+    {
+      "id": "CEO-2",
+      "subtitle": "CEO-2 CLI FLEET / Slots & Keyless Runtimes",
+      "branch": "ceo-2-cli-fleet",
+      "parent": "master",
+      "scope": [
+        "cli matrix",
+        "slots/circuit-breaker",
+        "keyless shims",
+        "runtimes"
+      ],
+      "versioning": {
+        "channel": "cli-fleet",
+        "prefix": "fleet-v",
+        "update_policy": "autonomous probe/update -> verify -> merge to master"
+      },
+      "cross_synthesis": [
+        "CEO-1",
+        "CEO-3"
+      ],
+      "status": "created",
+      "sha": "060eff66496debbc0885e4649ea8606a0f3fbb95"
+    },
+    {
+      "id": "CEO-3",
+      "subtitle": "CEO-3 WIDGET/CRANIA / Interface & CDP",
+      "branch": "ceo-3-widget-crania",
+      "parent": "master",
+      "scope": [
+        "staged UI/PWA",
+        "CDP overlay",
+        "crania",
+        "mailbox/dashboard"
+      ],
+      "versioning": {
+        "channel": "widget",
+        "prefix": "widget-v",
+        "update_policy": "autonomous UI update -> verify -> merge to master"
+      },
+      "cross_synthesis": [
+        "CEO-2",
+        "CEO-4",
+        "CEO-5"
+      ],
+      "status": "created",
+      "sha": "060eff66496debbc0885e4649ea8606a0f3fbb95"
+    },
+    {
+      "id": "CEO-4",
+      "subtitle": "CEO-4 GAMES/NEMESIS / Worlds & Distribution",
+      "branch": "ceo-4-games-nemesis",
+      "parent": "master",
+      "scope": [
+        "NMS/games",
+        "hatches/biomes",
+        "distribution/HSL-STL-STX-Morpheus",
+        "assets"
+      ],
+      "versioning": {
+        "channel": "games",
+        "prefix": "games-v",
+        "update_policy": "autonomous asset/update -> verify -> merge to master"
+      },
+      "cross_synthesis": [
+        "CEO-3",
+        "CEO-5"
+      ],
+      "status": "created",
+      "sha": "060eff66496debbc0885e4649ea8606a0f3fbb95"
+    },
+    {
+      "id": "CEO-5",
+      "subtitle": "CEO-5 CDN/GITHUB / Publish & Global Update",
+      "branch": "ceo-5-cdn-github",
+      "parent": "master",
+      "scope": [
+        "cdn-update",
+        "manifest/raw publish",
+        "release artifacts",
+        "soak/proof publishing"
+      ],
+      "versioning": {
+        "channel": "cdn",
+        "prefix": "cdn-v",
+        "update_policy": "autonomous publish -> verify raw==local+sha -> announce to master"
+      },
+      "cross_synthesis": [
+        "CEO-1",
+        "CEO-3",
+        "CEO-4"
+      ],
+      "status": "created",
+      "sha": "060eff66496debbc0885e4649ea8606a0f3fbb95"
+    }
+  ],
+  "rules": {
+    "bifurcation": "Each CEO branch is a functional subtitle branch bifurcated from master; master remains control aperture.",
+    "integration": "Cross-synthesis happens via verified tickets/receipts and merge/publish events recorded in BRANCH_LEDGER.jsonl.",
+    "autonomy": "Branches may update autonomously on cadence but only verified evidence may be promoted to master/global manifest.",
+    "public_private": "Public artifacts contain no secrets/PII beyond approved contact fields; private evidence remains local."
+  }
+}
