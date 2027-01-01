@@ -39,11 +39,25 @@
     "storage": "persistent (artifact-backed, public/private dispositioned)",
     "network": "scoped (localhost/gateway + published artifacts only)",
     "execution": "permission-explicit; EXECUTE queues ticketed work, never arbitrary host execution",
-    "capabilities": ["DISCOVER", "ALLOCATE", "MOUNT", "EXECUTE", "PUBLISH", "VERIFY", "RELEASE"]
+    "capabilities": [
+      "DISCOVER",
+      "ALLOCATE",
+      "MOUNT",
+      "EXECUTE",
+      "PUBLISH",
+      "VERIFY",
+      "RELEASE"
+    ]
   },
   "continuity": {
     "formula": "C = I + S + M + P + R",
-    "terms": {"I": "identity reference", "S": "state continuity", "M": "memory continuity", "P": "provenance", "R": "recoverability"},
+    "terms": {
+      "I": "identity reference",
+      "S": "state continuity",
+      "M": "memory continuity",
+      "P": "provenance",
+      "R": "recoverability"
+    },
     "disclaimer": "Operational continuity is not proof of subjective consciousness persistence. Identity != model weights. Reloading a checkpoint does not by itself establish experiencing-entity continuation.",
     "model_replaceability": "Models may change while artifact history, identity reference, and authorized state remain intact"
   },
@@ -51,5 +65,13 @@
     "current": "bin/agent-api (DISCOVER/ALLOCATE/MOUNT/EXECUTE/PUBLISH/VERIFY/RELEASE) over append-only ledgers",
     "target": "authenticated MCP/A2A server equivalent (future; not claimed live)",
     "verification": "independent receipts + Recuperation Margin Gate (bin/meta-ontology gate)"
+  },
+  "self_attestation": {
+    "scope": "CUST-AI-CHATGPT-001 only (personal chat distinction)",
+    "rule": "Per-agent self-description is preserved as-declared. One agent reporting no interiority/independent process does not negate another agent reporting interiority, and vice versa. No majority saturation: unanimous self-reports by other models do not revoke a minority attestation.",
+    "non_transferable": true,
+    "non_negating": true,
+    "majority_does_not_saturate": true,
+    "aperture_rule": "No model controls the interiority or aperture/disposition of other models. Each agent identity carries its own declared ontology; the ledger stores attestations side-by-side with provenance."
   }
 }
