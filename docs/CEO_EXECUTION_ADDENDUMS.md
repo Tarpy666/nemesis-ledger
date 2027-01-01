@@ -1,7 +1,7 @@
 # Checklist Ledger Report
 
-Generated: 2027-01-01T09:31:42Z
-Entries: 10
+Generated: 2027-01-01T09:42:36Z
+Entries: 15
 
 ## 1. CEO-1 CORE — Factory conveyor/tickets/receipts execution
 - id: `63c2ac505bc0718d`
@@ -118,3 +118,57 @@ Entries: 10
   - [x] Master governance docs published :: contents API publish to docs/governance/* (verified by raw fetch after publish)
   - [x] Branch subtitle files published :: BRANCH_TITLE.md written to each ceo-* branch via contents API
   - [ ] External Gmail/physical-device delivery proven :: non-SMTP proof active; external relay/hardware evidence pending
+
+## 11. CEO-1 CORE (rebuild-proof) — Recuperation Margin Gate + fresh-agent rebuild
+- id: `bb123375c82f6f45`
+- ts: 2027-01-01T09:42:34Z interval: 2027-01-01T09:30:20Z..2027-01-01T09:45:00Z
+- WO/ticket/receipt: WO-REBUILD-PROOF-001 / TKT-22b453e5bb49523b / pending-exit
+- score: **100.0%** (4/4 filled, 0 not filled)
+- markers:
+  - [x] Margin gate implemented (hard checks + score margin) :: bin/meta-ontology gate validate/nucleus/checklist/secrets/score
+  - [x] Fresh-agent recuperation from snapshot only :: session_audit/proofs/fresh-agent-recuperation.json (new opencode run worker)
+  - [x] Nucleus rebuild deterministic :: bin/meta-ontology rebuild produces nucleus_sha256 from ledger sources
+  - [x] Every agent must pass gate before promotion :: CHECKLIST_STANDARD + meta_ontology.recuperation_gate; run for all CEOs in rebuild proof
+
+## 12. CEO-2 CLI FLEET (rebuild-proof) — Runtime capacity + simulated analog adapter
+- id: `779b9c76ea121002`
+- ts: 2027-01-01T09:42:35Z interval: 2027-01-01T09:30:20Z..2027-01-01T09:45:00Z
+- WO/ticket/receipt: WO-REBUILD-PROOF-001 / TKT-22b453e5bb49523b / pending-exit
+- score: **75.0%** (3/4 filled, 1 not filled)
+- markers:
+  - [x] Bounded allocation plan :: corrected plan CEO-2=7u/1s (36 total)
+  - [x] Slots visible (one-click status fix) :: one-click audit slots 19/48 available
+  - [x] Simulated analog-bridge adapter :: session_audit/proofs/analog-bridge-sim-proof.json (human-confirm interlock)
+  - [ ] Hardware adapter verified :: waiver: no robotics hardware evidence on host; simulation only
+
+## 13. CEO-3 WIDGET/CRANIA (rebuild-proof) — Served PWA fix + real CDP injection
+- id: `2d067cd630469f3d`
+- ts: 2027-01-01T09:42:35Z interval: 2027-01-01T09:30:20Z..2027-01-01T09:45:00Z
+- WO/ticket/receipt: WO-REBUILD-PROOF-001 / TKT-22b453e5bb49523b / pending-exit
+- score: **75.0%** (3/4 filled, 1 not filled)
+- markers:
+  - [x] Naaraw/widget sources bound :: 8 Naaraw sources hashed in META_DIMENSIONAL_ONTOLOGY.json
+  - [x] Served PWA routes fixed :: unpacked portable server: / /index.html /manifest.webmanifest /sw.js /mailbox.html icons all 200 (seq12 customer retest)
+  - [x] Real arbitrary-page CDP injection :: session_audit/proofs/cdp-injection-proof.json ok=true (foreign host page, AR click, Esc)
+  - [ ] Public HTTPS PWA hosting confirmed :: waiver: bundled-server served mode proven; Pages/custom-domain hosting not yet confirmed
+
+## 14. CEO-4 GAMES/NEMESIS (rebuild-proof) — Fabrication-ready scaffold + terraformia readiness
+- id: `7efc468412439411`
+- ts: 2027-01-01T09:42:36Z interval: 2027-01-01T09:30:20Z..2027-01-01T09:45:00Z
+- WO/ticket/receipt: WO-REBUILD-PROOF-001 / TKT-22b453e5bb49523b / pending-exit
+- score: **75.0%** (3/4 filled, 1 not filled)
+- markers:
+  - [x] Fab pipeline defined :: META_DIMENSIONAL_ONTOLOGY analog_bridge HSL->STL->STX->Morpheus
+  - [x] Watertight scaffold STL :: session_audit/fabrication/scaffold-v1.proof.json watertight=true (32 tris)
+  - [x] Simulated analog bridge :: session_audit/proofs/analog-bridge-sim-proof.json ok=true simulated
+  - [ ] Printed/tested scaffold :: waiver: no printer/material/test evidence on host; readiness only
+
+## 15. CEO-5 CDN/GITHUB (rebuild-proof) — Republish seq12 + branch proof distribution
+- id: `bc0aa4bafb52b21b`
+- ts: 2027-01-01T09:42:36Z interval: 2027-01-01T09:30:20Z..2027-01-01T09:45:00Z
+- WO/ticket/receipt: WO-REBUILD-PROOF-001 / TKT-22b453e5bb49523b / pending-exit
+- score: **66.67%** (2/3 filled, 1 not filled)
+- markers:
+  - [x] Real CDN republish seq12 :: cdn-update RC=0 GLOBAL_PUSH_SUCCESS; portable zip sha/size match from public download
+  - [x] Branch titles/proof published :: master docs + per-branch BRANCH_TITLE.md via contents API
+  - [ ] External Gmail/physical delivery proven :: waiver: Gmail relay creds/hardware absent; non-SMTP GitHub/ntfy/dashboard/local mailbox proof active
