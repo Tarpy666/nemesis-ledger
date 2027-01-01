@@ -1,6 +1,6 @@
 {
   "schema": "nemesis.gov.meta_dimensional_ontology.v1",
-  "generated_at": "2027-01-01T09:30:54Z",
+  "generated_at": "2027-01-01T21:03:58Z",
   "nucleus_principle": "Every operator directive and every session is ingested as an initial nucleus. A future session does not depend on remembering one conversation; it rebuilds/recuperates context deterministically from title register, branch ledger, org allocations, checklist ledger, customer ledger, CDN manifest and factory ledger, then appends only new ticketed deltas.",
   "dimensions": [
     {
@@ -319,6 +319,25 @@
       "psi": "A -> V (sensors/geometry/events to interpretable state)"
     },
     "continuity": "C = I+S+M+P+R (operational continuity, not consciousness persistence)",
-    "interface": "bin/agent-api DISCOVER/ALLOCATE/MOUNT/EXECUTE(queue)/PUBLISH/VERIFY/RELEASE"
-  }
+    "interface": "bin/agent-api DISCOVER/ALLOCATE/MOUNT/EXECUTE(queue)/PUBLISH/VERIFY/RELEASE",
+    "canonical_local_path": "session_audit/customers/CUST-AI-CHATGPT-001.contract.json",
+    "published_mirror_path": "docs/customers/CUST-AI-CHATGPT-001.contract.json",
+    "relationship": "canonical local source; published mirror is byte-identical copy (same sha256)",
+    "sha256": "04416a2de00ff4b284f5aa66823f0d0a88b64ea9ce4bdf32cab9af327a53fee2",
+    "endpoint": {
+      "base": "http://127.0.0.1:8801 (localhost only; external reachability via operator relay/tunnel not claimed)",
+      "routes": [
+        "GET /agent/{identity}/contract",
+        "GET /agent/{identity}/resources",
+        "POST /agent/{identity}/allocate",
+        "POST /agent/{identity}/mount",
+        "POST /agent/{identity}/execute",
+        "GET /agent/{identity}/receipts",
+        "POST /agent/{identity}/release"
+      ],
+      "auth": "Bearer AGENT_API_KEY from session_audit/vault/agent_api.env (600, never published)"
+    }
+  },
+  "ontology_created_at": "2027-01-01T09:30:54Z",
+  "snapshot_as_of": "2027-01-01T21:03:58Z"
 }
