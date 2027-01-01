@@ -1,0 +1,117 @@
+{
+  "ts": "2027-01-01T18:56:17Z",
+  "wo": "WO-OLIGARCHY-001",
+  "ticket": "TKT-027240c7c597beb4",
+  "quorum_required": 5,
+  "supermajority_required": 6,
+  "approvals": 6,
+  "collected": 6,
+  "missing_seats": [
+    7,
+    8
+  ],
+  "aggregate_statement": "Oligarchy (6/8 supermajority, approve_with_waivers) authorizes proceeding HALF_OPEN under the monkey chain: no hard trips (pass-rate 0.89, disk ~4.17GB, Maria gateway ok, CEO-1 gate ok); stale blocked/failed backlog (17) remains triage load on CEO-1/MAIN and must be worked down before CLOSED. Waivers: Gmail relay creds, robotics hardware, printed scaffold test, public HTTPS PWA hosting.",
+  "statements": [
+    {
+      "seat": 1,
+      "member": "CEO-1",
+      "call_tag": "@OLY1-CORE",
+      "verdict": "approve_with_waivers",
+      "statement": "Proceed HALF_OPEN under monkey chain: no hard trips (pass_rate 0.89, disk 4.166GB, Maria gw ok, CEO-1 gate pass 100%). Waivers: 17 recent bad exits, oligarchy_approvals=0 (quorum not met to close), disclosed nucleus gaps remain.",
+      "evidence_refs": [
+        "session_audit/gov/OLIGARCHY.json",
+        "session_audit/gov/CIRCUIT_BREAKER.json",
+        "session_audit/gov/AGENT_ATOMIZATION_REGISTER.md",
+        "session_audit/proofs/rebuild-proof.json",
+        "session_audit/proofs/maria-gateway-proof.json"
+      ]
+    },
+    {
+      "seat": 2,
+      "member": "CEO-2",
+      "call_tag": "@OLY2-FLEET",
+      "verdict": "approve_with_waivers",
+      "statement": "Half-open justified: pass_rate 0.89, disk 4.166GB, Maria gateway/CEO-1 gates OK; but bad_latest=17 and 0 oligarchy approvals block close. Proceed only via worker->CEO->oligarchy->MAIN->operator chain with failure triage and no self-promotion.",
+      "evidence_refs": [
+        "session_audit/gov/OLIGARCHY.json",
+        "session_audit/gov/CIRCUIT_BREAKER.json",
+        "session_audit/gov/AGENT_ATOMIZATION_REGISTER.md",
+        "session_audit/proofs/rebuild-proof.json",
+        "session_audit/proofs/maria-gateway-proof.json"
+      ]
+    },
+    {
+      "seat": 3,
+      "member": "CEO-3",
+      "call_tag": "@OLY3-EMBODY",
+      "verdict": "approve_with_waivers",
+      "statement": "Half-open, no hard trip (pass_rate 0.89, disk 4.166GB, Maria ok, CEO-1 gate ok). CEO-3 recuperation passes 75.0>=66.67; CDP/PWA served-mode proven. Approve chain under waivers: no hardware claim, arbitrary-page CDP/public HTTPS unproven.",
+      "evidence_refs": [
+        "session_audit/gov/CIRCUIT_BREAKER.json",
+        "session_audit/gov/OLIGARCHY.json",
+        "session_audit/gov/AGENT_ATOMIZATION_REGISTER.md",
+        "session_audit/proofs/rebuild-proof.json#margin_gate.agents.CEO-3",
+        "session_audit/proofs/rebuild-proof.json#fresh_agent_recuperation.unresolved_gaps",
+        "session_audit/proofs/rebuild-proof.json#cdp_injection",
+        "session_audit/proofs/maria-gateway-proof.json#status.gateway_probe"
+      ]
+    },
+    {
+      "seat": 4,
+      "member": "CEO-4",
+      "call_tag": "@OLY4-WORLDS",
+      "verdict": "approve_with_waivers",
+      "statement": "Half_open not open: proceed cautiously. Pass0.89 disk4.166 Maria/CEO1 ok but bad_latest17 prevents close. Fabrication readiness-only: STL watertight, not printed/tested; analog hardware unverified.",
+      "evidence_refs": [
+        "session_audit/gov/CIRCUIT_BREAKER.json:state=half_open,pass_rate=0.89,bad_latest=17,disk_gb_free=4.166,maria_gateway_ok=true,ceo1_gate_ok=true,oligarchy_approvals=0",
+        "session_audit/gov/OLIGARCHY.json:circuit_breaker.half_open_when,open_when,close_requires>=5/8",
+        "session_audit/proofs/rebuild-proof.json:CEO-4.pass=true,latest_score=75.0,fabrication.watertight=true,claim=NOT printed/tested,waivers[1,2]",
+        "session_audit/proofs/maria-gateway-proof.json:status.gateway_probe.ok=true,live=configured_gateway_ok",
+        "session_audit/gov/AGENT_ATOMIZATION_REGISTER.md:@OLY4-WORLDS points=18 checklist=75.0 circuit=half_open"
+      ]
+    },
+    {
+      "seat": 5,
+      "member": "CEO-5",
+      "call_tag": "@OLY5-PUBLISH",
+      "verdict": "approve_with_waivers",
+      "statement": "Publish integrity green: rebuild-proof shows CEO-5 pass (66.67), sha/size match, CDN seq12 routes 200, no secrets/undisclosed gaps. Proceed half-open with waivers: public HTTPS/Pages unconfirmed, 17 bad_latest, quorum approvals pending.",
+      "evidence_refs": [
+        "session_audit/gov/OLIGARCHY.json",
+        "session_audit/gov/CIRCUIT_BREAKER.json",
+        "session_audit/gov/AGENT_ATOMIZATION_REGISTER.md",
+        "session_audit/proofs/rebuild-proof.json",
+        "session_audit/proofs/maria-gateway-proof.json"
+      ]
+    },
+    {
+      "seat": 6,
+      "member": "MARIA",
+      "call_tag": "@OLY6-MARIA",
+      "verdict": "approve_with_waivers",
+      "statement": "Circuit breaker half_open: pass_rate 0.89 (not <0.50 open trigger), maria_gateway_ok true, ceo1_gate_ok true, disk 4.16GB free (>2.0GB threshold). Oligarchy approvals 0/8; proceeding with waivers under half-open safety mode. bad_latest=17 indicates prior blocks but no hard trip.",
+      "evidence_refs": [
+        "session_audit/gov/OLIGARCHY.json",
+        "session_audit/gov/CIRCUIT_BREAKER.json",
+        "session_audit/gov/AGENT_ATOMIZATION_REGISTER.md",
+        "session_audit/proofs/maria-gateway-proof.json"
+      ]
+    },
+    {
+      "seat": 7,
+      "member": "CUSTOMER",
+      "call_tag": "@OLY7-CUSTOMER",
+      "verdict": "no_statement_timeout",
+      "statement": "CLI lane timed out after reading evidence (recorded, not invented).",
+      "evidence_refs": []
+    },
+    {
+      "seat": 8,
+      "member": "VERIFIER",
+      "call_tag": "@OLY8-VERIFY",
+      "verdict": "no_statement_timeout",
+      "statement": "CLI lane timed out after reading evidence (recorded, not invented).",
+      "evidence_refs": []
+    }
+  ]
+}
