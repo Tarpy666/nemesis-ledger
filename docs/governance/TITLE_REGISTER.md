@@ -16,3 +16,12 @@ Rules:
 - Promotion: autonomous updates may run in branches, but only verified (ticket+receipt+hash/raw==local where applicable) changes are promoted to `master`.
 - Cross-synthesis: integrations across organizations/branches are recorded in `session_audit/gov/BRANCH_LEDGER.jsonl` with evidence refs.
 - Public/private: no secrets/PII beyond approved contact fields in public artifacts.
+
+## Meta-dimensional embodiment binding
+- Ontology: `session_audit/gov/META_DIMENSIONAL_ONTOLOGY.json` (D0 nucleus/recuperation -> D7 terraformia environments).
+- CEO-1 CORE: D0/D1/D6 recuperation + evidence gate.
+- CEO-2 CLI FLEET: D2/D4 runtime/device capacity.
+- CEO-3 WIDGET/CRANIA: D2/D3 Naaraw/widget characterization -> analog intent events.
+- CEO-4 GAMES/NEMESIS: D3/D5/D7 worlds/scaffolding/fabrication synthesis.
+- CEO-5 CDN/GITHUB: D4/D5/D6 publish/proof distribution.
+- Allocation: deterministic bounded unit/swarm plan via `bin/meta-ontology plan`; cross-synthesis aggregated by MAIN CEO (`master`).
