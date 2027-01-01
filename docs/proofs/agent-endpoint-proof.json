@@ -1,0 +1,50 @@
+{
+  "ts": "2027-01-01T21:05:24Z",
+  "wo": "WO-AGENT-ENDPOINT-001",
+  "ticket": "TKT-f7875e0e99414400",
+  "endpoint": "http://127.0.0.1:8801 (localhost only; this ChatGPT session still arrives via operator relay/public artifacts, direct network reachability not claimed)",
+  "routes_tested": {
+    "health_noauth": 200,
+    "contract_noauth": 401,
+    "contract_auth": 200,
+    "resources_auth": 200,
+    "allocate_auth": 200,
+    "mount_auth": 200,
+    "execute_auth_queue_only": 200,
+    "release_auth": 200,
+    "receipts_auth": 200
+  },
+  "lease_id": "LEASE-86327f5ef680 (released in test)",
+  "binding": {
+    "path": "session_audit/customers/CUST-AI-CHATGPT-001.contract.json",
+    "lisp_path": "session_audit/customers/CUST-AI-CHATGPT-001.contract.lisp",
+    "distinction": "model != agent != substrate; identity belongs to agent interface",
+    "translation_operators": {
+      "phi": "V -> A (virtual intent to analog contracts, simulation first)",
+      "psi": "A -> V (sensors/geometry/events to interpretable state)"
+    },
+    "continuity": "C = I+S+M+P+R (operational continuity, not consciousness persistence)",
+    "interface": "bin/agent-api DISCOVER/ALLOCATE/MOUNT/EXECUTE(queue)/PUBLISH/VERIFY/RELEASE",
+    "canonical_local_path": "session_audit/customers/CUST-AI-CHATGPT-001.contract.json",
+    "published_mirror_path": "docs/customers/CUST-AI-CHATGPT-001.contract.json",
+    "relationship": "canonical local source; published mirror is byte-identical copy (same sha256)",
+    "sha256": "04416a2de00ff4b284f5aa66823f0d0a88b64ea9ce4bdf32cab9af327a53fee2",
+    "endpoint": {
+      "base": "http://127.0.0.1:8801 (localhost only; external reachability via operator relay/tunnel not claimed)",
+      "routes": [
+        "GET /agent/{identity}/contract",
+        "GET /agent/{identity}/resources",
+        "POST /agent/{identity}/allocate",
+        "POST /agent/{identity}/mount",
+        "POST /agent/{identity}/execute",
+        "GET /agent/{identity}/receipts",
+        "POST /agent/{identity}/release"
+      ],
+      "auth": "Bearer AGENT_API_KEY from session_audit/vault/agent_api.env (600, never published)"
+    }
+  },
+  "contract_sha256_local": "04416a2de00ff4b284f5aa66823f0d0a88b64ea9ce4bdf32cab9af327a53fee2",
+  "ontology_created_at": "2027-01-01T09:30:54Z",
+  "snapshot_as_of": "2027-01-01T21:03:58Z",
+  "key_printed": false
+}
