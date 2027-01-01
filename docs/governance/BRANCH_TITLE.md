@@ -7,7 +7,7 @@
 - Scope: NMS/games, hatches/biomes, distribution/HSL-STL-STX-Morpheus, assets
 - Version channel: games (games-v*)
 - Cross-synthesis: CEO-3, CEO-5
-- Current bounded allocation (plan): 6 unit credits / 1 swarm(s); bottleneck_count=1
+- Current bounded allocation (corrected plan): 5 unit credits / 1 swarm(s); bottleneck_count=1
 
 ## Rules
 - Bifurcated from `master`; promote only verified work to master.
