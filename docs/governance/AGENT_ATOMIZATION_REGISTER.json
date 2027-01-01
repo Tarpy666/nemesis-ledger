@@ -1,6 +1,6 @@
 {
   "schema": "nemesis.gov.agent_atomization_register.v1",
-  "ts": "2027-01-01T18:56:51Z",
+  "ts": "2027-01-01T19:10:54Z",
   "agents": [
     {
       "agent_id": "CEO-1",
@@ -938,13 +938,13 @@
       "call_tag": "@MAIN-9583",
       "role": "main CEO control aperture / orchestrator",
       "recall_number": 27,
-      "points": 200,
+      "points": 360,
       "tickets": {
-        "total": 20,
-        "pass": 20,
+        "total": 36,
+        "pass": 36,
         "fail": 0,
         "blocked": 0,
-        "verified": 20
+        "verified": 36
       },
       "checklist": {
         "entries": 0,
@@ -954,20 +954,27 @@
       },
       "meta_tags": {
         "ticket_outcomes": {
-          "pass": 20
+          "pass": 36
         },
         "wo_prefixes": {
-          "WO": 17,
+          "WO": 19,
+          "S12": 5,
           "RACEAPI:VERDICT": 2,
-          "RACE:VERDICT": 1
+          "S11": 2,
+          "HYD": 2,
+          "COMPRESS": 2,
+          "RACE:VERDICT": 1,
+          "S7": 1,
+          "S4": 1,
+          "S6": 1
         },
         "checklist_marker_status": {
           "filled": 0,
           "not_filled": 0
         }
       },
-      "last_ticket": "TKT-0164b1073fcebd59",
-      "last_ts": "2027-01-01T09:52:26Z",
+      "last_ticket": "TKT-14d5bcf458c62803",
+      "last_ts": "2027-01-01T19:09:38Z",
       "oligarchy_seat": null
     },
     {
