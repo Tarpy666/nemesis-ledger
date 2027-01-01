@@ -1,0 +1,100 @@
+{
+  "ts": "2027-01-01T19:10:02Z",
+  "wo": "WO-STALE17-001",
+  "ticket": "TKT-2fd9e39d2f861855",
+  "canonical_as_of": "2027-01-01T19:09:56Z",
+  "rule": "Snapshots are immutable historical artifacts; reconciliation does not rewrite their internal timestamps. Canonical current state = artifacts regenerated at/after canonical_as_of (register/circuit/nucleus/CND seq). Older internal timestamps are retained and flagged stale-snapshot, superseded by the canonical set.",
+  "circuit": {
+    "state": "half_open",
+    "ts": "2027-01-01T19:09:55Z",
+    "bad_latest": 2,
+    "pass_rate_last100": 0.93
+  },
+  "bad_latest_remaining": [
+    "S4-SHELL-HARDEN-002",
+    "COMPRESS-PCODE-003"
+  ],
+  "artifacts": [
+    {
+      "path": "session_audit/gov/TITLE_REGISTER.json",
+      "internal_ts": "2027-01-01T09:28:31Z",
+      "file_mtime": "2027-01-01T09:31:09Z",
+      "sha256_16": "13af86833eff1a10"
+    },
+    {
+      "path": "session_audit/gov/META_DIMENSIONAL_ONTOLOGY.json",
+      "internal_ts": "2027-01-01T09:30:54Z",
+      "file_mtime": "2027-01-01T09:30:54Z",
+      "sha256_16": "f3b56ee4a2371d4a"
+    },
+    {
+      "path": "session_audit/gov/OLIGARCHY.json",
+      "internal_ts": "2027-01-01T09:55:00Z",
+      "file_mtime": "2027-01-01T18:26:40Z",
+      "sha256_16": "478b1ecfaaf0123b"
+    },
+    {
+      "path": "session_audit/gov/CIRCUIT_BREAKER.json",
+      "internal_ts": "2027-01-01T19:09:55Z",
+      "file_mtime": "2027-01-01T19:09:56Z",
+      "sha256_16": "7a5cd553e9b2e68a"
+    },
+    {
+      "path": "session_audit/gov/AGENT_ATOMIZATION_REGISTER.json",
+      "internal_ts": "2027-01-01T19:09:55Z",
+      "file_mtime": "2027-01-01T19:09:56Z",
+      "sha256_16": "91a5d44ef8833d6c"
+    },
+    {
+      "path": "session_audit/gov/ONTOLOGY.json",
+      "internal_ts": "2026-12-31T13:00:00Z",
+      "file_mtime": "2026-12-31T12:59:33Z",
+      "sha256_16": "a9040253db718236"
+    },
+    {
+      "path": "session_audit/gov/ORG.json",
+      "internal_ts": "2026-12-31T12:40:00Z",
+      "file_mtime": "2026-12-31T12:56:52Z",
+      "sha256_16": "d1e0c6fcac6c96fa"
+    },
+    {
+      "path": "session_audit/gov/LEDGER_RECONCILE.json",
+      "internal_ts": "2026-12-31T12:41:30Z",
+      "file_mtime": "2026-12-31T12:57:54Z",
+      "sha256_16": "e8ce6e73e66efc10"
+    },
+    {
+      "path": "session_audit/customers/AI-CUSTOMER-ALLOCATION-20261231-001.json",
+      "internal_ts": "2027-01-01T08:12:00Z",
+      "file_mtime": "2027-01-01T08:13:29Z",
+      "sha256_16": "282a68bef8471c6a"
+    },
+    {
+      "path": "session_audit/cdn/cdn-manifest.json",
+      "internal_ts": "2027-01-01T09:38:55Z",
+      "file_mtime": "2027-01-01T09:38:55Z",
+      "sha256_16": "85d14abdca7762a2"
+    },
+    {
+      "path": "session_audit/gov/STALE17_DISPOSITIONS.json",
+      "internal_ts": "2027-01-01T19:09:40Z",
+      "file_mtime": "2027-01-01T19:09:40Z",
+      "sha256_16": "c81ba63ce1a407ec"
+    },
+    {
+      "path": "session_audit/gov/OLIGARCHY_STATEMENTS.json",
+      "internal_ts": "2027-01-01T18:56:17Z",
+      "file_mtime": "2027-01-01T18:56:17Z",
+      "sha256_16": "39951796d2919cdd"
+    }
+  ],
+  "verifier_seat8": {
+    "statement_obtained": true,
+    "method": "local_deterministic_verifier_function (bin/point-scanner statement --seat 8) after 4 CLI lane timeouts",
+    "verdict": "approve_with_waivers"
+  },
+  "customer_seat7": {
+    "statement_obtained": true,
+    "method": "local_deterministic_customer_function (bin/point-scanner statement --seat 7)"
+  }
+}
