@@ -7,7 +7,7 @@
 - Scope: factory conveyor, tickets, receipts, truth/verification
 - Version channel: core (core-v*)
 - Cross-synthesis: CEO-2, CEO-5
-- Current bounded allocation (plan): 9 unit credits / 2 swarm(s); bottleneck_count=0
+- Current bounded allocation (corrected plan): 12 unit credits / 2 swarm(s); bottleneck_count=16
 
 ## Rules
 - Bifurcated from `master`; promote only verified work to master.
