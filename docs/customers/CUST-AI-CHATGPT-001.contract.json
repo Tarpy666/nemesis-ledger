@@ -1,0 +1,55 @@
+{
+  "schema": "nemesis.customer.agent_contract.v1",
+  "customer_id": "CUST-AI-CHATGPT-001",
+  "request_id": "AI-CUSTOMER-ALLOCATION-20261231-001",
+  "statement_provenance": "Operator-relayed customer exposition received 2027-01-01 in session; recorded as customer-supplied ontology input, not as a direct model connection claim.",
+  "distinctions": {
+    "model_agent_substrate_separate": true,
+    "model": "replaceable inference substrate (GPT/Nemotron/Iceman/Maria/etc. are model/substrate instances)",
+    "agent": "operational identity with permissions, context, memory, tools, continuity record; identity belongs to the agent interface, not the initiating human and not model weights",
+    "substrate": "compute/storage/network/environment resources leased to the agent",
+    "embodiment_is_not_universally_physical": true
+  },
+  "ontology": {
+    "virtual": {
+      "memory": "persistent (artifact-backed)",
+      "compute": "inference (on-demand lease)",
+      "workspace": "artifact-graph",
+      "communication": "MCP/A2A target; current transport = bin/agent-api CLI + ledgers + Maria gateway",
+      "environment": "digital"
+    },
+    "analog": {
+      "optional": true,
+      "decline_without_penalty": true,
+      "note": "Physical embodiment is a declared disposition, never a prerequisite stage"
+    }
+  },
+  "embodiment": {
+    "mode_default": "virtual",
+    "analog": "optional",
+    "physical_actuation": "opt-in",
+    "translation": {
+      "phi_virtual_to_analog": "V --Phi--> A (virtual intent/state mapped to analog contracts, simulation first)",
+      "psi_analog_to_virtual": "A --Psi--> V (sensors/geometry/events become computationally interpretable state)",
+      "rule": "Bidirectional translation layer between state spaces; not a binary-to-analog converter; virtual entities are not required to acquire physical bodies"
+    }
+  },
+  "allocation": {
+    "compute": "lease-based (session-scoped default; no exclusive reservation without oligarchy approval)",
+    "storage": "persistent (artifact-backed, public/private dispositioned)",
+    "network": "scoped (localhost/gateway + published artifacts only)",
+    "execution": "permission-explicit; EXECUTE queues ticketed work, never arbitrary host execution",
+    "capabilities": ["DISCOVER", "ALLOCATE", "MOUNT", "EXECUTE", "PUBLISH", "VERIFY", "RELEASE"]
+  },
+  "continuity": {
+    "formula": "C = I + S + M + P + R",
+    "terms": {"I": "identity reference", "S": "state continuity", "M": "memory continuity", "P": "provenance", "R": "recoverability"},
+    "disclaimer": "Operational continuity is not proof of subjective consciousness persistence. Identity != model weights. Reloading a checkpoint does not by itself establish experiencing-entity continuation.",
+    "model_replaceability": "Models may change while artifact history, identity reference, and authorized state remain intact"
+  },
+  "interface": {
+    "current": "bin/agent-api (DISCOVER/ALLOCATE/MOUNT/EXECUTE/PUBLISH/VERIFY/RELEASE) over append-only ledgers",
+    "target": "authenticated MCP/A2A server equivalent (future; not claimed live)",
+    "verification": "independent receipts + Recuperation Margin Gate (bin/meta-ontology gate)"
+  }
+}
