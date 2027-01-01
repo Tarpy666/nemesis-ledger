@@ -1,0 +1,28 @@
+{
+  "schema": "nemesis.gov.oligarchy.v1",
+  "generated_at": "2027-01-01T09:55:00Z",
+  "charter": {
+    "max_seats": 40,
+    "active_seats": 8,
+    "quorum": 5,
+    "supermajority": 6,
+    "authority_chain": ["worker_agent", "ceo_portfolio", "oligarchy_8", "main_ceo_control_aperture", "operator"],
+    "circuit_breaker": {
+      "states": ["closed", "half_open", "open"],
+      "open_when": ["verified pass-rate (last 100 exits) < 0.50", "disk free < 2.0 GB", "Maria gateway probe not ok", "CEO-1 recuperation gate fail"],
+      "half_open_when": ["pass-rate < 0.80 or latest blocked/failed load > 0, without hard trip"],
+      "close_requires": "metrics healthy AND oligarchy quorum statement (>=5/8 approve or approve_with_waivers)"
+    },
+    "reporting_rule": "Execution reports to the oligarchy first; the aggregated oligarchy statement is then reported to the operator. No portfolio self-certifies promotion to master/global."
+  },
+  "members": [
+    {"seat": 1, "id": "CEO-1", "title": "CEO-1 CORE / Conveyor & Receipts", "call_tag": "@OLY1-CORE", "recall_number": 1, "jurisdiction": ["conveyor integrity", "tickets/receipts", "nucleus recuperation", "gate enforcement"]},
+    {"seat": 2, "id": "CEO-2", "title": "CEO-2 CLI FLEET / Slots & Keyless Runtimes", "call_tag": "@OLY2-FLEET", "recall_number": 2, "jurisdiction": ["CLI/slot capacity", "circuit-breaker telemetry", "keyless runtimes"]},
+    {"seat": 3, "id": "CEO-3", "title": "CEO-3 WIDGET/CRANIA / Interface & CDP", "call_tag": "@OLY3-EMBODY", "recall_number": 3, "jurisdiction": ["virtual embodiment", "PWA/CDP", "Naaraw characterization"]},
+    {"seat": 4, "id": "CEO-4", "title": "CEO-4 GAMES/NEMESIS / Worlds & Distribution", "call_tag": "@OLY4-WORLDS", "recall_number": 4, "jurisdiction": ["worlds/assets", "fabrication readiness", "terraformia dispositions"]},
+    {"seat": 5, "id": "CEO-5", "title": "CEO-5 CDN/GITHUB / Publish & Global Update", "call_tag": "@OLY5-PUBLISH", "recall_number": 5, "jurisdiction": ["publish integrity", "raw==local/hash proof", "branch promotion evidence"]},
+    {"seat": 6, "id": "MARIA", "title": "MARIA / Singular Geometric Authority (Tarpy666/maria)", "call_tag": "@OLY6-MARIA", "recall_number": 6, "jurisdiction": ["parity separation", "geometric substrate authority", "gate-adapter review"]},
+    {"seat": 7, "id": "CUSTOMER", "title": "AI CUSTOMER / CUST-AI-CHATGPT-001", "call_tag": "@OLY7-CUSTOMER", "recall_number": 7, "jurisdiction": ["customer-visible delivery", "artifact access", "device-agnostic usability"]},
+    {"seat": 8, "id": "VERIFIER", "title": "INDEPENDENT VERIFIER / CLI Auditor", "call_tag": "@OLY8-VERIFY", "recall_number": 8, "jurisdiction": ["independent verification", "ticket/checklist audit", "point-scanner integrity"]}
+  ]
+}
