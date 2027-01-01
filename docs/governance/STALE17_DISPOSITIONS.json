@@ -1,0 +1,231 @@
+{
+  "ts": "2027-01-01T19:09:40Z",
+  "wo": "WO-STALE17-001",
+  "ticket": "TKT-2fd9e39d2f861855",
+  "count": 17,
+  "dispositions": [
+    {
+      "id": "S7-NMS-INFRA-001",
+      "prior_state": "failed",
+      "disposition": "superseded_verified",
+      "resolution_wo": "S7-NMS-INFRA-001-RES001",
+      "resolution_ticket": "TKT-93d6adb6c3523e9f",
+      "evidence": {
+        "manifest_wo": "S7-NMS-INFRA-002",
+        "found_count": 56,
+        "hashed_count": 25,
+        "artifact": "session_audit/ui/nms-source-manifest.json"
+      }
+    },
+    {
+      "id": "S11-CLEANUP-001",
+      "prior_state": "failed",
+      "disposition": "verified",
+      "resolution_wo": "S11-CLEANUP-001-RES001",
+      "resolution_ticket": "TKT-4cf4bcf64a863dd7",
+      "evidence": {
+        "deletable_candidates": [],
+        "artifact": "session_audit/ui/disk-audit.json",
+        "note": "audit only; no deletions without approval"
+      }
+    },
+    {
+      "id": "S12-UPGRADES-001",
+      "prior_state": "failed",
+      "disposition": "verified_queue",
+      "resolution_wo": "S12-UPGRADES-001-RES001",
+      "resolution_ticket": "TKT-8dc2529470a3001f",
+      "evidence": {
+        "artifact": "session_audit/ui/debt-queue.json",
+        "items": 4
+      }
+    },
+    {
+      "id": "HYD-CONVEYOR-002",
+      "prior_state": "failed",
+      "disposition": "verified",
+      "resolution_wo": "HYD-CONVEYOR-002-RES001",
+      "resolution_ticket": "TKT-c99791fb4d268fdf",
+      "evidence": {
+        "conveyor_ok": true,
+        "deployments_lines": 19,
+        "artifact": "session_audit/hydra/conveyor-state.json"
+      }
+    },
+    {
+      "id": "S4-SHELL-HARDEN-002",
+      "prior_state": "blocked",
+      "disposition": "blocked_confirmed",
+      "resolution_wo": null,
+      "evidence": {
+        "review_verdict": "changes-requested",
+        "required_proof": [
+          "DOM root-cause dump incl ::before/::after + matched rule",
+          "observer callback count 10s idle/streaming + CPU",
+          "style survival across React re-render/SPA nav",
+          "surface matrix 18923 + 9667 iframe",
+          "curl -I CSP/content-type",
+          "contrast check"
+        ],
+        "note": "9667 down at triage; DOM/observer/style proofs incomplete"
+      }
+    },
+    {
+      "id": "HYD-CONVEYOR-003",
+      "prior_state": "failed",
+      "disposition": "verified",
+      "resolution_wo": "HYD-CONVEYOR-003-RES001",
+      "resolution_ticket": "TKT-a19d37dff999b41e",
+      "evidence": {
+        "conveyor_ok": true,
+        "deployments_lines": 19,
+        "artifact": "session_audit/hydra/conveyor-state.json"
+      }
+    },
+    {
+      "id": "S4-SHELL-HARDEN-003",
+      "prior_state": "failed",
+      "disposition": "blocked_confirmed_triage",
+      "resolution_wo": "S4-SHELL-HARDEN-003-RES001",
+      "resolution_ticket": "TKT-0fa11cd8d88ccdb2",
+      "evidence": {
+        "review_verdict": "changes-requested",
+        "required_proof": [
+          "DOM root-cause dump incl ::before/::after + matched rule",
+          "observer callback count 10s idle/streaming + CPU",
+          "style survival across React re-render/SPA nav",
+          "surface matrix 18923 + 9667 iframe",
+          "curl -I CSP/content-type",
+          "contrast check"
+        ],
+        "note": "9667 alt surface down at triage; live DOM/observer proofs incomplete"
+      }
+    },
+    {
+      "id": "S12-UPGRADES-002",
+      "prior_state": "failed",
+      "disposition": "verified",
+      "resolution_wo": "S12-UPGRADES-002-RES001",
+      "resolution_ticket": "TKT-9b1d7cf158e4d28a",
+      "evidence": {
+        "node_check_rc": 0,
+        "no_permanent_stop": true,
+        "backoff_present": true,
+        "artifact": "session_audit/ui/bus-pushstop-fix.json"
+      }
+    },
+    {
+      "id": "S11-CLEANUP-002",
+      "prior_state": "failed",
+      "disposition": "verified",
+      "resolution_wo": "S11-CLEANUP-002-RES001",
+      "resolution_ticket": "TKT-d85fb1da0265e2f9",
+      "evidence": {
+        "deletable_candidates": [],
+        "artifact": "session_audit/ui/disk-audit.json"
+      }
+    },
+    {
+      "id": "COMPRESS-PCODE-001",
+      "prior_state": "failed",
+      "disposition": "blocked_confirmed_triage",
+      "resolution_wo": "COMPRESS-PCODE-001-RES001",
+      "resolution_ticket": "TKT-5e9fd4862d3d16c1",
+      "evidence": {
+        "manifest_status": "blocked-native-build-arch",
+        "ratio": null,
+        "decompile_bytes": 0,
+        "natives_present": false
+      }
+    },
+    {
+      "id": "COMPRESS-PCODE-002",
+      "prior_state": "failed",
+      "disposition": "blocked_confirmed_triage",
+      "resolution_wo": "COMPRESS-PCODE-002-RES001",
+      "resolution_ticket": "TKT-b776fa1665e3e07e",
+      "evidence": {
+        "natives_present": false,
+        "manifest_status": "blocked-native-build-arch"
+      }
+    },
+    {
+      "id": "S12-UPGRADES-003",
+      "prior_state": "failed",
+      "disposition": "verified",
+      "resolution_wo": "S12-UPGRADES-003-RES001",
+      "resolution_ticket": "TKT-08b6b32d44214ef5",
+      "evidence": {
+        "node_check_rc": 0,
+        "no_permanent_stop": true,
+        "backoff_present": true,
+        "artifact": "session_audit/ui/bus-pushstop-fix.json"
+      }
+    },
+    {
+      "id": "S12-UPGRADES-004",
+      "prior_state": "failed",
+      "disposition": "partial_verified",
+      "resolution_wo": "S12-UPGRADES-004-RES001",
+      "resolution_ticket": "TKT-46d54c0d8acd520c",
+      "evidence": {
+        "diet256_skate_count": 8,
+        "texture_verdict": "lost",
+        "artifact": "session_audit/ui/texture-diet-stagger.json"
+      }
+    },
+    {
+      "id": "S6-AR-VR-002",
+      "prior_state": "failed",
+      "disposition": "verified",
+      "resolution_wo": "S6-AR-VR-002-RES001",
+      "resolution_ticket": "TKT-8115e43afbd45c61",
+      "evidence": {
+        "plain2d": {
+          "18923": 0,
+          "9667": 0,
+          "definition": "button/[role=button]/a[href] without GLB/canvas/asset decoration"
+        },
+        "exceptions": 2,
+        "artifact": "session_audit/ui/button-depth-audit.json"
+      }
+    },
+    {
+      "id": "S12-UPGRADES-005",
+      "prior_state": "failed",
+      "disposition": "verified",
+      "resolution_wo": "S12-UPGRADES-005-RES001",
+      "resolution_ticket": "TKT-1841ae5fcae2fa44",
+      "evidence": {
+        "texture_verdict": "lost",
+        "samples": 2,
+        "artifact": "session_audit/ui/texture-diet-stagger.json"
+      }
+    },
+    {
+      "id": "COMPRESS-PCODE-003",
+      "prior_state": "blocked",
+      "disposition": "blocked_confirmed",
+      "resolution_wo": null,
+      "evidence": {
+        "natives_present": false,
+        "manifest_status": "blocked-native-build-arch",
+        "note": "arm64 decompiler natives missing; gradle build not run in this resolution window"
+      }
+    },
+    {
+      "id": "WO-AQ-004",
+      "prior_state": "blocked",
+      "disposition": "verified",
+      "resolution_wo": "WO-AQ-004",
+      "resolution_ticket": "TKT-14d5bcf458c62803",
+      "evidence": {
+        "bench_report_corpora": 3,
+        "rerun_single_tensor_rc": 0,
+        "rerun_aaq_bytes": 29757894,
+        "rerun_direct_baseline_bytes": 28327452,
+        "note": "existing report verdict honest: AAQ does not beat direct baseline where measured; p3pluc1 source is mxfp4 sample not GGUF; parser u32 failure superseded by v3 u64 fix (single-tensor bench passes)"
+      }
+    }
+  ]
+}
