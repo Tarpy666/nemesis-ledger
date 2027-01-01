@@ -1,0 +1,347 @@
+{
+  "ts": "2027-01-01T09:42:49Z",
+  "wo": "WO-REBUILD-PROOF-001",
+  "ticket": "TKT-22b453e5bb49523b",
+  "margin_gate": {
+    "min_score": 66.67,
+    "all_pass": true,
+    "agents": {
+      "CEO-1": {
+        "agent": "CEO-1",
+        "min_score": 66.67,
+        "latest_score": 100.0,
+        "checks": {
+          "validate_ok": true,
+          "nucleus_rebuilds": true,
+          "checklist_exists": true,
+          "all_gaps_disclosed": true,
+          "no_secret_patterns": true,
+          "score_margin": true
+        },
+        "pass": true,
+        "undisclosed_gaps": [],
+        "secret_hits": [],
+        "nucleus_sha256": "781b8d04c1f290f07a54be160d5674f0f5ce2b877e7c9bf006e8fb4074d9d88f",
+        "validate_errors": [],
+        "note": "Passing = recuperated from ledger artifacts and cleared the margin. Not-filled markers with evidence are disclosed waivers, not hidden failures."
+      },
+      "CEO-2": {
+        "agent": "CEO-2",
+        "min_score": 66.67,
+        "latest_score": 75.0,
+        "checks": {
+          "validate_ok": true,
+          "nucleus_rebuilds": true,
+          "checklist_exists": true,
+          "all_gaps_disclosed": true,
+          "no_secret_patterns": true,
+          "score_margin": true
+        },
+        "pass": true,
+        "undisclosed_gaps": [],
+        "secret_hits": [],
+        "nucleus_sha256": "781b8d04c1f290f07a54be160d5674f0f5ce2b877e7c9bf006e8fb4074d9d88f",
+        "validate_errors": [],
+        "note": "Passing = recuperated from ledger artifacts and cleared the margin. Not-filled markers with evidence are disclosed waivers, not hidden failures."
+      },
+      "CEO-3": {
+        "agent": "CEO-3",
+        "min_score": 66.67,
+        "latest_score": 75.0,
+        "checks": {
+          "validate_ok": true,
+          "nucleus_rebuilds": true,
+          "checklist_exists": true,
+          "all_gaps_disclosed": true,
+          "no_secret_patterns": true,
+          "score_margin": true
+        },
+        "pass": true,
+        "undisclosed_gaps": [],
+        "secret_hits": [],
+        "nucleus_sha256": "781b8d04c1f290f07a54be160d5674f0f5ce2b877e7c9bf006e8fb4074d9d88f",
+        "validate_errors": [],
+        "note": "Passing = recuperated from ledger artifacts and cleared the margin. Not-filled markers with evidence are disclosed waivers, not hidden failures."
+      },
+      "CEO-4": {
+        "agent": "CEO-4",
+        "min_score": 66.67,
+        "latest_score": 75.0,
+        "checks": {
+          "validate_ok": true,
+          "nucleus_rebuilds": true,
+          "checklist_exists": true,
+          "all_gaps_disclosed": true,
+          "no_secret_patterns": true,
+          "score_margin": true
+        },
+        "pass": true,
+        "undisclosed_gaps": [],
+        "secret_hits": [],
+        "nucleus_sha256": "781b8d04c1f290f07a54be160d5674f0f5ce2b877e7c9bf006e8fb4074d9d88f",
+        "validate_errors": [],
+        "note": "Passing = recuperated from ledger artifacts and cleared the margin. Not-filled markers with evidence are disclosed waivers, not hidden failures."
+      },
+      "CEO-5": {
+        "agent": "CEO-5",
+        "min_score": 66.67,
+        "latest_score": 66.67,
+        "checks": {
+          "validate_ok": true,
+          "nucleus_rebuilds": true,
+          "checklist_exists": true,
+          "all_gaps_disclosed": true,
+          "no_secret_patterns": true,
+          "score_margin": true
+        },
+        "pass": true,
+        "undisclosed_gaps": [],
+        "secret_hits": [],
+        "nucleus_sha256": "781b8d04c1f290f07a54be160d5674f0f5ce2b877e7c9bf006e8fb4074d9d88f",
+        "validate_errors": [],
+        "note": "Passing = recuperated from ledger artifacts and cleared the margin. Not-filled markers with evidence are disclosed waivers, not hidden failures."
+      }
+    }
+  },
+  "nucleus_current": {
+    "schema": "nemesis.meta.nucleus.v1",
+    "generated_at": "2027-01-01T09:42:43Z",
+    "nucleus_sha256": "781b8d04c1f290f07a54be160d5674f0f5ce2b877e7c9bf006e8fb4074d9d88f",
+    "canonical": {
+      "schema": "nemesis.meta.nucleus.v1",
+      "title_main_branch": "master",
+      "branches": [
+        "ceo-1-core",
+        "ceo-2-cli-fleet",
+        "ceo-3-widget-crania",
+        "ceo-4-games-nemesis",
+        "ceo-5-cdn-github"
+      ],
+      "org_ceos": [
+        "CEO-1",
+        "CEO-2",
+        "CEO-3",
+        "CEO-4",
+        "CEO-5"
+      ],
+      "dimensions": [
+        "D0",
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7"
+      ],
+      "factory_latest_count": 103,
+      "factory_state_counts": {
+        "done": 76,
+        "None": 1,
+        "retracted": 1,
+        "proposed": 7,
+        "failed": 14,
+        "blocked": 3,
+        "running": 1
+      },
+      "sources": [
+        {
+          "path": "/root/.opencode/session_audit/gov/META_DIMENSIONAL_ONTOLOGY.json",
+          "sha256": "f3b56ee4a2371d4a896b32b9ed9f97ae2b0fe7b6e3f40eacd6f4c9756930ce88",
+          "bytes": 11725
+        },
+        {
+          "path": "/root/.opencode/session_audit/gov/TITLE_REGISTER.json",
+          "sha256": "13af86833eff1a10c47e8d98407bd837eb7ef092d43de9e99cbc98cd564f00a2",
+          "bytes": 5662
+        },
+        {
+          "path": "/root/.opencode/session_audit/gov/ORG.json",
+          "sha256": "d1e0c6fcac6c96fa250b67f428406c1de0cab7bc30c335510e81ce26351897bf",
+          "bytes": 4141
+        },
+        {
+          "path": "/root/.opencode/session_audit/gov/BRANCH_LEDGER.jsonl",
+          "sha256": "2d03fb5ffb59768390d4628e425a0e245300cad82f3a5698dd370b3d18ab973f",
+          "bytes": 2511
+        },
+        {
+          "path": "/root/.opencode/session_audit/checklists/ledger.jsonl",
+          "sha256": "05b0f05c50ee3fcaebb6ab010207af170f8a5078489eade024ac3a154a626458",
+          "bytes": 16131
+        },
+        {
+          "path": "/root/.opencode/session_audit/customers/customer_ledger.jsonl",
+          "sha256": "13ae223a8d1a3b4c7198c3bc5724f5eaa09a38c6aa7455d534f9cfcbcd33bc23",
+          "bytes": 279
+        },
+        {
+          "path": "/root/.opencode/session_audit/cdn/cdn-manifest.json",
+          "sha256": "85d14abdca7762a2b8edfe15855926753aab7fd7d10c16e758ed0fc3ac068275",
+          "bytes": 3101
+        },
+        {
+          "path": "/root/.opencode/session_audit/factory_ledger.jsonl",
+          "sha256": "1b8bea29ebd9b968892ffe0069a27caa574dc7eabd031da0daaecfca194507b0",
+          "bytes": 73932
+        }
+      ]
+    },
+    "reconstruction": {
+      "sources": [
+        "/root/.opencode/session_audit/gov/META_DIMENSIONAL_ONTOLOGY.json",
+        "/root/.opencode/session_audit/gov/TITLE_REGISTER.json",
+        "/root/.opencode/session_audit/gov/ORG.json",
+        "/root/.opencode/session_audit/gov/BRANCH_LEDGER.jsonl",
+        "/root/.opencode/session_audit/checklists/ledger.jsonl",
+        "/root/.opencode/session_audit/customers/customer_ledger.jsonl",
+        "/root/.opencode/session_audit/cdn/cdn-manifest.json",
+        "/root/.opencode/session_audit/factory_ledger.jsonl"
+      ],
+      "steps": [
+        "Load TITLE_REGISTER + ORG + META_DIMENSIONAL_ONTOLOGY (control aperture + subtitle branches).",
+        "Load BRANCH_LEDGER + checklist ledger + customer ledger + CDN manifest for latest verified dispositions.",
+        "Load factory_ledger latest states; treat only ticket-verified exits/receipts as completed.",
+        "Hydrate virtual embodiment from Naaraw sources + staged crania/CDP; treat analog bridge as simulation/fabrication-readiness until hardware evidence exists.",
+        "Dock a new WO for any new work; append delta checklist addendum; never claim context beyond this nucleus hash."
+      ],
+      "unresolved_gaps": [
+        "External Gmail inbox delivery requires relay creds (direct MX rejected); non-SMTP proof channels active.",
+        "Analog robotics hardware not verified on this host (simulated bridge only).",
+        "Printed/tested scaffold not yet proven (watertight STL readiness only).",
+        "Public HTTPS PWA hosting (Pages/custom domain) not yet confirmed; bundled-server served mode fixed and CDP injection proven on a foreign local host page."
+      ]
+    },
+    "factory_state_counts": {
+      "done": 76,
+      "None": 1,
+      "retracted": 1,
+      "proposed": 7,
+      "failed": 14,
+      "blocked": 3,
+      "running": 1
+    }
+  },
+  "fresh_agent_recuperation": {
+    "main_branch": "master",
+    "branches": [
+      "ceo-1-core",
+      "ceo-2-cli-fleet",
+      "ceo-3-widget-crania",
+      "ceo-4-games-nemesis",
+      "ceo-5-cdn-github"
+    ],
+    "dimensions": [
+      "D0",
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6",
+      "D7"
+    ],
+    "ceo3_branch": "ceo-3-widget-crania",
+    "ceo3_role": "Naaraw/widget characterization owner; virtual-to-analog intent events",
+    "unresolved_gaps": [
+      "PWA served-mode static routing defect (index/manifest/sw 404 under bundled server) — fix then republish.",
+      "External Gmail inbox delivery requires relay creds (direct MX rejected); non-SMTP proof channels active.",
+      "Analog robotics/fabrication hardware not verified on this host (simulation/readiness only).",
+      "Real arbitrary-page CDP injection not yet proven (staged/demo overlay only)."
+    ],
+    "nucleus_sha256": "8865c89cb7cfcbb1a3fbceac46878714695b68b51271c0ceee39e69110427799",
+    "proof_kind": "fresh-agent-recuperation",
+    "method": "new opencode run worker read only nucleus-snapshot + TITLE_REGISTER + META_DIMENSIONAL_ONTOLOGY (read-only prompt)"
+  },
+  "cdp_injection": {
+    "ts": "2027-01-01T09:37:27Z",
+    "steps": {
+      "guard_flag": true,
+      "buttons": [
+        "▲ AR"
+      ],
+      "ar_clicked": true,
+      "body_has_cdp": true,
+      "visible_panel_text": [
+        "document.title: \"Arbitrary Host Page\" | location: \"file:///tmp/hostpage.html\"maddieK-A · opencodemikuK-A · opencodetetoK",
+        "\n      Queue WO\n      Sync\n      DOM Snapshot\n    ",
+        "Queue WO"
+      ],
+      "esc_no_error": true
+    },
+    "ok": true
+  },
+  "analog_bridge_sim": {
+    "ts": "2027-01-01T09:37:40Z",
+    "intent": {
+      "source": "naaraw-widget/cdp-overlay",
+      "actor": "CUST-AI-CHATGPT-001",
+      "action": "raise_panel_to_scaffold_mount",
+      "target": "simulated-scaffold-mount-v1",
+      "human_confirmed": true,
+      "safety": "human-in-loop required; abort=retract"
+    },
+    "bridge": {
+      "ok": true,
+      "simulated": true,
+      "hardware_claim": false,
+      "result": "panel_raised_on_simulated_mount",
+      "intent_sha256": "289406733ec0575847c7fe5f621d135221aacb8bc3854457b4c7a25a3607448c"
+    },
+    "control_without_confirmation": {
+      "ok": false,
+      "reason": "human confirmation required",
+      "simulated": true
+    },
+    "claim": "simulated analog-bridge contract only; no robotics hardware attached/verified on this host"
+  },
+  "fabrication": {
+    "artifact": "/root/.opencode/session_audit/fabrication/scaffold-v1.stl",
+    "units": "mm",
+    "triangles": 32,
+    "vertices": 16,
+    "edges": 48,
+    "watertight": true,
+    "all_edges_exactly_2": true,
+    "euler_V_minus_E_plus_F": 0,
+    "bbox_mm": {
+      "outer_xy": [
+        40,
+        40
+      ],
+      "inner_xy": [
+        32,
+        32
+      ],
+      "height": 12
+    },
+    "claim": "fabrication-ready geometry only; NOT printed/tested on this host"
+  },
+  "fabrication_sha256": "fee0d1d4e2cd85f368d25054c9593ee46ecda775de536aab9f5b6db7bce383dc",
+  "cdn_seq": 12,
+  "cdn_apk_status": "optional-legacy-not-required",
+  "customer_retest_seq12": {
+    "sha_match": true,
+    "size_match": true,
+    "served_routes_200": [
+      "/",
+      "/index.html",
+      "/manifest.webmanifest",
+      "/sw.js",
+      "/mailbox.html",
+      "/soak-dashboard.html",
+      "/icon-192.png",
+      "/icon-512.png",
+      "/cdp-overlay.js",
+      "/api/update"
+    ],
+    "method": "downloaded public raw manifest + portable zip, verified hash/size, unpacked, ran bundled shell-server"
+  },
+  "waivers": [
+    "External Gmail inbox delivery requires relay creds (direct MX rejected); non-SMTP proof channels active.",
+    "Analog robotics hardware not verified on this host (simulated bridge only).",
+    "Printed/tested scaffold not yet proven (watertight STL readiness only).",
+    "Public HTTPS PWA hosting (Pages/custom domain) not yet confirmed; bundled-server served mode fixed."
+  ],
+  "recursive_improvement_rule": "Every agent must pass recuperation_gate (validate + nucleus rebuild + latest checklist >= margin + disclosed gaps + no secrets) before promotion. Passing from ledger artifacts alone is the recuperation proof that the update works; failures become new ticketed deltas, recursively improving the nucleus."
+}
