@@ -1,0 +1,40 @@
+{
+  "ts": "2027-01-01T09:46:53Z",
+  "method": "independent customer deployment verify: fetched public manifest+zip, verified sha256/size, unpacked portable zip, ran bundled shell-server.mjs on :7799, curled routes, ran meta-ontology gate",
+  "manifest": {
+    "build_seq": 12,
+    "apk_status": "optional-legacy-not-required",
+    "url": "https://raw.githubusercontent.com/Tarpy666/nemesis-ledger/master/cdn/cdn-manifest.json"
+  },
+  "zip": {
+    "expected_sha256": "91616361d1f0a68f0fd5b379b514359ee57bece2fca9626c3a2c22af6bd35fdf",
+    "got_sha256": "91616361d1f0a68f0fd5b379b514359ee57bece2fca9626c3a2c22af6bd35fdf",
+    "expected_size": 1862122,
+    "got_size": 1862122,
+    "sha_match": true,
+    "size_match": true
+  },
+  "routes": {
+    "/": 200,
+    "/index.html": 200,
+    "/manifest.webmanifest": 200,
+    "/sw.js": 200,
+    "/mailbox.html": 200,
+    "/icon-192.png": 200,
+    "/cdp-overlay.js": 200,
+    "/api/update": 200
+  },
+  "gate": {
+    "pass": true,
+    "latest_score": 100.0,
+    "checks": {
+      "validate_ok": true,
+      "nucleus_rebuilds": true,
+      "checklist_exists": true,
+      "all_gaps_disclosed": true,
+      "no_secret_patterns": true,
+      "score_margin": true
+    }
+  },
+  "verification_ok": true
+}
