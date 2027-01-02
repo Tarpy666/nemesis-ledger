@@ -1,0 +1,12 @@
+{
+  "item": "S4-SHELL-HARDEN-002 surface matrix attempt",
+  "18923_before": "200",
+  "alt_start_rc": 0,
+  "alt_start_tail": "opencode-alt-web: up on http://127.0.0.1:9667/ (pid 17498)",
+  "18923_http": "200",
+  "9667_http": "200",
+  "titles": {
+    "18923": "127.0.0.1",
+    "9667": "OpenCode"
+  }
+}
