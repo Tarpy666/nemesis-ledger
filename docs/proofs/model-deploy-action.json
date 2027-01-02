@@ -1,0 +1,25 @@
+{
+  "ts": "2027-01-02T15:07:44Z",
+  "in_response_to": {
+    "messenger_model": "opencode/iceman-free",
+    "correlation_id": "REQ-6f471eadb60e",
+    "via": [
+      "agent-api execute",
+      "maria board append"
+    ]
+  },
+  "executed_by": "orchestrator (muse-ember-1.1-free, this session)",
+  "unitary_verify": {
+    "ok": true,
+    "id": "smollm2-t1-quant8",
+    "aaq_sha256_match": true,
+    "inspect_ok": true,
+    "detail": "{\n  \"bits\": 8,\n  \"block\": 256,\n  \"compression\": \"zlib\",\n  \"created_by\": \"assoc-quant 1.1 (WO-AQ-002B)\",\n  \"created_with\": \"assoc-quant 1.1 (WO-AQ-002B)\",\n  \"format\": \"AAQ\",\n  \"format_version\": 3,\n  \"h"
+  },
+  "ceo1_gate": {
+    "pass": true,
+    "score": 100.0,
+    "nucleus_sha256": "11742b6f2ee9503f4e9ed354f42086dd8cf55238b2e1bac7ec921eefc5e12f24"
+  },
+  "verdict": "DEPLOYED+VERIFIED"
+}
