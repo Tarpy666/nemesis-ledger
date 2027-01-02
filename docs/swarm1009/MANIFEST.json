@@ -1,0 +1,31 @@
+{
+  "schema": "nemesis.swarm.registry1009.v1",
+  "generated_at": "2027-01-02T05:06:18Z",
+  "total": 1009,
+  "agents_sha256": "984b8d7ef19870106259e0df8d998aecb31276c8ec9bfb343461d19f9684f539",
+  "deployment": {
+    "model": "registry of addressable distinct agents; activation by bounded waves (36/wave) via crew/hatch conveyors",
+    "max_concurrent": 36,
+    "memory_guard": "covenant/OOM: green MemAvailable>=20% full dispatch; yellow 12-20% local/template only; red <12% shed (pause model dispatch); swap>75% = yellow",
+    "task_breaker": "covenant mirror THRESHOLD=3 COOLDOWN=30s (per-dependency), governance breaker separate (point-scanner)",
+    "provenance_research": [
+      "A2A registry lease/heartbeat + capability discovery (a2a-lib/a2a-registry-server)",
+      "IETF Agent Directory soft-state registration/lookup (draft-jimenez-agent-directory-01)",
+      "Agent fleet admission/backpressure/bounded concurrency (Tian Pan 2026; Stanislav Cyang backpressure 2026)"
+    ]
+  },
+  "validation": {
+    "ok": true,
+    "errors": [],
+    "total": 1009,
+    "categories": {
+      "cli": 350,
+      "api": 250,
+      "web": 180,
+      "deploy": 120,
+      "verify": 59,
+      "build": 50
+    },
+    "waves": 29
+  }
+}
