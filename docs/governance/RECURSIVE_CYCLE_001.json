@@ -1,0 +1,34 @@
+{
+  "ts": "2027-01-02T15:27:42Z",
+  "cycle": "RECURSIVE-IMPROVEMENT-001",
+  "switch_marker": "[[SELF-PROMPT muse-orchestrator ses_d7d9b848effeCnq1Xad92N6sbM 20270102]]",
+  "switch_message_id": "msg_2d7032829001F21dCfoHpUgeWn",
+  "steps": {
+    "gate": {
+      "rc": 0,
+      "pass": true,
+      "score": 100.0
+    },
+    "scanner": {
+      "rc": 0,
+      "new_events": 2,
+      "circuit": "half_open",
+      "bad_latest": 2
+    },
+    "crew": {
+      "rc": 0,
+      "tail": "{\"ok\": true, \"due\": 0, \"skipped\": 36, \"allocation\": {\"total_assets\": 1162, \"distinct_hex_ids\": 677, \"total_bytes\": 3408528116, \"distinct_active_bytes\": 1764370326, \"dedup_saved_bytes\": 1644157790, \"duplicate_entries\": 48"
+    },
+    "jigsaw": {
+      "rc": 0,
+      "rows": 1394,
+      "sessions": 200
+    }
+  },
+  "next_work_queue": [
+    "S4-SHELL-HARDEN-002 live proofs (18923 up, 9667 down)",
+    "COMPRESS-PCODE-003 arm64 natives build",
+    "Gmail relay creds (config)",
+    "Public HTTPS PWA hosting (tunnel/Pages decision)"
+  ]
+}
