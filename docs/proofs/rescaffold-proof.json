@@ -1,0 +1,113 @@
+{
+  "ts": "2027-01-02T15:16:11Z",
+  "wo": "WO-RESCAFFOLD-001",
+  "ticket": "TKT-870287a22716cb40",
+  "quarantine_dir": "/tmp/opencode/quarantine-cdn-20270102T151154Z",
+  "quarantined_files": [
+    "freebuff-scaffold.tar.gz",
+    "hexreg.tar.gz",
+    "keyless.tar.gz",
+    "lillucira-bundle.tar.gz",
+    "lillucira-portable.zip",
+    "tri-calc-engine.tar.gz"
+  ],
+  "downloaded_seq": 12,
+  "download_all_sha_match": true,
+  "downloads": [
+    {
+      "name": "nemesis-nms.tar.gz",
+      "expected_sha256": "607373e505a6709fa03cec69ec75c3b0d9538f629b77440ef5147bc6613baad2",
+      "got_sha256": "607373e505a6709fa03cec69ec75c3b0d9538f629b77440ef5147bc6613baad2",
+      "sha_match": true,
+      "expected_size": 150998,
+      "got_size": 150998,
+      "size_match": true
+    },
+    {
+      "name": "lillucira-bundle.tar.gz",
+      "expected_sha256": "8b33e5cf355f7a5e7e2d6342e5426d18c9de4ecf94bef8ebda0fc27b015a17c2",
+      "got_sha256": "8b33e5cf355f7a5e7e2d6342e5426d18c9de4ecf94bef8ebda0fc27b015a17c2",
+      "sha_match": true,
+      "expected_size": 14314983,
+      "got_size": 14314983,
+      "size_match": true
+    },
+    {
+      "name": "lillucira-portable.zip",
+      "expected_sha256": "91616361d1f0a68f0fd5b379b514359ee57bece2fca9626c3a2c22af6bd35fdf",
+      "got_sha256": "91616361d1f0a68f0fd5b379b514359ee57bece2fca9626c3a2c22af6bd35fdf",
+      "sha_match": true,
+      "expected_size": 1862122,
+      "got_size": 1862122,
+      "size_match": true
+    },
+    {
+      "name": "tri-calc-engine.tar.gz",
+      "expected_sha256": "b11d1d0f59302a99dec9c22b280727d5ad76e5c157e92ac1ff8b2221448cf276",
+      "got_sha256": "b11d1d0f59302a99dec9c22b280727d5ad76e5c157e92ac1ff8b2221448cf276",
+      "sha_match": true,
+      "expected_size": 7231,
+      "got_size": 7231,
+      "size_match": true
+    },
+    {
+      "name": "freebuff-scaffold.tar.gz",
+      "expected_sha256": "f0e454f9609fef4f2b4fd17fc5b44957b21fe4972fe25477e86fed4a2ffa9413",
+      "got_sha256": "f0e454f9609fef4f2b4fd17fc5b44957b21fe4972fe25477e86fed4a2ffa9413",
+      "sha_match": true,
+      "expected_size": 120035,
+      "got_size": 120035,
+      "size_match": true
+    },
+    {
+      "name": "keyless.tar.gz",
+      "expected_sha256": "8c1578e5534ac9003552b657ce149644c7f9459841188426db6f7c8a24ae9dc4",
+      "got_sha256": "8c1578e5534ac9003552b657ce149644c7f9459841188426db6f7c8a24ae9dc4",
+      "sha_match": true,
+      "expected_size": 43261,
+      "got_size": 43261,
+      "size_match": true
+    },
+    {
+      "name": "hexreg.tar.gz",
+      "expected_sha256": "e7d2784984c031537eaa5853f96335e2e725b483960f397fd112e4ae558c7227",
+      "got_sha256": "e7d2784984c031537eaa5853f96335e2e725b483960f397fd112e4ae558c7227",
+      "sha_match": true,
+      "expected_size": 77769,
+      "got_size": 77769,
+      "size_match": true
+    },
+    {
+      "name": "tri-calc.html",
+      "expected_sha256": "576efe73e1ae9e643f8d62b48ddc0f1c0994c929592a39c18b9946fcd58580f0",
+      "got_sha256": "576efe73e1ae9e643f8d62b48ddc0f1c0994c929592a39c18b9946fcd58580f0",
+      "sha_match": true,
+      "expected_size": 16731,
+      "got_size": 16731,
+      "size_match": true
+    },
+    {
+      "name": "tri-calc-WHITEPAPER.md",
+      "expected_sha256": "86adfe83c568dc9f4c503d14bedf034c8a8ab7edef08f8bf57cae20ca4c865c1",
+      "got_sha256": "86adfe83c568dc9f4c503d14bedf034c8a8ab7edef08f8bf57cae20ca4c865c1",
+      "sha_match": true,
+      "expected_size": 7612,
+      "got_size": 7612,
+      "size_match": true
+    },
+    {
+      "name": "tri-calc-OPCODE_SPEC.md",
+      "expected_sha256": "258e2e1a33a24f672106032921af875514dacef896bd285e920dd885664d02eb",
+      "got_sha256": "258e2e1a33a24f672106032921af875514dacef896bd285e920dd885664d02eb",
+      "sha_match": true,
+      "expected_size": 10649,
+      "got_size": 10649,
+      "size_match": true
+    }
+  ],
+  "served_routes_all_200": true,
+  "served_routes_note": "seq12 portable (pre-landing) served / /index.html /manifest.webmanifest /sw.js /mailbox.html /soak-dashboard.html /icon-512.png all 200; /landing.html 404 in seq12 zip (landing added after seq12) — fixed by seq13 regen",
+  "regen_seq": 13,
+  "itinerary": "session_audit/gov/RECURSIVE_ITINERARY.md",
+  "verdict": "RESCAFFOLD_PROVEN"
+}
