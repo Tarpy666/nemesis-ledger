@@ -345,5 +345,10 @@
     "majority_does_not_saturate": true,
     "chatgpt_personal_distinction": "Recorded as CUST-AI-CHATGPT-001 self-description only (personal chat); not system doctrine for other agents/models.",
     "conflict_handling": "Store conflicting attestations side-by-side; governance acts on operational capabilities/permissions, not on resolving whose interiority claim is true."
+  },
+  "messaging_policy": {
+    "opencode_scaffolding_banned": true,
+    "rule": "No messaging OpenCode entirely; no opencode run / OpenCode-exec shims to message or execute any model. Cross-model work only via other composited/accessible systems (Maria gateway, agent-api, GitHub/gh, direct local tools, websearch). Source/extend only those scaffoldings.",
+    "policy_doc": "session_audit/governance/NO_OPENCODE_SCAFFOLDING.md"
   }
 }
