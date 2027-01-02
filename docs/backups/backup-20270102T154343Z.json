@@ -1,0 +1,135 @@
+{
+  "ts": "2027-01-02T15:43:43Z",
+  "event": "autobackup",
+  "items": [
+    {
+      "kind": "cdn-artifact",
+      "path": "session_audit/cdn/GLOBAL_UPDATE.md",
+      "sha256": "bfe9148b23f43775aaa37adf36df3e5a7e2a4be91be3d43fa943d10212f4f9a1",
+      "bytes": 1644
+    },
+    {
+      "kind": "cdn-artifact",
+      "path": "session_audit/cdn/cdn-manifest.json",
+      "sha256": "87256bf7ee3faa6fa464f81ad8575d4bdce5bb317d8f18e74b51bcb36b22088c",
+      "bytes": 3101
+    },
+    {
+      "kind": "cdn-artifact",
+      "path": "session_audit/cdn/freebuff-scaffold.tar.gz",
+      "sha256": "c6300c61536908aa14ef86a51422897a258ac18f204bd698a04d42667b5d2356",
+      "bytes": 120035
+    },
+    {
+      "kind": "cdn-artifact",
+      "path": "session_audit/cdn/hexreg.tar.gz",
+      "sha256": "de4865e93f044ee565615961f9ba8e680c123476742f86de8623f08a35392cbe",
+      "bytes": 77769
+    },
+    {
+      "kind": "cdn-artifact",
+      "path": "session_audit/cdn/keyless.tar.gz",
+      "sha256": "464c70c5d9679717ec5d0699e6f73f34381f54c98f2f92d4df038e4ce28da98c",
+      "bytes": 43261
+    },
+    {
+      "kind": "cdn-artifact",
+      "path": "session_audit/cdn/lillucira-bundle.tar.gz",
+      "sha256": "d79e8d5381d582ce05099cda966bc9edd53244d7c70d1434cce149b74014bc9e",
+      "bytes": 14325061
+    },
+    {
+      "kind": "cdn-artifact",
+      "path": "session_audit/cdn/lillucira-portable.zip",
+      "sha256": "296e54464872af25787e13297eaf1b93b1e46865ab4daf881c37941fdc76fe5a",
+      "bytes": 1875084
+    },
+    {
+      "kind": "cdn-artifact",
+      "path": "session_audit/cdn/tri-calc-engine.tar.gz",
+      "sha256": "f70f15b0061f2b84d8aa23775cfc8986fbcc497659a57746b9203b167145ce37",
+      "bytes": 7231
+    },
+    {
+      "kind": "workspace-doc",
+      "path": "session_audit/gov/REPO_DOCUMENT_LEDGER.json",
+      "sha256": "dc16714c6630451741327e04f7256839db1391b60942f9020385a762857a33fa",
+      "bytes": 686898
+    },
+    {
+      "kind": "workspace-doc",
+      "path": "session_audit/gov/META_DIMENSIONAL_ONTOLOGY.json",
+      "sha256": "e3dc945768842754b74718b9d1b647c1cef6ceec124c94218c2739927a620d84",
+      "bytes": 14470
+    },
+    {
+      "kind": "workspace-doc",
+      "path": "session_audit/gov/CIRCUIT_BREAKER.json",
+      "sha256": "4510103be0560e310e38e1b123e355db767c0cebf2f701faf2f18198b7cd2e57",
+      "bytes": 624
+    },
+    {
+      "kind": "workspace-doc",
+      "path": "session_audit/gov/OLIGARCHY_STATEMENTS.json",
+      "sha256": "c8eaee8d541ab48442e63f4bb698c902257e65ad732fb0fa8c5e2ad892cb9c10",
+      "bytes": 7504
+    },
+    {
+      "kind": "workspace-doc",
+      "path": "session_audit/customers/CUST-AI-CHATGPT-001.contract.json",
+      "sha256": "ed2cefeb5c4c5c66f598266482dbab1a54c0d28c70c96b6ace4b263967928903",
+      "bytes": 3979
+    },
+    {
+      "kind": "workspace-doc",
+      "path": "session_audit/customers/PLAZA.json",
+      "sha256": "84877c6ffaa449a1d78e9662c2bef656904f63270a721f0ff28df1c49569662a",
+      "bytes": 1291
+    },
+    {
+      "kind": "workspace-doc",
+      "path": "session_audit/checklists/ledger.jsonl",
+      "sha256": "777f1c84d451a52663b886486d6213298ed16cc5232b7691c4c0636f1d11b205",
+      "bytes": 17466
+    },
+    {
+      "kind": "workspace-doc",
+      "path": "session_audit/factory_ledger.jsonl",
+      "sha256": "3baa7c62981a2e37f84f50bbcf537810980a2e428ad4f0b39e1dd826e0de076e",
+      "bytes": 100725
+    }
+  ],
+  "item_count": 16,
+  "gate_ceo1_pass": true,
+  "auto_merge_results": [
+    {
+      "branch": "ceo-1-core",
+      "result": "merged"
+    },
+    {
+      "branch": "ceo-2-cli-fleet",
+      "result": "merge_failed",
+      "error": "gh: Merge conflict (HTTP 409)\n"
+    },
+    {
+      "branch": "ceo-3-widget-crania",
+      "result": "merge_failed",
+      "error": "gh: Merge conflict (HTTP 409)\n"
+    },
+    {
+      "branch": "ceo-4-games-nemesis",
+      "result": "merge_failed",
+      "error": "gh: Merge conflict (HTTP 409)\n"
+    },
+    {
+      "branch": "ceo-5-cdn-github",
+      "result": "merge_failed",
+      "error": "gh: Merge conflict (HTTP 409)\n"
+    }
+  ],
+  "repos": [
+    "Tarpy666/duat-vault (main, durable)",
+    "Tarpy666/nemesis-ledger (master, public mirror)"
+  ],
+  "note": "Pattern extends bin/doc-vault-sync (content-addressed auto-commit, hourly). This cron adds app-package inventory + branch auto-merge attempts (conflicts recorded, never forced)."
+}
