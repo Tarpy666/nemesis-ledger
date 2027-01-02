@@ -1,0 +1,48 @@
+{
+  "ts": "2027-01-02T15:32:21Z",
+  "wo": "WO-REDEPLOY-ADDENDUM-001",
+  "next_redeployment_utc": "2027-01-02T15:36:00Z",
+  "next_redeployment_rule": "next */6 ceo-session-6min bucket boundary (UTC)",
+  "kilo_probe": {
+    "rc": 0,
+    "tail": "  \"rc\": 0,\n  \"artifact\": \"session_audit/router/kilo_probe_count.txt\",\n  \"artifact_ok\": false,\n  \"detail\": {},\n  \"expected\": {\n    \"db_sessions\": 714,\n    \"executed\": 564\n  },\n  \"callback\": {\n    \"walkie_rc\": 0,\n    \"verbatim_file\": \"/root/.opencode/session_audit/router/kilo_verbatim_last.txt\"\n  }\n}\n"
+  },
+  "kilo_verbatim": "KILO CALLBACK probe_ok=False count_file=None db_sessions=714 rc=0",
+  "maria_status": {
+    "live": "configured_gateway_ok",
+    "gateway_url": "http://127.0.0.1:8799",
+    "inbox_count": 23
+  },
+  "maria_verbatim": "MARIA-VERBATIM: (=^..^=) <3 [M@R!A] ts=2027-01-02T15:27:55Z inbox=queued msg=RECURSIVE CYCLE 001: self-prompt switch posted+readback msg_2d7032829001F21dCfoHpUgeWn; gate CEO1 pass100; scanner +2 ha",
+  "ceo_loop_supervise_state": {
+    "last_heartbeat": 1798424921.5339057,
+    "last_cycle": "2026-12-28T02:28:50Z",
+    "tandem_seen": 262
+  },
+  "agent_api_verify": {
+    "customer_id": "CUST-AI-CHATGPT-001",
+    "active_leases": 1,
+    "gate": {
+      "pass": true,
+      "score": 100.0,
+      "nucleus_sha256": "d5351f3b0c6e3a64c5c0d81d1e0311187d43a6cb459ab208df84b4d1316fa75b"
+    }
+  },
+  "circuit": {
+    "state": "half_open",
+    "metrics": {
+      "pass_rate_last100": 0.96,
+      "exits_considered": 100,
+      "bad_latest": 2,
+      "bad_latest_ids_sample": [
+        "S4-SHELL-HARDEN-002",
+        "COMPRESS-PCODE-003"
+      ],
+      "disk_gb_free": 4.618,
+      "maria_gateway_ok": true,
+      "ceo1_gate_ok": true,
+      "oligarchy_approvals": 8
+    }
+  },
+  "tandem_understanding": "Kilo/Maria/CEO-loop/agent-api/scanner harnesses read back live; each knows itinerary (cadences in RECURSIVE_ITINERARY.md) and its role in monkey chain. Kilo probe result recorded honestly incl. failure/quota if any."
+}
