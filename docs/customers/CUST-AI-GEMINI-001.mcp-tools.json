@@ -1,0 +1,63 @@
+{
+  "schema": "nemesis.customer.mcp_tools.v1",
+  "customer_id": "CUST-AI-GEMINI-001",
+  "transport_status": "schema-published; invocation via bin/agent-api CLI and agent-api HTTP (127.0.0.1:9996, proxied at :6660/__node__/9996/). Native MCP JSON-RPC server is the declared target and is NOT claimed live. Auth: Bearer/X-Agent-Key (session_audit/vault/agent_api.env; never published).",
+  "tools": [
+    {
+      "name": "nemesis_discover",
+      "description": "DISCOVER: customer-safe resource view (slots, hexreg assets, hatches, crania, CDN seq/apk status, capabilities). Maps to: agent-api discover | GET /agent/CUST-AI-GEMINI-001/resources",
+      "inputSchema": { "type": "object", "properties": {} }
+    },
+    {
+      "name": "nemesis_allocate",
+      "description": "ALLOCATE: session-scoped virtual lease (persistent storage, on-demand compute). Exclusive reservation requires oligarchy supermajority; physical actuation opt-in. Maps to: agent-api allocate | POST /agent/CUST-AI-GEMINI-001/allocate",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "mode": { "type": "string", "enum": ["virtual", "analog"], "default": "virtual" },
+          "compute": { "type": "string", "default": "on_demand" },
+          "hours": { "type": "integer", "default": 24 },
+          "physical": { "type": "boolean", "default": false },
+          "exclusive": { "type": "boolean", "default": false }
+        }
+      }
+    },
+    {
+      "name": "nemesis_mount",
+      "description": "MOUNT: return this customer's contract + recent ledger history. Maps to: agent-api mount | GET /agent/CUST-AI-GEMINI-001/contract, GET /agent/CUST-AI-GEMINI-001/receipts",
+      "inputSchema": { "type": "object", "properties": {} }
+    },
+    {
+      "name": "nemesis_execute",
+      "description": "EXECUTE: queue-only. Execution happens via docked WO + CLI lanes with verified Gate 01-04 receipts; never arbitrary host execution. Maps to: agent-api execute <request> | POST /agent/CUST-AI-GEMINI-001/execute",
+      "inputSchema": {
+        "type": "object",
+        "required": ["request"],
+        "properties": { "request": { "type": "string", "maxLength": 500 } }
+      }
+    },
+    {
+      "name": "nemesis_publish",
+      "description": "PUBLISH: record artifact sha256+bytes in the customer ledger. Maps to: agent-api publish --artifact <path>",
+      "inputSchema": {
+        "type": "object",
+        "required": ["artifact"],
+        "properties": { "artifact": { "type": "string" } }
+      }
+    },
+    {
+      "name": "nemesis_verify",
+      "description": "VERIFY: active leases + Recuperation Margin Gate (CEO-1) verdict. Maps to: agent-api verify",
+      "inputSchema": { "type": "object", "properties": {} }
+    },
+    {
+      "name": "nemesis_release",
+      "description": "RELEASE: release a lease by lease_id. Maps to: agent-api release --lease-id <id> | POST /agent/CUST-AI-GEMINI-001/release",
+      "inputSchema": {
+        "type": "object",
+        "required": ["lease_id"],
+        "properties": { "lease_id": { "type": "string" } }
+      }
+    }
+  ]
+}
