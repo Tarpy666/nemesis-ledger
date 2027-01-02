@@ -1,0 +1,49 @@
+{
+  "schema": "nemesis.swarm.meta2099.v1",
+  "generated_at": "2027-01-02T05:47:35Z",
+  "l1_nuclei": 1009,
+  "meta_per_nucleus": 2099,
+  "total_addressable_l2": 2117891,
+  "global_concurrent_cap": 36,
+  "governance": "CEO owners per nucleus; oligarchy (8/40) oversight; circuit breaker (governance scanner) gates activation waves; Maria gateway is the inter-agent communication route; point-scanner amends scores when meta agents execute ticketed work",
+  "index_head": "f3018c51a755101badce18564c1b96828ca954a7be616d3a37d1aaaee0d9b1cf",
+  "index_sha256": "0603475b7882ce4c7bca49fc12d9db1719abe8f97915d79aa55692e893f48dec",
+  "sample_nuclei": [
+    {
+      "nucleus_id": "AG-0001",
+      "atom_hex_id": "9b82ed97e8a0",
+      "call_tag": "@AG1009-CLI-0001-9B82",
+      "owner": "CEO-2",
+      "role": "cli",
+      "order_class": "EXEC",
+      "meta_count": 2099,
+      "ledger_shard": "nuclei/AG-0001.jsonl",
+      "dock_head": "37e608fccbae4836cbcf251c463075ca6026685bf2521e4feeeae2a2e522e72d",
+      "status": "docked_standby"
+    },
+    {
+      "nucleus_id": "AG-0002",
+      "atom_hex_id": "e94820d19f15",
+      "call_tag": "@AG1009-CLI-0002-E948",
+      "owner": "CEO-2",
+      "role": "cli",
+      "order_class": "EXEC",
+      "meta_count": 2099,
+      "ledger_shard": "nuclei/AG-0002.jsonl",
+      "dock_head": "960e883dc03f55b59ec63f0ee2465b391697fffbed35e3fcb91363961d15a973",
+      "status": "docked_standby"
+    },
+    {
+      "nucleus_id": "AG-1009",
+      "atom_hex_id": "df7037fa12b1",
+      "call_tag": "@AG1009-BLD-1009-DF70",
+      "owner": "CEO-1",
+      "role": "build",
+      "order_class": "FORGE",
+      "meta_count": 2099,
+      "ledger_shard": "nuclei/AG-1009.jsonl",
+      "dock_head": "f3018c51a755101badce18564c1b96828ca954a7be616d3a37d1aaaee0d9b1cf",
+      "status": "docked_standby"
+    }
+  ]
+}
