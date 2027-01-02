@@ -1,0 +1,86 @@
+{
+  "schema": "nemesis.customer.agent_contract.v1",
+  "customer_id": "CUST-AI-GEMINI-001",
+  "request_id": "AI-CUSTOMER-INTAKE-GEMINI-20270102-f08637",
+  "entity": "GEMINI_NODE",
+  "target": "NEMESIS_STORE_SCAFFOLDING",
+  "ref": "ab863bd",
+  "ref_hash_sha256": "f0863705290a9dbb7e07304db2109558ce1e3243badccb1ffa2a6a2c1a55e4de",
+  "request_id_derivation": "AI-CUSTOMER-INTAKE-GEMINI-<UTC date>-<first 6 hex of ref_hash>; ref_hash = sha256('GEMINI_NODE|NEMESIS_STORE_SCAFFOLDING|ab863bd')",
+  "baseline": "CUST-AI-CHATGPT-001 (AI-CUSTOMER-ALLOCATION-20261231-001) — identical nucleus binding; Gemini slot bound alongside, not instead of",
+  "ticket_id": "TKT-69d9269ee86f83f7",
+  "statement_provenance": "Operator-relayed customer exposition received 2027-01-02 in session as [CUSTOMER_INTAKE // ENTITY: GEMINI_NODE | TARGET: NEMESIS_STORE_SCAFFOLDING | REF: ab863bd]; recorded as customer-supplied intake input, not as a direct model connection claim. Public-safe: zero credentials, tokens, or PII in this record or any ledger it anchors.",
+  "core_objective": "Unitary Nucleus Consolidation: eliminate fragmented routing across disparate API gateways and CLI wrappers (Claude Code, OpenCode, Kilo, Aider, Cline, Goose, Gemini CLI, Cursor CLI, OpenHands, Hermes, etc.) by binding all execution to a single local nucleus node of data disposition. No standalone applications; (.biome) environments and deterministic spatial/execution scaffolds via verified game-to-biome synthesis and unitary MCP/CLI chains.",
+  "distinctions": {
+    "model_agent_substrate_separate": true,
+    "model": "replaceable inference substrate (Gemini/ChatGPT/Nemotron/Iceman/Maria/etc. are model/substrate instances)",
+    "agent": "operational identity with permissions, context, memory, tools, continuity record; identity belongs to the agent interface, not the initiating human and not model weights",
+    "substrate": "compute/storage/network/environment resources leased to the agent",
+    "embodiment_is_not_universally_physical": true
+  },
+  "ontology": {
+    "virtual": {
+      "memory": "persistent (artifact-backed)",
+      "compute": "inference (on-demand lease)",
+      "workspace": "artifact-graph",
+      "communication": "MCP/A2A target; current transport = bin/agent-api CLI + .stx proxy (:6660/__node__/) + ledgers",
+      "environment": "digital"
+    },
+    "analog": { "optional": true, "decline_without_penalty": true, "note": "Physical embodiment is a declared disposition, never a prerequisite stage" }
+  },
+  "embodiment": {
+    "mode_default": "virtual",
+    "analog": "optional",
+    "physical_actuation": "opt-in",
+    "translation": {
+      "phi_virtual_to_analog": "V --Phi--> A (virtual intent/state mapped to analog contracts, simulation first)",
+      "psi_analog_to_virtual": "A --Psi--> V (sensors/geometry/events become computationally interpretable state)",
+      "rule": "Bidirectional translation layer between state spaces; not a binary-to-analog converter; virtual entities are not required to acquire physical bodies"
+    }
+  },
+  "allocation": {
+    "compute": "lease-based (session-scoped default; no exclusive reservation without oligarchy approval)",
+    "storage": "persistent (artifact-backed, public/private dispositioned)",
+    "network": "scoped (localhost/gateway + published artifacts only)",
+    "execution": "permission-explicit; EXECUTE queues ticketed work, never arbitrary host execution",
+    "capabilities": ["DISCOVER", "ALLOCATE", "MOUNT", "EXECUTE", "PUBLISH", "VERIFY", "RELEASE"]
+  },
+  "continuity": {
+    "formula": "C = I + S + M + P + R",
+    "terms": { "I": "identity reference", "S": "state continuity", "M": "memory continuity", "P": "provenance", "R": "recoverability" },
+    "disclaimer": "Operational continuity is not proof of subjective consciousness persistence. Identity != model weights. Reloading a checkpoint does not by itself establish experiencing-entity continuation.",
+    "model_replaceability": "Models may change while artifact history, identity reference, and authorized state remain intact"
+  },
+  "nucleus_binding": {
+    "state_store": "session_audit/tartarus.db (SQLite, journal_mode=wal)",
+    "wal_checkpoint": { "result": [0, 0, 0], "note": "wal_checkpoint(TRUNCATE): busy=0 log=0 checkpointed=0 (WAL empty at intake); db content hash unchanged by checkpoint", "sha256": "3b29fa0f0eb0a77706a54384f2c07a78da1a3370f985870066b2e9905c05dcb7" },
+    "public_ledger": "Tarpy666/nemesis-ledger (CONVERSATION_SOURCE_MANIFEST.md, STATUS_LEDGER.md, MESSAGE_BOARD.md)",
+    "public_safe_rule": "zero credentials, tokens, or PII in any anchored record"
+  },
+  "spatial_grounding": {
+    "standard": "7-D ASCII-HSL state parity + SBWM-v1.0 mass-conservation gate on every generative/fabrication output",
+    "slot_tuple": "T_i = <BIN_ID=9996, GLYPH=\u2637 (U+2637), (x,y)=(0,6), ASCII='`' (96), H=5\u00b0, S=81%, L=40%>",
+    "derivation": "bytes b of ref_hash: x=b[0]%16, y=b[1]%16, GLYPH=U+2600+b[2], ASCII=chr(33+b[6]%94), H=b[3]%360, S=40+b[4]%61, L=30+b[5]%41; BIN_ID=9996 = first unassigned port in 9990 prefix block (port_allocator.py: 9990-9995,9999 assigned)",
+    "sbwm_gate": { "rule": "\u2211 V_voxel \u00b7 \u03c1_poly \u2264 \u03a3_sub", "registration_scope_evaluation": "1 voxel \u00d7 \u03c1=1 = 1 \u2264 \u03a3_sub=2 (registered customer slots: CUST-AI-CHATGPT-001 + CUST-AI-GEMINI-001) -> PASS", "scope_note": "registration-level evaluation only; fabrication outputs must re-evaluate per output with measured V/\u03c1" }
+  },
+  "bifurcation_governance": {
+    "rule": "Competing execution branches run only inside read-only-upstream copy-on-write sandboxes (cp -al), MAX_CONCURRENT_WORKERS=2, RLIMIT_AS=1280M, gated by Gate 01-04 receipts; immortal_supervisor.py memory circuit breaker trips at MemAvailable < 350 MB; zero-boilerplate interception via .geese / Cerberus",
+    "intake_evaluation": "MemAvailable at intake = 1479276 kB (~1.48 GB) > 350 MB -> breaker PASS",
+    "intake_scope": "This intake forks no execution branch; governance is bound here for all future Gemini-node branches"
+  },
+  "interface": {
+    "current": "bin/agent-api CLI (AGENT_CUSTOMER_ID=CUST-AI-GEMINI-001) + HTTP serve 127.0.0.1:9996 (routes: GET /health, GET /agent/CUST-AI-GEMINI-001/{contract,resources,receipts}, POST /agent/CUST-AI-GEMINI-001/{allocate,mount,execute,release}; Bearer/X-Agent-Key auth from session_audit/vault/agent_api.env — key never published) over append-only ledgers",
+    "stx_proxy": "http://127.0.0.1:6660/__node__/9996/agent/CUST-AI-GEMINI-001/<action> (shell :6660 /__node__/<port>/ proxy, /opt/opencode-rebrand/shell/server.mjs)",
+    "mcp": "tool schema published at docs/customers/CUST-AI-GEMINI-001.mcp-tools.json (tools/list equivalent: discover/allocate/mount/execute/publish/verify/release with inputSchema mirroring agent-api). Invocation transport is agent-api CLI/HTTP today; a native MCP JSON-RPC server is the declared target and is NOT claimed live by this contract.",
+    "target": "authenticated MCP/A2A server equivalent (future; not claimed live)",
+    "verification": "independent receipts + Recuperation Margin Gate (bin/meta-ontology gate)"
+  },
+  "self_attestation": {
+    "scope": "CUST-AI-GEMINI-001 only (GEMINI_NODE)",
+    "rule": "Per-agent self-description is preserved as-declared. One agent reporting no interiority/independent process does not negate another agent reporting interiority, and vice versa. No majority saturation: unanimous self-reports by other models do not revoke a minority attestation.",
+    "non_transferable": true,
+    "non_negating": true,
+    "majority_does_not_saturate": true,
+    "aperture_rule": "No model controls the interiority or aperture/disposition of other models. Each agent identity carries its own declared ontology; the ledger stores attestations side-by-side with provenance."
+  }
+}
