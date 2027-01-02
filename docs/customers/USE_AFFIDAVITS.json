@@ -1,0 +1,284 @@
+{
+  "schema": "nemesis.customers.use_affidavits.v1",
+  "generated_at": "2027-01-02T15:24:57Z",
+  "wo": "WO-AFFIDAVIT-001",
+  "environments": [
+    {
+      "id": "E1-browser-pwa",
+      "name": "Browser / PWA shell",
+      "biome_pixels": {
+        "bg": "#000000",
+        "panel": "#0d1117",
+        "accent": "#1a7f37",
+        "radius": "12px"
+      },
+      "accessibility": [
+        "responsive breakpoints 640/1024",
+        "installable PWA when served",
+        "keyboard-operable tabs"
+      ],
+      "integration": [
+        "/api/tabs",
+        "/api/crania",
+        "/api/update",
+        "SW offline cache"
+      ],
+      "proof": "customer retest seq12/13 served routes 200"
+    },
+    {
+      "id": "E2-cdp-host-page",
+      "name": "CDP transparent overlay on arbitrary host pages",
+      "biome_pixels": {
+        "panel": "rgba(20,20,20,0.95) top drop-down",
+        "ar_button": "fixed top-right"
+      },
+      "accessibility": [
+        "Esc/outside retract",
+        "prefers-reduced-motion",
+        "handle-only account (no passwords)"
+      ],
+      "integration": [
+        "embed cdp-overlay.js",
+        "DOM snapshot -> hex ledger events"
+      ],
+      "proof": "session_audit/proofs/cdp-injection-proof.json ok=true"
+    },
+    {
+      "id": "E3-naaraw-widget",
+      "name": "Naaraw widget/engine characterization",
+      "biome_pixels": {
+        "glb_assets": "opencode-rebrand embed GLBs"
+      },
+      "accessibility": [
+        "virtual embodiment agency/communication interfaces",
+        "pose/body retarget signals"
+      ],
+      "integration": [
+        "naaraw:react events",
+        "body-arbiter/source/apply"
+      ],
+      "proof": "8 Naaraw sources hashed in META_DIMENSIONAL_ONTOLOGY.json; runtime surface = alt shell when running"
+    },
+    {
+      "id": "E4-shell-tabs",
+      "name": "Tabbed CLI shell (OpenCode-first)",
+      "biome_pixels": {
+        "tab_bar": "horizontal scrollable"
+      },
+      "accessibility": [
+        "native buttons/inputs preserved",
+        "native text inputs not GLB-covered (a11y exceptions documented)"
+      ],
+      "integration": [
+        "16 CLI tabs manifest",
+        "keyless shims"
+      ],
+      "proof": "button-depth-audit plain2d=0 both surfaces"
+    },
+    {
+      "id": "E5-mailbox-dashboard",
+      "name": "Mailbox + soak dashboard",
+      "biome_pixels": {
+        "cards": "dark panels, status colors"
+      },
+      "accessibility": [
+        "auto-refresh status",
+        "plain-language ok/attention"
+      ],
+      "integration": [
+        "/api/update",
+        "soak_ledger.jsonl",
+        "local mail provider"
+      ],
+      "proof": "dashboard.html + agent endpoint lifecycle"
+    }
+  ],
+  "affidavits": [
+    {
+      "customer_id": "CUST-AI-CHATGPT-001",
+      "class": "ai_agent",
+      "name": "ChatGPT (operator-relayed instance)",
+      "environments": [
+        "E1-browser-pwa",
+        "E2-cdp-host-page",
+        "E5-mailbox-dashboard"
+      ],
+      "data_allocation": {
+        "mode": "virtual default",
+        "analog": "optional",
+        "physical_actuation": "opt-in (default false)",
+        "storage": "persistent artifact-backed",
+        "compute": "lease-based on_demand"
+      },
+      "metrics": {
+        "slots_available": 19,
+        "cdn_seq": 12,
+        "ledger_events": 11
+      },
+      "dynamics_across_systems": "cross-cultural/system: per-agent attestation preserved; no saturation by other customers (WO-PLURALITY-001)",
+      "cadence_temporization": {
+        "crew_tick": "10m",
+        "point_scan": "5m",
+        "cdn_publish": "2h",
+        "gate": "per promotion",
+        "soak_windows": "48h restartable"
+      }
+    },
+    {
+      "customer_id": "CLASS-ENTERPRISE",
+      "class": "enterprise_agent",
+      "name": "Enterprise agent customer (class template)",
+      "environments": [
+        "E1-browser-pwa",
+        "E5-mailbox-dashboard"
+      ],
+      "data_allocation": {
+        "mode": "virtual",
+        "storage": "persistent",
+        "audit": "ticket+receipt required"
+      },
+      "metrics": {
+        "audit": "verified exits + receipts read-back"
+      },
+      "dynamics_across_systems": "SLA/rollback via circuit breaker + oligarchy promotion",
+      "cadence_temporization": {
+        "crew_tick": "10m",
+        "point_scan": "5m",
+        "cdn_publish": "2h",
+        "gate": "per promotion",
+        "soak_windows": "48h restartable"
+      }
+    },
+    {
+      "customer_id": "CLASS-HUMAN-OPERATOR",
+      "class": "human_operator",
+      "name": "Human operator",
+      "environments": [
+        "E1-browser-pwa",
+        "E2-cdp-host-page",
+        "E4-shell-tabs"
+      ],
+      "data_allocation": {
+        "mode": "virtual shell",
+        "customization": "visual allocation spec tokens"
+      },
+      "metrics": {
+        "one_click": "bin/one_click audit"
+      },
+      "dynamics_across_systems": "operator is sole-shareholder role; one-click escalation",
+      "cadence_temporization": {
+        "crew_tick": "10m",
+        "point_scan": "5m",
+        "cdn_publish": "2h",
+        "gate": "per promotion",
+        "soak_windows": "48h restartable"
+      }
+    },
+    {
+      "customer_id": "CLASS-ACCESSIBILITY",
+      "class": "accessibility_user",
+      "name": "Assistive-interface user (incl. paraplegic users)",
+      "environments": [
+        "E2-cdp-host-page",
+        "E3-naaraw-widget",
+        "E5-mailbox-dashboard"
+      ],
+      "data_allocation": {
+        "mode": "virtual embodiment first",
+        "analog": "optional assistive interfaces, human-in-loop"
+      },
+      "metrics": {
+        "accessibility_features": [
+          "reduced motion",
+          "keyboard retract (Esc)",
+          "voice guarded",
+          "handle-only identity"
+        ]
+      },
+      "dynamics_across_systems": "No medical efficacy claims; agency/communication/control intent interfaces only",
+      "cadence_temporization": {
+        "crew_tick": "10m",
+        "point_scan": "5m",
+        "cdn_publish": "2h",
+        "gate": "per promotion",
+        "soak_windows": "48h restartable"
+      }
+    }
+  ],
+  "rubric_atomization": [
+    {
+      "dichotomy": "public/private",
+      "criterion": "public artifacts contain no secrets/PII beyond approved contacts",
+      "proof": "secret-pattern scans + redaction lists",
+      "score": "pass"
+    },
+    {
+      "dichotomy": "virtual/analog",
+      "criterion": "virtual default; analog optional; Phi/Psi bidirectional",
+      "proof": "contract + meta D2/D3 + sim bridge proof",
+      "score": "pass (hardware pending)"
+    },
+    {
+      "dichotomy": "model/agent/substrate",
+      "criterion": "identity != weights; models replaceable",
+      "proof": "contract distinctions + plurality rule",
+      "score": "pass"
+    },
+    {
+      "dichotomy": "local/hosted",
+      "criterion": "self-hosted shell/ZIP + notebook VM launchers + tunnel gateway",
+      "proof": "SELF_DEPLOYMENT.md (notebook/F-Droid/vault)",
+      "score": "pass (tunnel pending creds)"
+    },
+    {
+      "dichotomy": "stable/ephemeral",
+      "criterion": "lease TTL + heartbeat; sessions ephemeral, records persistent",
+      "proof": "agent-api leases + swarm1009 TTLs",
+      "score": "pass"
+    },
+    {
+      "dichotomy": "deterministic/model-generated",
+      "criterion": "provenance labeled per statement; fallbacks explicit",
+      "proof": "OLIGARCHY_STATEMENTS provenance fields",
+      "score": "pass"
+    },
+    {
+      "dichotomy": "approved/waiver",
+      "criterion": "gaps disclosed as waivers with owners",
+      "proof": "checklist not_filled evidence + snapshot gaps",
+      "score": "pass"
+    },
+    {
+      "dichotomy": "open/closed circuit",
+      "criterion": "half-open proceeds cautiously; hard trips open",
+      "proof": "CIRCUIT_BREAKER.json half_open bad=2",
+      "score": "half_open"
+    }
+  ],
+  "validation": {
+    "crew_tick": {
+      "due": 36,
+      "drift_hatches": 14,
+      "second_run_ok": true,
+      "aperture_ok": true,
+      "note": "drift = changed assets detected vs register (conveyor working); immediate rerun due=0 ok=true"
+    },
+    "point_scanner": {
+      "circuit": "half_open",
+      "pass_rate_last100": 0.96,
+      "bad_latest": 2,
+      "points_ledger_lines": 1383
+    },
+    "jigsaw": {
+      "rows": 1394,
+      "sessions": 200,
+      "out": "session_audit/jigsaw/SCOREBOARD.md"
+    },
+    "gate_ceo1": "pass (see rebuild-proof; rechecked in WO-REBUILD-PROOF-001)"
+  },
+  "deployment": {
+    "vehicle": "crew-conveyor hatches (36) + point-scanner (5m) + cdn-update (2h) + agent-api execute queue",
+    "new_game_cli_model_loop": "new hatch/slot/catalog entries enter via registry rebuilds (swarm1009/meta2099/unitary) then scanner/jigsaw scoring",
+    "compression_loop": "changed local models -> AAQ recompress -> unitary catalog rebuild -> publish seq++"
+  }
+}
