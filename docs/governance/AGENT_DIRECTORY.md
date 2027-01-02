@@ -56,3 +56,9 @@ worker_agent -> CEO portfolio (CEO-1..5) -> Oligarchy 8/40 (quorum 5, supermajor
 | 34 | `@OPENCODE-MAIN-25DD` | OPENCODE-MAIN | 1282 | 130/0/9 |
 | 47 | `@SEED-DA5E` | SEED | 1018 | 113/22/1 |
 | 49 | `@THING1-4727` | THING1 | 50 | 5/0/0 |
+
+## Live update 2027-01-02T16:16:56Z (WO-APIUPDATE-001 via GitHub/Agent/Maria APIs)
+- S4 surfaces: 18923=200, 9667=200 (alt restarted pid17498); titles recorded in docs/proofs/s4-surface-matrix.json
+- Circuit: HALF_OPEN (pass-rate 0.96, bad_latest 2, Maria ok, gate ok)
+- Autobackup: all 5 ceo-* branches merged to master; cron 7 */6 installed
+- Session initiator: ceo-session-daemon (6-min buckets, ses_d878ab0feffecEGgHjqtCQR0cy)
